@@ -1,3 +1,7 @@
+import {headers} from 'next/headers';
+import {notFound} from 'next/navigation';
+import {getGymSlugFromHost, gymAlternates} from '@/lib/gym-discovery';
+import {supabase} from '@/lib/supabase';
 import {socialImage} from '@/lib/page-discovery';
 import {FEATURE_LOCALES,featureAlternates} from '@/lib/features';
 import {PARTNER_LOCALES,partnerAlternates} from '@/lib/partners/locales';
@@ -7,9 +11,30 @@ import {absoluteUrl, LOCALES, localizedAlternates} from '@/lib/seo';
 const LAST_PRODUCT_UPDATE = new Date('2026-07-28T00:00:00Z');
 const guideSlugs = ['phone-gym-access', 'gym-management-software-checklist', 'health-report-timeline'];
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export const dynamic = 'force-dynamic';
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const slug = getGymSlugFromHost((await headers()).get('host'));
+  if (slug) {
+    const {data, error} = await supabase.rpc('get_public_gym_by_slug', {input_slug: slug})
+      .select('slug').maybeSingle<{slug: string}>();
+    if (error) throw new Error('Gym sitemap unavailable');
+    if (!data) notFound();
+    const languages = gymAlternates(data.slug);
+    return LOCALES.map(locale => ({
+      url: languages[locale],
+      alternates: {languages},
+    }));
+  }
+
   const productPages = LOCALES.flatMap((locale) => [
-    ...['members', 'trainers'].map(path => ({url:absoluteUrl(`/${locale}/${path}`),lastModified:new Date('2026-10-17T00:00:00Z'),changeFrequency:'monthly' as const,priority:0.9,alternates:{languages:localizedAlternates(path)}})),
+    {
+      url: absoluteUrl(`/${locale}/trainers`),
+      lastModified: new Date('2026-12-05T00:00:00Z'),
+      changeFrequency: 'monthly' as const,
+      priority: 0.9,
+      alternates: {languages: localizedAlternates('trainers')}
+    },
     {
       url: absoluteUrl(`/${locale}`),
       lastModified: LAST_PRODUCT_UPDATE,
