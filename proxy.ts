@@ -2,49 +2,10 @@ import {isTrainerLocale} from './app/trainers/trainer-locale';
 import {reserved,validSlug} from './lib/public-profiles/model';
 import { NextRequest, NextResponse } from "next/server";
 
-const ROOT_DOMAINS = new Set([
-  "befitliner.com",
-  "www.befitliner.com",
-  "localhost:3000",
-  "localhost",
-]);
+import {getGymSlugFromHost, gymOrigin} from './lib/gym-discovery';
+import {LOCALES as SITE_LOCALES} from './lib/seo';
 
-const RESERVED_SUBDOMAINS = new Set([
-  "www",
-  "app",
-  "api",
-  "admin",
-  "support",
-  "mail",
-  "email",
-  "cdn",
-  "static",
-]);
-
-const LOCALES = new Set(["en", "sk", "de", "es", "fr", "zh-Hans"]);
-
-function getGymSlugFromHost(hostHeader: string | null) {
-  if (!hostHeader) return null;
-
-  const rawHost = hostHeader.toLowerCase();
-  const host = rawHost.split(":")[0];
-
-  if (ROOT_DOMAINS.has(rawHost) || ROOT_DOMAINS.has(host)) {
-    return null;
-  }
-
-  if (!host.endsWith(".befitliner.com")) {
-    return null;
-  }
-
-  const slug = host.replace(".befitliner.com", "");
-
-  if (!slug || slug.includes(".") || RESERVED_SUBDOMAINS.has(slug)) {
-    return null;
-  }
-
-  return slug;
-}
+const LOCALES = new Set<string>(SITE_LOCALES);
 
 function localeRequestHeaders(request: NextRequest, locale: string | null) {
   const requestHeaders = new Headers(request.headers);
@@ -154,6 +115,16 @@ export async function proxy(request: NextRequest) {
 
   const url = request.nextUrl.clone();
   const path = url.pathname;
+
+  if (request.method === 'GET' || request.method === 'HEAD') {
+    // Old language switchers linked to the internal Next.js route on the gym host.
+    const [, section, oldSlug, language, ...rest] = path.split('/');
+    if (path === '/' || (section === 'g' && oldSlug === slug && LOCALES.has(language) && !rest.length)) {
+      const target = new URL(path === '/' ? '/sk' : `/${language}`, gymOrigin(slug));
+      target.search = url.search;
+      return NextResponse.redirect(target, 308);
+    }
+  }
 
   if (path === '/permanentky' || path === '/permanentky/' || path === '/akcia' || path === '/akcia/') {
     url.pathname=`/g/${slug}/sk/${path.split('/')[1]}`;
