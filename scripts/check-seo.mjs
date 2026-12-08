@@ -41,7 +41,7 @@ const indexable = locales.flatMap((locale) => [
 indexable.push({path: '/pl/gyms', alternates: 8});
 
 for (const locale of ['en', 'sk']) {
-  indexable.push({path: `/${locale}/guides`, alternates: 3});
+  indexable.push({path: `/${locale}/guides`, alternates: 9});
   for (const slug of guideSlugs) indexable.push({path: `/${locale}/guides/${slug}`, alternates: 3});
 }
 

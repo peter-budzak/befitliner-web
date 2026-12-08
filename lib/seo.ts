@@ -10,11 +10,13 @@ export type SiteLocale = (typeof LOCALES)[number];
 // Polish currently has a dedicated gym landing page only.
 export const GYM_LOCALES = [...LOCALES, 'pl'] as const;
 export type GymLocale = (typeof GYM_LOCALES)[number];
+export type ContentLocale = GymLocale | 'hu';
 export function isGymLocale(value: string): value is GymLocale {
   return GYM_LOCALES.includes(value as GymLocale);
 }
 
-export const LANGUAGE_TAGS: Record<GymLocale, string> = {
+export const LANGUAGE_TAGS: Record<ContentLocale, string> = {
+  hu: 'hu',
   pl: 'pl',
   en: 'en',
   sk: 'sk',
@@ -24,7 +26,8 @@ export const LANGUAGE_TAGS: Record<GymLocale, string> = {
   'zh-Hans': 'zh-Hans'
 };
 
-export const OPEN_GRAPH_LOCALES: Record<GymLocale, string> = {
+export const OPEN_GRAPH_LOCALES: Record<ContentLocale, string> = {
+  hu: 'hu_HU',
   pl: 'pl_PL',
   en: 'en_US',
   sk: 'sk_SK',
@@ -177,7 +180,7 @@ export function pageMetadata({
   index = true,
   languages = localizedAlternates(path)
 }: {
-  locale: GymLocale;
+  locale: ContentLocale;
   path?: string;
   title: string;
   description: string;
@@ -211,7 +214,7 @@ export function pageMetadata({
       title,
       description,
       locale: OPEN_GRAPH_LOCALES[locale],
-      alternateLocale: (path === 'gyms' ? GYM_LOCALES : LOCALES).filter((item) => item !== locale).map((item) => OPEN_GRAPH_LOCALES[item]),
+      alternateLocale: Object.keys(languages).filter((item) => item !== locale && item !== 'x-default' && item in OPEN_GRAPH_LOCALES).map((item) => OPEN_GRAPH_LOCALES[item as ContentLocale]),
       images: [{url: imageUrl, width: 1200, height: 630, alt: title}]
     },
     twitter: {

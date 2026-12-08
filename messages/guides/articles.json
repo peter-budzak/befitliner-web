@@ -1,0 +1,1122 @@
+{
+  "en": {
+    "workout-diary": {
+      "slug": "workout-diary",
+      "title": "Workout diary: what to record and how to compare sessions",
+      "description": "Use a workout diary to record sets, weights, repetitions and context. Learn how Fitliner handles history, your offline workout and sharing with a trainer.",
+      "eyebrow": "Fitliner practical guide",
+      "intro": "A useful workout diary answers two questions: what did you actually do, and what would you need to repeat or discuss next time? Consistent records are more useful than collecting every possible number.",
+      "readingTime": "3 min read",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Record completed sets, not just the planned workout.",
+        "Compare the same exercise, equipment and units.",
+        "Check synchronisation before relying on another device.",
+        "Offline workout saving is different from offline gym entry."
+      ],
+      "sections": [
+        {
+          "heading": "Start with a repeatable record",
+          "paragraphs": [
+            "For each completed exercise, save its name, load, repetitions and sets. Add a short note when equipment, movement variation or how the session felt changes. A record such as “row, set 1, 10 repetitions, 25 kg, different machine” is an example of logging, not a recommended training prescription."
+          ]
+        },
+        {
+          "heading": "Read history with its context",
+          "paragraphs": [
+            "Compare like with like. More weight on a different machine or fewer repetitions does not by itself show improvement. Use previous sessions to prepare a question for your trainer rather than treating a chart as an automatic instruction to increase the load."
+          ]
+        },
+        {
+          "heading": "Know what happens offline",
+          "paragraphs": [
+            "Fitliner supports saving your own unfinished workout offline and synchronising later. Reconnect and check the saved session before switching devices or removing local app data. This does not mean every screen works offline, and it does not grant offline access to a gym door."
+          ]
+        },
+        {
+          "heading": "Share deliberately",
+          "paragraphs": [
+            "Training history can help a trainer understand your routine when you grant the relevant access. Review the recipient and permissions. Sharing a workout or a finished goal to a feed is a separate decision from allowing a trainer to view a diary. Start with one accurately recorded session, then check it in history."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "See the documented Fitliner features",
+        "href": "/en/features#feature-training"
+      }
+    },
+    "food-diary": {
+      "slug": "food-diary",
+      "title": "Food diary app: checking AI calorie and macro estimates",
+      "description": "Learn a practical way to log meals, check portions and review AI estimates in a food diary. Understand what Fitliner records and what an estimate cannot prove.",
+      "eyebrow": "Fitliner practical guide",
+      "intro": "An AI food diary can make a first entry faster. Its usefulness depends on whether you can recognise and correct the assumptions behind the numbers. Start with what you actually ate, then review the proposed entry.",
+      "readingTime": "3 min read",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Describe ingredients and portions rather than only a dish name.",
+        "Check whether weights refer to raw or cooked food.",
+        "AI estimates are not verified nutritional measurements.",
+        "An incomplete diary is not a complete record of your intake."
+      ],
+      "sections": [
+        {
+          "heading": "Describe one meal clearly",
+          "paragraphs": [
+            "Fitliner supports meal entry in text with AI estimates for you to review. Include ingredients, approximate portions and relevant preparation details. “Chicken and rice” leaves more uncertainty than a description that also mentions quantity, cooking oil and sauce. Use package information when available."
+          ]
+        },
+        {
+          "heading": "Review before saving",
+          "paragraphs": [
+            "Check the recognised meal, amount, unit and nutritional values. Raw and cooked weights are not interchangeable, and shared dishes may contain ingredients you cannot quantify precisely. Correct the entry using information you know; do not treat a confident AI answer as confirmation of an unknown portion."
+          ]
+        },
+        {
+          "heading": "Use daily totals honestly",
+          "paragraphs": [
+            "A daily food diary can show calories, macros, other nutritional information and remaining intake relative to your saved targets. Missing meals, drinks or additions make that overview incomplete. Personal targets and AI summaries are tools for organising information, not a diagnosis or a guarantee of a particular result."
+          ]
+        },
+        {
+          "heading": "Create a repeatable routine",
+          "paragraphs": [
+            "Record one meal, review it and check that it appears in the intended day. For a similar meal later, check the portion again instead of assuming the same values apply. This guide describes text logging; it does not promise barcode scanning or automatic recognition from a meal photograph."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "See the documented Fitliner features",
+        "href": "/en/features#feature-nutrition"
+      }
+    },
+    "shared-training-diary": {
+      "slug": "shared-training-diary",
+      "title": "Sharing a training diary with a coach: access, comments and changes",
+      "description": "Learn how diary invitations, viewing, collaboration and editing differ. Use Fitliner training records with a coach without sharing unrelated health or payment data.",
+      "eyebrow": "Fitliner practical guide",
+      "intro": "A shared training diary gives a coach context for the next conversation. It works best when both people know who can read, comment or edit, and which changes still need the owner’s decision.",
+      "readingTime": "3 min read",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Choose the recipient and level of access deliberately.",
+        "An invitation is not the same as accepted access.",
+        "Comments and proposed changes differ from direct editing.",
+        "Diary access does not unlock health records, payments or private chats."
+      ],
+      "sections": [
+        {
+          "heading": "Agree on the purpose",
+          "paragraphs": [
+            "Decide whether the coach only needs to read completed sessions, discuss them or help edit training records. In Fitliner, diary sharing has distinct viewing, collaboration and editing permissions. Grant the least access needed for your arrangement rather than treating every trainer relationship as full access."
+          ]
+        },
+        {
+          "heading": "Check the invitation",
+          "paragraphs": [
+            "Use the intended email address and review the invitation status. A pending invitation is not an accepted permission. Before relying on shared records, confirm that the correct account can see the intended diary. A public trainer profile or a message conversation alone does not grant diary access."
+          ]
+        },
+        {
+          "heading": "Separate feedback from edits",
+          "paragraphs": [
+            "Use comments to explain context or ask a question. Proposed changes can be reviewed by the owner; direct editing depends on the granted permission. Discuss the intended change before accepting it. Sharing a diary is not itself evidence of purchasing a coaching service or booking a session."
+          ]
+        },
+        {
+          "heading": "Review access as relationships change",
+          "paragraphs": [
+            "Check active permissions and revoke access you no longer need. Diary permissions are separate from health information, payments and private conversations; they do not automatically share those areas. When starting with a new coach, review one recorded session together before expanding the arrangement."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "See the documented Fitliner features",
+        "href": "/en/features#feature-trainers"
+      }
+    }
+  },
+  "sk": {
+    "workout-diary": {
+      "slug": "workout-diary",
+      "title": "Tréningový denník: čo zapisovať a ako porovnávať tréningy",
+      "description": "Zapisuj série, váhy, opakovania a súvislosti. Zisti, ako Fitliner pracuje s históriou, offline uložením vlastného tréningu a zdieľaním s trénerom.",
+      "eyebrow": "Praktický návod Fitliner",
+      "intro": "Užitočný tréningový denník odpovedá na dve otázky: čo si skutočne odcvičil a čo potrebuješ nabudúce zopakovať alebo prebrať s trénerom? Dôsledné záznamy sú užitočnejšie než zbieranie každého možného čísla.",
+      "readingTime": "3 min čítania",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Zapisuj dokončené série, nielen plán tréningu.",
+        "Porovnávaj rovnaký cvik, vybavenie a jednotky.",
+        "Pred použitím iného zariadenia skontroluj synchronizáciu.",
+        "Offline uloženie tréningu nie je offline vstup do fitka."
+      ],
+      "sections": [
+        {
+          "heading": "Začni opakovateľným zápisom",
+          "paragraphs": [
+            "Pri dokončenom cviku ulož názov, záťaž, počet opakovaní a série. Pridaj krátku poznámku, ak sa zmenil stroj, variant pohybu alebo pocit z tréningu. Zápis „príťahy, séria 1, 10 opakovaní, 25 kg, iný stroj“ je ukážka evidencie, nie odporúčaný tréningový predpis."
+          ]
+        },
+        {
+          "heading": "Históriu čítaj so súvislosťami",
+          "paragraphs": [
+            "Porovnávaj porovnateľné záznamy. Vyššia váha na inom stroji alebo pri menšom počte opakovaní sama osebe nedokazuje zlepšenie. Minulé tréningy použi aj na prípravu otázok pre trénera; graf nie je automatický pokyn zvýšiť záťaž."
+          ]
+        },
+        {
+          "heading": "Rozlišuj, čo funguje offline",
+          "paragraphs": [
+            "Fitliner podporuje offline uloženie vlastného rozpracovaného tréningu a neskoršiu synchronizáciu. Po pripojení over uložený tréning, najmä pred zmenou zariadenia alebo vymazaním lokálnych dát. Neznamená to, že každá obrazovka funguje offline, ani to neudeľuje offline prístup k dverám fitka."
+          ]
+        },
+        {
+          "heading": "Zdieľaj vedome",
+          "paragraphs": [
+            "História pomôže trénerovi pochopiť tvoj režim, keď mu udelíš príslušný prístup. Skontroluj príjemcu aj oprávnenia. Zdieľanie tréningu alebo splneného cieľa do feedu je iné rozhodnutie než sprístupnenie denníka trénerovi. Začni jedným presným záznamom a over ho v histórii."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Pozrieť funkcie Fitlineru",
+        "href": "/sk/features#feature-training"
+      }
+    },
+    "food-diary": {
+      "slug": "food-diary",
+      "title": "Stravovací denník: ako kontrolovať AI odhad kalórií a makier",
+      "description": "Ako zapisovať jedlo, skontrolovať porciu a overiť AI odhad v stravovacom denníku. Zisti, čo Fitliner eviduje a čo samotný odhad nedokazuje.",
+      "eyebrow": "Praktický návod Fitliner",
+      "intro": "AI stravovací denník môže urýchliť prvý zápis. Užitočný je najmä vtedy, keď dokážeš rozpoznať a opraviť predpoklady za zobrazenými číslami. Začni tým, čo si naozaj zjedol, a navrhnutý záznam skontroluj.",
+      "readingTime": "3 min čítania",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Opíš suroviny a porciu, nielen názov jedla.",
+        "Rozlišuj hmotnosť surového a uvareného jedla.",
+        "AI odhad nie je overené nutričné meranie.",
+        "Neúplný denník nepredstavuje celý tvoj príjem."
+      ],
+      "sections": [
+        {
+          "heading": "Opíš jedno jedlo zrozumiteľne",
+          "paragraphs": [
+            "Fitliner podporuje textový zápis jedla s AI odhadom, ktorý si môžeš skontrolovať. Uveď suroviny, približné množstvo a podstatné detaily prípravy. „Kurča s ryžou“ ponecháva viac neistoty než opis množstva, oleja a omáčky. Ak máš údaje z obalu, použi ich."
+          ]
+        },
+        {
+          "heading": "Pred uložením over návrh",
+          "paragraphs": [
+            "Skontroluj rozpoznané jedlo, množstvo, jednotku a nutričné hodnoty. Surová a uvarená hmotnosť nie sú zameniteľné. Pri spoločnom jedle nemusíš vedieť presne určiť všetky prísady. Záznam oprav podľa známych údajov; presvedčivá odpoveď AI nepotvrdzuje neznámu veľkosť porcie."
+          ]
+        },
+        {
+          "heading": "Denné súčty čítaj poctivo",
+          "paragraphs": [
+            "Denník môže zobraziť kalórie, makrá, ďalšie nutričné údaje a zostávajúci príjem vzhľadom na uložené ciele. Vynechané jedlá, nápoje či prílohy robia prehľad neúplným. Osobné ciele a AI zhrnutia usporadúvajú informácie; nejde o diagnózu ani záruku konkrétneho výsledku."
+          ]
+        },
+        {
+          "heading": "Vytvor si opakovateľný postup",
+          "paragraphs": [
+            "Zapíš jedno jedlo, skontroluj ho a over správny deň v denníku. Pri podobnom jedle nabudúce znovu posúď porciu namiesto automatického prebratia čísel. Tento návod opisuje textový zápis; nesľubuje skenovanie čiarových kódov ani automatické rozpoznanie fotografie jedla."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Pozrieť funkcie Fitlineru",
+        "href": "/sk/features#feature-nutrition"
+      }
+    },
+    "shared-training-diary": {
+      "slug": "shared-training-diary",
+      "title": "Zdieľanie tréningového denníka s trénerom: prístup, komentáre a zmeny",
+      "description": "Ako sa líši pozvánka, prezeranie, spolupráca a úpravy denníka. Používaj tréningové záznamy s trénerom bez automatického sprístupnenia zdravotných či platobných údajov.",
+      "eyebrow": "Praktický návod Fitliner",
+      "intro": "Zdieľaný denník dá trénerovi súvislosti pre ďalší rozhovor. Najlepšie funguje, keď obaja viete, kto môže čítať, komentovať alebo upravovať a ktoré zmeny ešte vyžadujú rozhodnutie vlastníka.",
+      "readingTime": "3 min čítania",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Vedome vyber príjemcu aj úroveň prístupu.",
+        "Odoslaná pozvánka nie je prijatý prístup.",
+        "Komentár a návrh zmeny nie sú priama úprava.",
+        "Prístup k denníku neotvára zdravotné záznamy, platby ani súkromné správy."
+      ],
+      "sections": [
+        {
+          "heading": "Dohodnite si účel",
+          "paragraphs": [
+            "Rozhodnite sa, či tréner potrebuje len čítať dokončené tréningy, diskutovať o nich alebo pomáhať s úpravami. Fitliner rozlišuje prezeranie, spoluprácu a úpravy denníka. Udeľ len prístup potrebný pre vašu dohodu; vzťah s trénerom automaticky neznamená plný prístup."
+          ]
+        },
+        {
+          "heading": "Skontroluj pozvánku",
+          "paragraphs": [
+            "Použi správnu emailovú adresu a pozri stav pozvánky. Čakajúca pozvánka nie je prijaté oprávnenie. Pred spoluprácou over, že správny účet vidí zamýšľaný denník. Verejný trénerský profil ani konverzácia v správach samy osebe prístup k denníku neudeľujú."
+          ]
+        },
+        {
+          "heading": "Oddeľ spätnú väzbu od úprav",
+          "paragraphs": [
+            "Komentárom vysvetli súvislosti alebo polož otázku. Navrhnutú zmenu môže posúdiť vlastník; priame úpravy závisia od udeleného oprávnenia. Pred prijatím si vysvetlite zámer zmeny. Zdieľanie denníka samo osebe nedokazuje kúpu trénerstva ani rezerváciu tréningu."
+          ]
+        },
+        {
+          "heading": "Prístupy priebežne kontroluj",
+          "paragraphs": [
+            "Skontroluj aktívne oprávnenia a nepotrebný prístup odober. Oprávnenia denníka sú oddelené od zdravotných údajov, platieb a súkromných správ; tieto oblasti automaticky nezdieľajú. S novým trénerom si najprv spoločne prejdite jeden záznam a až potom rozšírte spoluprácu."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Pozrieť funkcie Fitlineru",
+        "href": "/sk/features#feature-trainers"
+      }
+    }
+  },
+  "de": {
+    "workout-diary": {
+      "slug": "workout-diary",
+      "title": "Trainingstagebuch: Was du notierst und wie du Einheiten vergleichst",
+      "description": "Erfasse Sätze, Gewichte, Wiederholungen und Kontext. So nutzt du Verlauf, das Offline-Speichern eigener Workouts und die Freigabe an Trainer in Fitliner.",
+      "eyebrow": "Fitliner Praxisratgeber",
+      "intro": "Ein nützliches Trainingstagebuch beantwortet zwei Fragen: Was hast du wirklich gemacht, und was möchtest du beim nächsten Mal wiederholen oder besprechen? Einheitliche Einträge helfen mehr als möglichst viele Kennzahlen.",
+      "readingTime": "3 Min. Lesezeit",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Erfasse absolvierte Sätze statt nur den Plan.",
+        "Vergleiche dieselbe Übung, Geräteart und Einheit.",
+        "Prüfe die Synchronisierung vor einem Gerätewechsel.",
+        "Ein offline gespeichertes Workout ist kein Offline-Studiozutritt."
+      ],
+      "sections": [
+        {
+          "heading": "Mit einem vergleichbaren Eintrag beginnen",
+          "paragraphs": [
+            "Notiere zu jeder absolvierten Übung Name, Last, Wiederholungen und Sätze. Ergänze eine kurze Notiz, wenn sich Gerät, Bewegungsvariante oder dein Eindruck ändern. „Rudern, Satz 1, 10 Wiederholungen, 25 kg, anderes Gerät“ ist ein Aufzeichnungsbeispiel und keine Trainingsempfehlung."
+          ]
+        },
+        {
+          "heading": "Verlauf im Zusammenhang lesen",
+          "paragraphs": [
+            "Vergleiche Gleiches mit Gleichem. Ein höheres Gewicht an einer anderen Maschine oder mit weniger Wiederholungen belegt allein keine Verbesserung. Nutze den Verlauf auch für Fragen an deinen Trainer. Ein Diagramm ist keine automatische Aufforderung, die Last zu erhöhen."
+          ]
+        },
+        {
+          "heading": "Offline-Funktionen unterscheiden",
+          "paragraphs": [
+            "Fitliner kann dein eigenes noch nicht abgeschlossenes Workout offline speichern und später synchronisieren. Verbinde dich wieder und kontrolliere den Eintrag, bevor du Geräte wechselst oder lokale App-Daten löschst. Daraus folgt weder, dass jede Ansicht offline funktioniert, noch ein Offline-Zutrittsrecht zum Studio."
+          ]
+        },
+        {
+          "heading": "Bewusst teilen",
+          "paragraphs": [
+            "Mit deiner Freigabe kann ein Trainer deine Trainingshistorie nachvollziehen. Prüfe Empfänger und Berechtigungen. Einen Beitrag oder ein erreichtes Ziel zu veröffentlichen ist eine andere Entscheidung als den Zugriff auf dein Tagebuch zu erlauben. Beginne mit einer korrekt erfassten Einheit und prüfe sie im Verlauf."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Die Fitliner-Funktionen ansehen",
+        "href": "/de/features#feature-training"
+      }
+    },
+    "food-diary": {
+      "slug": "food-diary",
+      "title": "Ernährungstagebuch: KI-Schätzungen für Kalorien und Makros prüfen",
+      "description": "So erfasst du Mahlzeiten, prüfst Portionen und kontrollierst KI-Schätzungen im Ernährungstagebuch. Verstehe, was Fitliner aufzeichnet und was eine Schätzung nicht belegt.",
+      "eyebrow": "Fitliner Praxisratgeber",
+      "intro": "Ein KI-Ernährungstagebuch kann den ersten Eintrag beschleunigen. Nützlich wird es, wenn du die Annahmen hinter den Zahlen erkennst und korrigierst. Beginne mit dem, was du tatsächlich gegessen hast, und prüfe den Vorschlag.",
+      "readingTime": "3 Min. Lesezeit",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Beschreibe Zutaten und Portion statt nur den Gerichtsnamen.",
+        "Unterscheide Rohgewicht und gegartes Gewicht.",
+        "KI-Schätzungen sind keine geprüften Nährwertmessungen.",
+        "Ein unvollständiges Tagebuch erfasst nicht deine gesamte Aufnahme."
+      ],
+      "sections": [
+        {
+          "heading": "Eine Mahlzeit verständlich beschreiben",
+          "paragraphs": [
+            "Fitliner unterstützt Texteingaben für Mahlzeiten mit überprüfbaren KI-Schätzungen. Nenne Zutaten, ungefähre Mengen und wichtige Zubereitungsdetails. „Hähnchen mit Reis“ lässt mehr offen als Angaben zu Menge, Öl und Sauce. Verwende vorhandene Verpackungsangaben."
+          ]
+        },
+        {
+          "heading": "Vor dem Speichern kontrollieren",
+          "paragraphs": [
+            "Prüfe erkanntes Gericht, Menge, Einheit und Nährwerte. Rohe und gegarte Gewichte sind nicht austauschbar. Bei gemeinsam zubereiteten Gerichten sind manche Zutaten schwer zu beziffern. Korrigiere anhand bekannter Informationen; eine überzeugende KI-Antwort bestätigt keine unbekannte Portionsgröße."
+          ]
+        },
+        {
+          "heading": "Tagessummen richtig einordnen",
+          "paragraphs": [
+            "Das Tagebuch kann Kalorien, Makros, weitere Nährwerte und die verbleibende Aufnahme im Verhältnis zu gespeicherten Zielen anzeigen. Fehlende Speisen, Getränke oder Zusätze machen den Überblick unvollständig. Persönliche Ziele und KI-Zusammenfassungen ordnen Informationen; sie sind keine Diagnose und garantieren kein bestimmtes Ergebnis."
+          ]
+        },
+        {
+          "heading": "Einen wiederholbaren Ablauf nutzen",
+          "paragraphs": [
+            "Erfasse eine Mahlzeit, prüfe sie und kontrolliere den richtigen Tag. Bewerte bei einer ähnlichen Mahlzeit die Portion erneut, statt unverändert dieselben Zahlen zu übernehmen. Dieser Ratgeber beschreibt Texteingaben und verspricht weder Barcode-Scannen noch automatische Erkennung von Essensfotos."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Die Fitliner-Funktionen ansehen",
+        "href": "/de/features#feature-nutrition"
+      }
+    },
+    "shared-training-diary": {
+      "slug": "shared-training-diary",
+      "title": "Trainingstagebuch mit einem Coach teilen: Zugriff und Änderungen",
+      "description": "So unterscheiden sich Einladungen, Leserechte, Zusammenarbeit und Bearbeitung. Teile Trainingsaufzeichnungen, ohne automatisch Gesundheits- oder Zahlungsdaten freizugeben.",
+      "eyebrow": "Fitliner Praxisratgeber",
+      "intro": "Ein geteiltes Tagebuch liefert deinem Coach Kontext für das nächste Gespräch. Dafür sollten beide wissen, wer lesen, kommentieren oder bearbeiten darf und welche Änderungen die Entscheidung des Eigentümers benötigen.",
+      "readingTime": "3 Min. Lesezeit",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Wähle Empfänger und Zugriffsstufe bewusst.",
+        "Eine Einladung ist noch kein angenommener Zugriff.",
+        "Kommentare und Änderungsvorschläge sind keine direkten Bearbeitungen.",
+        "Tagebuchzugriff öffnet keine Gesundheitsdaten, Zahlungen oder privaten Chats."
+      ],
+      "sections": [
+        {
+          "heading": "Den Zweck vereinbaren",
+          "paragraphs": [
+            "Kläre, ob der Coach absolvierte Einheiten nur lesen, besprechen oder beim Bearbeiten helfen soll. Fitliner unterscheidet Ansicht, Zusammenarbeit und Bearbeitung. Vergib nur die Rechte, die eure Vereinbarung erfordert, statt jede Trainerbeziehung mit Vollzugriff gleichzusetzen."
+          ]
+        },
+        {
+          "heading": "Die Einladung prüfen",
+          "paragraphs": [
+            "Verwende die richtige E-Mail-Adresse und prüfe den Status. Eine ausstehende Einladung ist keine angenommene Berechtigung. Kontrolliere vor der Zusammenarbeit, ob das richtige Konto das gewünschte Tagebuch sieht. Ein öffentliches Trainerprofil oder ein Nachrichtenverlauf allein gewährt keinen Zugriff."
+          ]
+        },
+        {
+          "heading": "Feedback von Bearbeitung trennen",
+          "paragraphs": [
+            "Kommentare liefern Kontext oder Fragen. Änderungsvorschläge können vom Eigentümer geprüft werden; direkte Bearbeitung hängt von der erteilten Berechtigung ab. Besprecht die beabsichtigte Änderung vor der Annahme. Eine Freigabe ist für sich kein Nachweis über gekaufte Betreuung oder eine Buchung."
+          ]
+        },
+        {
+          "heading": "Berechtigungen regelmäßig prüfen",
+          "paragraphs": [
+            "Kontrolliere aktive Rechte und widerrufe nicht mehr benötigten Zugriff. Tagebuchrechte sind von Gesundheitsinformationen, Zahlungen und privaten Gesprächen getrennt. Diese Bereiche werden nicht automatisch freigegeben. Besprecht mit einem neuen Coach zunächst eine einzelne aufgezeichnete Einheit."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Die Fitliner-Funktionen ansehen",
+        "href": "/de/features#feature-trainers"
+      }
+    }
+  },
+  "es": {
+    "workout-diary": {
+      "slug": "workout-diary",
+      "title": "Diario de entrenamiento: qué registrar y cómo comparar sesiones",
+      "description": "Registra series, pesos, repeticiones y contexto. Conoce el historial, el guardado de tus entrenamientos sin conexión y el acceso para entrenadores en Fitliner.",
+      "eyebrow": "Guía práctica de Fitliner",
+      "intro": "Un diario útil responde a dos preguntas: ¿qué hiciste realmente y qué necesitas repetir o comentar la próxima vez? La coherencia en los registros resulta más útil que acumular todas las cifras posibles.",
+      "readingTime": "3 min de lectura",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Registra las series completadas, no solo el plan.",
+        "Compara el mismo ejercicio, equipo y unidades.",
+        "Comprueba la sincronización antes de cambiar de dispositivo.",
+        "Guardar un entrenamiento sin conexión no permite entrar al gimnasio sin conexión."
+      ],
+      "sections": [
+        {
+          "heading": "Empieza con un registro comparable",
+          "paragraphs": [
+            "Guarda el nombre del ejercicio, la carga, las repeticiones y las series realizadas. Añade una nota si cambias de máquina, variante o sensaciones. “Remo, serie 1, 10 repeticiones, 25 kg, otra máquina” es un ejemplo de registro, no una prescripción de entrenamiento."
+          ]
+        },
+        {
+          "heading": "Interpreta el historial con contexto",
+          "paragraphs": [
+            "Compara situaciones equivalentes. Mover más peso en otra máquina o con menos repeticiones no demuestra por sí solo una mejora. Utiliza las sesiones anteriores para preparar preguntas para tu entrenador; una gráfica no es una orden automática de aumentar la carga."
+          ]
+        },
+        {
+          "heading": "Distingue las funciones sin conexión",
+          "paragraphs": [
+            "Fitliner permite guardar tu propio entrenamiento en curso sin conexión y sincronizarlo después. Reconecta y comprueba la sesión antes de cambiar de dispositivo o borrar datos locales. Esto no significa que todas las pantallas funcionen sin internet ni concede acceso sin conexión a la puerta del gimnasio."
+          ]
+        },
+        {
+          "heading": "Comparte de forma consciente",
+          "paragraphs": [
+            "Un entrenador puede entender mejor tu rutina cuando le concedes el acceso correspondiente. Comprueba quién recibe los datos y con qué permisos. Publicar una sesión o un objetivo completado es distinto de permitir consultar el diario. Empieza por registrar una sesión y verificarla en el historial."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Ver las funciones de Fitliner",
+        "href": "/es/features#feature-training"
+      }
+    },
+    "food-diary": {
+      "slug": "food-diary",
+      "title": "Diario de comidas: cómo revisar calorías y macros estimados con IA",
+      "description": "Aprende a registrar comidas, comprobar porciones y revisar estimaciones de IA. Descubre qué registra Fitliner y qué no puede demostrar una estimación.",
+      "eyebrow": "Guía práctica de Fitliner",
+      "intro": "Un diario alimentario con IA puede agilizar el primer registro. Su utilidad depende de reconocer y corregir las suposiciones que hay detrás de las cifras. Empieza por lo que realmente comiste y revisa la propuesta.",
+      "readingTime": "3 min de lectura",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Describe ingredientes y porciones, no solo el nombre del plato.",
+        "Distingue el peso en crudo del peso cocinado.",
+        "Una estimación de IA no es una medición nutricional verificada.",
+        "Un diario incompleto no representa toda tu ingesta."
+      ],
+      "sections": [
+        {
+          "heading": "Describe una comida con claridad",
+          "paragraphs": [
+            "Fitliner permite registrar comidas por texto con estimaciones de IA que puedes revisar. Incluye ingredientes, cantidades aproximadas y detalles de preparación. “Pollo con arroz” deja más incertidumbre que una descripción con cantidades, aceite y salsa. Utiliza los datos del envase cuando estén disponibles."
+          ]
+        },
+        {
+          "heading": "Comprueba antes de guardar",
+          "paragraphs": [
+            "Revisa el alimento reconocido, la cantidad, la unidad y los valores nutricionales. El peso crudo y cocinado no son intercambiables. En un plato compartido puede resultar difícil cuantificar todos los ingredientes. Corrige según la información que conoces: una respuesta convincente no confirma una porción desconocida."
+          ]
+        },
+        {
+          "heading": "Interpreta los totales diarios",
+          "paragraphs": [
+            "El diario puede mostrar calorías, macros, otros nutrientes y la ingesta restante respecto a los objetivos guardados. Si faltan comidas, bebidas o añadidos, el resumen será incompleto. Los objetivos y resúmenes de IA organizan información; no son un diagnóstico ni garantizan resultados."
+          ]
+        },
+        {
+          "heading": "Mantén una rutina repetible",
+          "paragraphs": [
+            "Registra una comida, revísala y comprueba que aparece en el día correcto. Para una comida similar, vuelve a comprobar la porción. Esta guía describe el registro por texto; no promete escaneo de códigos de barras ni reconocimiento automático de fotografías de comida."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Ver las funciones de Fitliner",
+        "href": "/es/features#feature-nutrition"
+      }
+    },
+    "shared-training-diary": {
+      "slug": "shared-training-diary",
+      "title": "Compartir el diario con tu entrenador: permisos y cambios",
+      "description": "Conoce las diferencias entre invitación, consulta, colaboración y edición. Comparte registros de entrenamiento sin abrir automáticamente datos de salud, pagos o chats.",
+      "eyebrow": "Guía práctica de Fitliner",
+      "intro": "Un diario compartido aporta contexto a la siguiente conversación con tu entrenador. Funciona mejor si ambos saben quién puede leer, comentar o editar y qué cambios requieren la decisión del propietario.",
+      "readingTime": "3 min de lectura",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Elige conscientemente el destinatario y el nivel de acceso.",
+        "Una invitación no equivale a un permiso aceptado.",
+        "Comentar o proponer cambios es distinto de editar directamente.",
+        "El permiso del diario no abre datos de salud, pagos ni chats privados."
+      ],
+      "sections": [
+        {
+          "heading": "Acordad para qué compartir",
+          "paragraphs": [
+            "Decidid si el entrenador necesita leer sesiones, comentarlas o ayudar a modificar registros. Fitliner distingue consulta, colaboración y edición. Concede solo el acceso necesario para vuestro acuerdo; trabajar con un entrenador no implica darle acceso completo."
+          ]
+        },
+        {
+          "heading": "Revisa la invitación",
+          "paragraphs": [
+            "Utiliza el correo correcto y comprueba el estado de la invitación. Una invitación pendiente no es un permiso aceptado. Antes de trabajar juntos, confirma que la cuenta adecuada ve el diario previsto. Un perfil público de entrenador o una conversación no conceden acceso por sí solos."
+          ]
+        },
+        {
+          "heading": "Separa comentarios y ediciones",
+          "paragraphs": [
+            "Utiliza comentarios para aportar contexto o preguntar. El propietario puede revisar propuestas; la edición directa depende del permiso concedido. Hablad de la finalidad del cambio antes de aceptarlo. Compartir el diario no demuestra que se haya comprado un servicio ni reservado una sesión."
+          ]
+        },
+        {
+          "heading": "Revisa el acceso cuando cambie la relación",
+          "paragraphs": [
+            "Comprueba los permisos activos y revoca los que no necesites. Los permisos del diario están separados de salud, pagos y conversaciones privadas: no comparten automáticamente esas áreas. Con un entrenador nuevo, revisad primero una sesión registrada antes de ampliar la colaboración."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Ver las funciones de Fitliner",
+        "href": "/es/features#feature-trainers"
+      }
+    }
+  },
+  "fr": {
+    "workout-diary": {
+      "slug": "workout-diary",
+      "title": "Carnet d’entraînement : quoi noter et comment comparer les séances",
+      "description": "Notez séries, charges, répétitions et contexte. Découvrez l’historique, la sauvegarde hors ligne de vos séances et le partage avec un coach dans Fitliner.",
+      "eyebrow": "Guide pratique Fitliner",
+      "intro": "Un carnet utile répond à deux questions : qu’avez-vous réellement fait et que souhaitez-vous répéter ou discuter la prochaine fois ? Des notes cohérentes servent davantage qu’une accumulation de chiffres.",
+      "readingTime": "3 min de lecture",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Notez les séries effectuées, pas seulement le programme.",
+        "Comparez le même exercice, matériel et système d’unités.",
+        "Vérifiez la synchronisation avant de changer d’appareil.",
+        "Une séance sauvegardée hors ligne ne donne pas un accès hors ligne à la salle."
+      ],
+      "sections": [
+        {
+          "heading": "Commencer par une note comparable",
+          "paragraphs": [
+            "Pour chaque exercice réalisé, notez le nom, la charge, les répétitions et les séries. Ajoutez une remarque si le matériel, la variante ou vos sensations changent. « Tirage, série 1, 10 répétitions, 25 kg, autre machine » illustre une saisie, pas une prescription d’entraînement."
+          ]
+        },
+        {
+          "heading": "Lire l’historique avec son contexte",
+          "paragraphs": [
+            "Comparez des situations équivalentes. Une charge supérieure sur une autre machine ou avec moins de répétitions ne prouve pas à elle seule un progrès. Servez-vous des séances précédentes pour préparer des questions à votre coach : un graphique ne donne pas automatiquement l’ordre d’augmenter la charge."
+          ]
+        },
+        {
+          "heading": "Distinguer les usages hors ligne",
+          "paragraphs": [
+            "Fitliner permet de sauvegarder hors ligne votre propre séance en cours puis de la synchroniser. Reconnectez-vous et vérifiez la séance avant de changer d’appareil ou d’effacer les données locales. Toutes les vues ne fonctionnent pas nécessairement hors ligne et cela ne donne aucun droit d’ouverture hors ligne des portes."
+          ]
+        },
+        {
+          "heading": "Partager volontairement",
+          "paragraphs": [
+            "Un coach peut consulter votre historique avec les autorisations appropriées. Vérifiez le destinataire et ses droits. Publier une séance ou un objectif atteint reste différent d’autoriser l’accès au carnet. Commencez par une séance saisie précisément, puis vérifiez-la dans l’historique."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Voir les fonctionnalités Fitliner",
+        "href": "/fr/features#feature-training"
+      }
+    },
+    "food-diary": {
+      "slug": "food-diary",
+      "title": "Journal alimentaire : vérifier les calories et macros estimées par l’IA",
+      "description": "Apprenez à noter vos repas, vérifier les portions et revoir les estimations de l’IA. Découvrez ce que Fitliner enregistre et les limites de ces chiffres.",
+      "eyebrow": "Guide pratique Fitliner",
+      "intro": "Un journal alimentaire avec IA peut accélérer la première saisie. Son utilité dépend de votre capacité à repérer et corriger les hypothèses derrière les chiffres. Partez de ce que vous avez réellement mangé, puis vérifiez la proposition.",
+      "readingTime": "3 min de lecture",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Décrivez les ingrédients et les portions, pas seulement le plat.",
+        "Distinguez le poids cru du poids cuit.",
+        "Une estimation de l’IA n’est pas une mesure nutritionnelle vérifiée.",
+        "Un journal incomplet ne représente pas toute votre consommation."
+      ],
+      "sections": [
+        {
+          "heading": "Décrire clairement un repas",
+          "paragraphs": [
+            "Fitliner permet une saisie textuelle avec des estimations de l’IA à vérifier. Précisez ingrédients, quantités approximatives et détails de préparation. « Poulet et riz » laisse davantage d’incertitude qu’une description des quantités, de l’huile et de la sauce. Utilisez les indications de l’emballage si elles existent."
+          ]
+        },
+        {
+          "heading": "Vérifier avant d’enregistrer",
+          "paragraphs": [
+            "Contrôlez le repas reconnu, la quantité, l’unité et les valeurs nutritionnelles. Les poids crus et cuits ne sont pas interchangeables. Certains ingrédients d’un plat partagé restent difficiles à quantifier. Corrigez à partir d’informations connues : une réponse convaincante ne confirme pas une portion inconnue."
+          ]
+        },
+        {
+          "heading": "Interpréter les totaux quotidiens",
+          "paragraphs": [
+            "Le journal peut présenter calories, macros, autres nutriments et apports restants par rapport aux objectifs enregistrés. Des repas, boissons ou ajouts manquants rendent le bilan incomplet. Les objectifs et synthèses de l’IA organisent l’information ; ils ne constituent pas un diagnostic et ne garantissent aucun résultat."
+          ]
+        },
+        {
+          "heading": "Adopter une routine reproductible",
+          "paragraphs": [
+            "Saisissez un repas, vérifiez-le et contrôlez sa date. Pour un repas similaire, réévaluez la portion au lieu de reprendre automatiquement les mêmes chiffres. Ce guide décrit la saisie textuelle, sans promettre un lecteur de codes-barres ni la reconnaissance automatique de photos de repas."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Voir les fonctionnalités Fitliner",
+        "href": "/fr/features#feature-nutrition"
+      }
+    },
+    "shared-training-diary": {
+      "slug": "shared-training-diary",
+      "title": "Partager son carnet avec un coach : accès, commentaires et modifications",
+      "description": "Comprenez les différences entre invitation, lecture, collaboration et modification. Partagez vos séances sans ouvrir automatiquement vos données de santé, paiements ou messages.",
+      "eyebrow": "Guide pratique Fitliner",
+      "intro": "Un carnet partagé donne du contexte à votre prochain échange avec le coach. Chacun doit savoir qui peut lire, commenter ou modifier, et quelles propositions nécessitent la décision du propriétaire.",
+      "readingTime": "3 min de lecture",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Choisissez volontairement le destinataire et ses droits.",
+        "Une invitation n’est pas un accès accepté.",
+        "Commentaires et propositions diffèrent d’une modification directe.",
+        "Le carnet ne donne pas accès à la santé, aux paiements ou aux messages privés."
+      ],
+      "sections": [
+        {
+          "heading": "Définir l’objectif ensemble",
+          "paragraphs": [
+            "Déterminez si le coach doit simplement lire les séances, en discuter ou aider à modifier les notes. Fitliner distingue lecture, collaboration et modification. Accordez uniquement les droits nécessaires à votre accord, sans assimiler toute relation avec un coach à un accès intégral."
+          ]
+        },
+        {
+          "heading": "Vérifier l’invitation",
+          "paragraphs": [
+            "Utilisez la bonne adresse e-mail et contrôlez le statut de l’invitation. Une invitation en attente ne vaut pas autorisation acceptée. Vérifiez que le bon compte peut consulter le carnet prévu. Un profil public de coach ou une conversation ne donne pas ce droit à lui seul."
+          ]
+        },
+        {
+          "heading": "Séparer retours et modifications",
+          "paragraphs": [
+            "Un commentaire sert à expliquer le contexte ou poser une question. Le propriétaire peut examiner les propositions ; la modification directe dépend des droits accordés. Discutez du changement avant de l’accepter. Le partage ne prouve pas l’achat d’un coaching ou la réservation d’une séance."
+          ]
+        },
+        {
+          "heading": "Réexaminer les accès",
+          "paragraphs": [
+            "Vérifiez les droits actifs et révoquez les accès devenus inutiles. Ils sont distincts des informations de santé, paiements et conversations privées, qui ne sont pas automatiquement partagés. Avec un nouveau coach, commencez par examiner ensemble une seule séance enregistrée."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Voir les fonctionnalités Fitliner",
+        "href": "/fr/features#feature-trainers"
+      }
+    }
+  },
+  "zh-Hans": {
+    "workout-diary": {
+      "slug": "workout-diary",
+      "title": "训练日志：记录什么，怎样比较不同训练",
+      "description": "记录组数、重量、次数和训练背景，了解 Fitliner 的历史记录、个人训练离线保存以及向教练共享日志的方式。",
+      "eyebrow": "Fitliner 实用指南",
+      "intro": "有用的训练日志应回答两个问题：你实际完成了什么，下次想重复或讨论什么？持续一致的记录，比收集所有可能的数字更有帮助。",
+      "readingTime": "约 3 分钟阅读",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "记录实际完成的组，而不仅是训练计划。",
+        "比较相同动作、器械和计量单位。",
+        "更换设备前先确认同步已完成。",
+        "训练离线保存不等于健身房离线门禁。"
+      ],
+      "sections": [
+        {
+          "heading": "从可比较的记录开始",
+          "paragraphs": [
+            "每个完成的动作都应记录名称、负重、次数和组数。如果器械、动作变式或感受发生变化，补充简短备注。例如“划船，第 1 组，10 次，25 千克，换了器械”只是记录示例，并非推荐训练方案。"
+          ]
+        },
+        {
+          "heading": "结合背景阅读历史",
+          "paragraphs": [
+            "应在相近条件下比较记录。换了器械，或减少次数后举起更重的重量，并不能单独证明进步。可以根据之前的训练向教练提问，而不要把图表当作必须增加负重的自动指令。"
+          ]
+        },
+        {
+          "heading": "区分离线功能",
+          "paragraphs": [
+            "Fitliner 支持离线保存你本人尚未完成的训练，之后再同步。重新联网后，应先检查记录，再更换设备或清除本地应用数据。这不代表每个页面都能离线使用，也不代表拥有健身房门锁的离线开门权限。"
+          ]
+        },
+        {
+          "heading": "有意识地共享",
+          "paragraphs": [
+            "只有获得相应授权，教练才能通过历史记录了解你的日常训练。请核对接收者和权限。在动态中发布训练或已完成的目标，与授权教练查看日志是不同的决定。先准确记录一节训练，再到历史中核对结果。"
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "查看 Fitliner 功能",
+        "href": "/zh-Hans/features#feature-training"
+      }
+    },
+    "food-diary": {
+      "slug": "food-diary",
+      "title": "饮食日志：如何核对 AI 估算的热量与营养素",
+      "description": "学习记录餐食、核对份量并检查 AI 估算结果，了解 Fitliner 饮食日志能记录什么，以及估算数字的局限。",
+      "eyebrow": "Fitliner 实用指南",
+      "intro": "AI 饮食日志可以加快首次记录，但是否有用，取决于你能否识别并纠正数字背后的假设。先描述自己实际吃了什么，再检查系统提出的记录。",
+      "readingTime": "约 3 分钟阅读",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "描述食材和份量，不要只写菜名。",
+        "区分食物的生重与熟重。",
+        "AI 估算不是经过验证的营养测量。",
+        "不完整的日志不能代表全部摄入。"
+      ],
+      "sections": [
+        {
+          "heading": "清楚描述一餐",
+          "paragraphs": [
+            "Fitliner 支持文字记录餐食，并提供可供核对的 AI 估算。请说明食材、大致份量和重要烹饪细节。与只有“鸡肉和米饭”相比，补充数量、食用油和酱汁会减少不确定性。有包装营养信息时，可以参考包装。"
+          ]
+        },
+        {
+          "heading": "保存前核对",
+          "paragraphs": [
+            "检查识别的食物、数量、单位和营养值。生重与熟重不能直接互换。多人共享的菜肴中，有些配料可能无法准确计量。根据已知信息修正记录，不要把 AI 的肯定回答当作对未知份量的确认。"
+          ]
+        },
+        {
+          "heading": "正确理解每日合计",
+          "paragraphs": [
+            "日志可展示热量、宏量营养素、其他营养信息，以及相对于已保存目标的剩余摄入。遗漏餐食、饮料或配料会使概览不完整。个人目标和 AI 总结用于整理信息，不是诊断，也不保证特定结果。"
+          ]
+        },
+        {
+          "heading": "建立可重复的记录流程",
+          "paragraphs": [
+            "先记录一餐，核对内容，再确认其日期。下次吃类似食物时，应重新检查份量，而不是默认数字不变。本指南说明文字记录流程，不承诺条形码扫描或自动识别餐食照片。"
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "查看 Fitliner 功能",
+        "href": "/zh-Hans/features#feature-nutrition"
+      }
+    },
+    "shared-training-diary": {
+      "slug": "shared-training-diary",
+      "title": "与教练共享训练日志：查看、协作与修改权限",
+      "description": "了解日志邀请、查看、协作和编辑的区别，在不自动开放健康记录、付款信息或私人聊天的情况下与教练合作。",
+      "eyebrow": "Fitliner 实用指南",
+      "intro": "共享训练日志能为下次与教练交流提供背景。双方都应清楚谁可以查看、评论或编辑，以及哪些修改仍需日志所有者决定。",
+      "readingTime": "约 3 分钟阅读",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "明确选择接收者和权限级别。",
+        "发出邀请不等于对方已接受授权。",
+        "评论与修改建议不同于直接编辑。",
+        "日志权限不会开放健康记录、付款或私人聊天。"
+      ],
+      "sections": [
+        {
+          "heading": "先约定共享目的",
+          "paragraphs": [
+            "确定教练是只需阅读已完成的训练、参与讨论，还是协助编辑记录。Fitliner 区分查看、协作和编辑权限。应只授予双方约定所需的权限，而不是因为存在教练关系就给予完整访问权。"
+          ]
+        },
+        {
+          "heading": "核对邀请",
+          "paragraphs": [
+            "使用正确的电子邮箱并检查邀请状态。等待中的邀请不是已接受的权限。开始协作前，确认正确的账户能看到预期日志。仅有公开教练主页或消息对话，并不会授予日志访问权限。"
+          ]
+        },
+        {
+          "heading": "区分反馈和直接修改",
+          "paragraphs": [
+            "可以通过评论说明背景或提问。所有者可以审阅修改建议；能否直接编辑取决于已授予的权限。接受前应讨论修改意图。共享日志本身不代表已经购买教练服务或预约训练。"
+          ]
+        },
+        {
+          "heading": "关系变化时检查权限",
+          "paragraphs": [
+            "检查当前权限，并撤销不再需要的访问。日志权限与健康信息、付款及私人对话相互独立，不会自动共享这些内容。与新教练合作时，可以先一起查看一节已记录的训练，再决定是否扩大合作。"
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "查看 Fitliner 功能",
+        "href": "/zh-Hans/features#feature-trainers"
+      }
+    }
+  },
+  "pl": {
+    "workout-diary": {
+      "slug": "workout-diary",
+      "title": "Dziennik treningowy: co zapisywać i jak porównywać treningi",
+      "description": "Zapisuj serie, ciężary, powtórzenia i kontekst. Poznaj historię, zapis własnego treningu offline i udostępnianie dziennika trenerowi w Fitliner.",
+      "eyebrow": "Praktyczny poradnik Fitliner",
+      "intro": "Przydatny dziennik odpowiada na dwa pytania: co naprawdę wykonano i co warto powtórzyć lub omówić następnym razem? Spójne wpisy pomagają bardziej niż zbieranie wszystkich możliwych liczb.",
+      "readingTime": "3 min czytania",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Zapisuj wykonane serie, nie tylko plan.",
+        "Porównuj to samo ćwiczenie, sprzęt i jednostki.",
+        "Przed zmianą urządzenia sprawdź synchronizację.",
+        "Zapis treningu offline nie oznacza wejścia na siłownię offline."
+      ],
+      "sections": [
+        {
+          "heading": "Zacznij od porównywalnego wpisu",
+          "paragraphs": [
+            "Dla wykonanego ćwiczenia zapisz nazwę, obciążenie, powtórzenia i serie. Dodaj notatkę, gdy zmieni się maszyna, wariant ruchu lub odczucia. „Wiosłowanie, seria 1, 10 powtórzeń, 25 kg, inna maszyna” to przykład zapisu, a nie zalecany plan treningowy."
+          ]
+        },
+        {
+          "heading": "Czytaj historię z kontekstem",
+          "paragraphs": [
+            "Porównuj podobne warunki. Większy ciężar na innej maszynie lub przy mniejszej liczbie powtórzeń sam nie potwierdza postępu. Wykorzystaj poprzednie treningi do przygotowania pytań dla trenera; wykres nie jest automatycznym poleceniem zwiększenia obciążenia."
+          ]
+        },
+        {
+          "heading": "Rozróżniaj działanie offline",
+          "paragraphs": [
+            "Fitliner pozwala zapisać własny niedokończony trening offline i zsynchronizować go później. Po połączeniu sprawdź zapis, zanim zmienisz urządzenie lub usuniesz lokalne dane. Nie oznacza to działania wszystkich ekranów bez internetu ani uprawnienia do otwarcia drzwi siłowni offline."
+          ]
+        },
+        {
+          "heading": "Udostępniaj świadomie",
+          "paragraphs": [
+            "Trener może lepiej zrozumieć twoją rutynę po otrzymaniu odpowiedniego dostępu. Sprawdź odbiorcę i uprawnienia. Publikacja treningu lub osiągniętego celu to inna decyzja niż udostępnienie dziennika. Zacznij od dokładnego wpisu i sprawdź go w historii."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Zobacz funkcje Fitliner",
+        "href": "/pl/features#feature-training"
+      }
+    },
+    "food-diary": {
+      "slug": "food-diary",
+      "title": "Dziennik żywieniowy: jak sprawdzać kalorie i makra szacowane przez AI",
+      "description": "Naucz się zapisywać posiłki, sprawdzać porcje i weryfikować szacunki AI. Zobacz, co zapisuje Fitliner i czego same liczby nie potwierdzają.",
+      "eyebrow": "Praktyczny poradnik Fitliner",
+      "intro": "Dziennik z AI może przyspieszyć pierwszy wpis. Jego wartość zależy od tego, czy rozpoznasz i poprawisz założenia stojące za liczbami. Zacznij od tego, co faktycznie zjedzono, i sprawdź propozycję.",
+      "readingTime": "3 min czytania",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Opisuj składniki i porcję, nie tylko nazwę dania.",
+        "Rozróżniaj wagę produktu surowego i po ugotowaniu.",
+        "Szacunek AI nie jest zweryfikowanym pomiarem wartości odżywczych.",
+        "Niepełny dziennik nie opisuje całego spożycia."
+      ],
+      "sections": [
+        {
+          "heading": "Opisz posiłek zrozumiale",
+          "paragraphs": [
+            "Fitliner obsługuje tekstowe wpisy posiłków z szacunkami AI do sprawdzenia. Podaj składniki, przybliżone ilości i ważne szczegóły przygotowania. „Kurczak z ryżem” pozostawia więcej niewiadomych niż opis ilości, oleju i sosu. Korzystaj z danych na opakowaniu, jeśli je masz."
+          ]
+        },
+        {
+          "heading": "Zweryfikuj przed zapisem",
+          "paragraphs": [
+            "Sprawdź rozpoznany posiłek, ilość, jednostkę i wartości odżywcze. Waga przed i po gotowaniu nie jest zamienna. Przy wspólnych daniach nie zawsze znasz ilość wszystkich składników. Poprawiaj na podstawie znanych informacji; przekonująca odpowiedź AI nie potwierdza nieznanej porcji."
+          ]
+        },
+        {
+          "heading": "Uczciwie odczytuj sumy dzienne",
+          "paragraphs": [
+            "Dziennik może pokazać kalorie, makra, inne składniki odżywcze i pozostałe spożycie względem zapisanych celów. Brakujące posiłki, napoje lub dodatki sprawiają, że podsumowanie jest niepełne. Cele i podsumowania AI porządkują informacje; nie diagnozują i nie gwarantują wyniku."
+          ]
+        },
+        {
+          "heading": "Ustal powtarzalny proces",
+          "paragraphs": [
+            "Zapisz jeden posiłek, sprawdź go i upewnij się, że trafił do właściwego dnia. Przy podobnym posiłku ponownie oceń porcję, zamiast kopiować liczby bez sprawdzenia. Poradnik opisuje wpis tekstowy, nie obiecuje skanowania kodów kreskowych ani automatycznego rozpoznawania zdjęć jedzenia."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Zobacz funkcje Fitliner",
+        "href": "/pl/features#feature-nutrition"
+      }
+    },
+    "shared-training-diary": {
+      "slug": "shared-training-diary",
+      "title": "Udostępnianie dziennika trenerowi: dostęp, komentarze i zmiany",
+      "description": "Poznaj różnice między zaproszeniem, podglądem, współpracą i edycją. Udostępniaj treningi bez automatycznego otwierania danych zdrowotnych, płatności i rozmów.",
+      "eyebrow": "Praktyczny poradnik Fitliner",
+      "intro": "Wspólny dziennik daje trenerowi kontekst do kolejnej rozmowy. Najlepiej działa, gdy obie osoby wiedzą, kto może czytać, komentować lub edytować oraz jakie zmiany wymagają decyzji właściciela.",
+      "readingTime": "3 min czytania",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Świadomie wybierz odbiorcę i poziom uprawnień.",
+        "Zaproszenie nie oznacza zaakceptowanego dostępu.",
+        "Komentarze i propozycje zmian różnią się od bezpośredniej edycji.",
+        "Dostęp do dziennika nie otwiera zdrowia, płatności ani prywatnych rozmów."
+      ],
+      "sections": [
+        {
+          "heading": "Ustalcie cel współpracy",
+          "paragraphs": [
+            "Określcie, czy trener ma tylko czytać wykonane treningi, omawiać je czy pomagać w edycji. Fitliner rozróżnia podgląd, współpracę i edycję. Nadaj tylko prawa potrzebne do waszych ustaleń; relacja z trenerem nie oznacza automatycznie pełnego dostępu."
+          ]
+        },
+        {
+          "heading": "Sprawdź zaproszenie",
+          "paragraphs": [
+            "Użyj właściwego adresu e-mail i sprawdź stan zaproszenia. Oczekujące zaproszenie nie jest zaakceptowanym uprawnieniem. Potwierdź, że właściwe konto widzi odpowiedni dziennik. Publiczny profil trenera ani rozmowa w komunikatorze same nie udzielają dostępu."
+          ]
+        },
+        {
+          "heading": "Oddziel komentarz od edycji",
+          "paragraphs": [
+            "Komentarzem wyjaśnisz kontekst lub zadasz pytanie. Właściciel może ocenić propozycje zmian; bezpośrednia edycja zależy od nadanego prawa. Przed akceptacją omówcie intencję zmiany. Udostępnienie nie potwierdza zakupu usługi ani rezerwacji treningu."
+          ]
+        },
+        {
+          "heading": "Regularnie przeglądaj uprawnienia",
+          "paragraphs": [
+            "Sprawdzaj aktywne prawa i cofaj niepotrzebny dostęp. Uprawnienia dziennika są oddzielne od danych zdrowotnych, płatności i prywatnych rozmów, których automatycznie nie udostępniają. Z nowym trenerem najpierw omów jeden zapisany trening, zanim rozszerzycie współpracę."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Zobacz funkcje Fitliner",
+        "href": "/pl/features#feature-trainers"
+      }
+    }
+  },
+  "hu": {
+    "workout-diary": {
+      "slug": "workout-diary",
+      "title": "Edzésnapló: mit rögzíts, és hogyan hasonlítsd össze az edzéseket?",
+      "description": "Rögzítsd a sorozatokat, súlyokat, ismétléseket és körülményeket. Ismerd meg a Fitliner előzményeit, az offline edzésmentést és az edzői megosztást.",
+      "eyebrow": "Gyakorlati Fitliner útmutató",
+      "intro": "Egy hasznos edzésnapló két kérdésre válaszol: mit végeztél el ténylegesen, és mit ismételnél vagy beszélnél meg legközelebb? A következetes feljegyzések többet érnek minden lehetséges szám összegyűjtésénél.",
+      "readingTime": "3 perc olvasás",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Az elvégzett sorozatokat rögzítsd, ne csak a tervet.",
+        "Azonos gyakorlatot, eszközt és mértékegységet hasonlíts össze.",
+        "Eszközváltás előtt ellenőrizd a szinkronizálást.",
+        "Az offline edzésmentés nem jelent offline teremnyitást."
+      ],
+      "sections": [
+        {
+          "heading": "Kezdd összehasonlítható feljegyzéssel",
+          "paragraphs": [
+            "Minden elvégzett gyakorlatnál jegyezd fel a nevet, terhelést, ismétléseket és sorozatokat. Írj rövid megjegyzést, ha más gépet, mozgásváltozatot használtál, vagy megváltozott az érzet. Az „evezés, 1. sorozat, 10 ismétlés, 25 kg, másik gép” rögzítési példa, nem edzéselőírás."
+          ]
+        },
+        {
+          "heading": "Az előzményeket összefüggésükben olvasd",
+          "paragraphs": [
+            "Hasonló körülményeket vess össze. A nagyobb súly más gépen vagy kevesebb ismétléssel önmagában nem bizonyít fejlődést. A korábbi edzések alapján kérdéseket fogalmazhatsz meg az edződnek; a grafikon nem automatikus utasítás a terhelés növelésére."
+          ]
+        },
+        {
+          "heading": "Tudd, mi működik offline",
+          "paragraphs": [
+            "A Fitliner a saját, még be nem fejezett edzésed offline mentését és későbbi szinkronizálását támogatja. Újracsatlakozás után ellenőrizd a bejegyzést, mielőtt eszközt váltasz vagy törlöd a helyi adatokat. Ez nem jelenti minden képernyő offline működését vagy az edzőterem internet nélküli nyitásának jogát."
+          ]
+        },
+        {
+          "heading": "Tudatosan oszd meg az adatokat",
+          "paragraphs": [
+            "Az edző megfelelő engedéllyel jobban megértheti az edzéstörténetedet. Ellenőrizd a címzettet és jogosultságait. Egy edzés vagy elért cél közzététele más döntés, mint hozzáférést adni a naplóhoz. Kezdj egy pontos bejegyzéssel, majd ellenőrizd az előzményekben."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "A Fitliner funkcióinak megtekintése",
+        "href": "/hu/features#feature-training"
+      }
+    },
+    "food-diary": {
+      "slug": "food-diary",
+      "title": "Étkezési napló: az AI kalória- és makróbecsléseinek ellenőrzése",
+      "description": "Tanuld meg az étkezések rögzítését, az adagok ellenőrzését és az AI-becslések áttekintését. Ismerd meg, mit rögzít a Fitliner, és mire nem bizonyíték egy becslés.",
+      "eyebrow": "Gyakorlati Fitliner útmutató",
+      "intro": "Az AI-alapú étkezési napló felgyorsíthatja az első bejegyzést. Hasznossága azon múlik, felismered-e és javítod-e a számok mögötti feltételezéseket. Abból indulj ki, amit ténylegesen ettél, majd nézd át a javaslatot.",
+      "readingTime": "3 perc olvasás",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Az összetevőket és az adagot írd le, ne csak az étel nevét.",
+        "Különböztesd meg a nyers és az elkészített étel tömegét.",
+        "Az AI-becslés nem ellenőrzött tápanyagmérés.",
+        "A hiányos napló nem mutatja a teljes beviteledet."
+      ],
+      "sections": [
+        {
+          "heading": "Írd le érthetően az étkezést",
+          "paragraphs": [
+            "A Fitliner szöveges étkezésrögzítést és ellenőrizhető AI-becslést támogat. Add meg az összetevőket, a hozzávetőleges mennyiségeket és a fontos elkészítési részleteket. A „csirke rizzsel” több bizonytalanságot hagy, mint a mennyiség, olaj és szósz leírása. Ha rendelkezésre áll, használd a csomagolás adatait."
+          ]
+        },
+        {
+          "heading": "Mentés előtt ellenőrizd",
+          "paragraphs": [
+            "Nézd át a felismert ételt, mennyiséget, mértékegységet és tápértékeket. A nyers és főtt tömeg nem cserélhető fel. Egy közösen fogyasztott étel minden összetevőjét nem mindig tudod pontosan meghatározni. Az ismert adatok alapján javíts; egy magabiztos AI-válasz nem igazolja az ismeretlen adagot."
+          ]
+        },
+        {
+          "heading": "A napi összegeket helyesen értelmezd",
+          "paragraphs": [
+            "A napló megjelenítheti a kalóriákat, makrókat, további tápanyagokat és az elmentett célokhoz viszonyított fennmaradó bevitelt. A kihagyott ételek, italok vagy kiegészítések hiányossá teszik az áttekintést. A célok és AI-összefoglalók információt rendeznek, nem diagnózist vagy eredménygaranciát adnak."
+          ]
+        },
+        {
+          "heading": "Alakíts ki ismételhető rutint",
+          "paragraphs": [
+            "Rögzíts egy étkezést, ellenőrizd, majd nézd meg, hogy a megfelelő naphoz került-e. Hasonló ételnél ismét vizsgáld meg az adagot a számok automatikus átvétele helyett. Ez az útmutató szöveges bevitelről szól; nem ígér vonalkódolvasást vagy ételfotók automatikus felismerését."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "A Fitliner funkcióinak megtekintése",
+        "href": "/hu/features#feature-nutrition"
+      }
+    },
+    "shared-training-diary": {
+      "slug": "shared-training-diary",
+      "title": "Edzésnapló megosztása edzővel: hozzáférés és módosítások",
+      "description": "Ismerd meg a meghívás, megtekintés, együttműködés és szerkesztés különbségeit. Oszd meg edzéseidet egészségügyi adatok, fizetések és beszélgetések automatikus megnyitása nélkül.",
+      "eyebrow": "Gyakorlati Fitliner útmutató",
+      "intro": "A megosztott edzésnapló hátteret ad a következő edzői beszélgetéshez. Akkor működik jól, ha mindketten tudjátok, ki olvashat, kommentelhet vagy szerkeszthet, és mihez kell a tulajdonos döntése.",
+      "readingTime": "3 perc olvasás",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "takeaways": [
+        "Tudatosan válaszd ki a címzettet és a hozzáférési szintet.",
+        "A meghívó nem azonos az elfogadott hozzáféréssel.",
+        "A megjegyzés és módosítási javaslat nem közvetlen szerkesztés.",
+        "A naplóhozzáférés nem nyitja meg az egészségügyi adatokat, fizetéseket vagy privát beszélgetéseket."
+      ],
+      "sections": [
+        {
+          "heading": "Egyezzetek meg a célban",
+          "paragraphs": [
+            "Döntsétek el, hogy az edző csak olvassa az elvégzett edzéseket, megbeszéli őket, vagy a szerkesztésben is segít. A Fitliner külön kezeli a megtekintési, együttműködési és szerkesztési jogokat. Csak a megállapodáshoz szükséges hozzáférést add meg, ne automatikusan teljes jogosultságot."
+          ]
+        },
+        {
+          "heading": "Ellenőrizd a meghívást",
+          "paragraphs": [
+            "Használd a megfelelő e-mail-címet, és nézd meg a meghívás állapotát. A függő meghívó még nem elfogadott engedély. Ellenőrizd, hogy a helyes fiók a kívánt naplót látja-e. Egy nyilvános edzői profil vagy üzenetváltás önmagában nem ad naplóhozzáférést."
+          ]
+        },
+        {
+          "heading": "Különítsd el a visszajelzést a szerkesztéstől",
+          "paragraphs": [
+            "Megjegyzésben összefüggést vagy kérdést fogalmazhatsz meg. A módosítási javaslatot a tulajdonos ellenőrizheti; a közvetlen szerkesztés a megadott jogtól függ. Elfogadás előtt beszéljétek meg a szándékot. A megosztás önmagában nem igazol szolgáltatásvásárlást vagy edzésfoglalást."
+          ]
+        },
+        {
+          "heading": "Nézd át a hozzáféréseket",
+          "paragraphs": [
+            "Ellenőrizd az aktív jogosultságokat, és vond vissza a szükségtelent. A naplóengedélyek elkülönülnek az egészségügyi információktól, fizetésektől és privát beszélgetésektől; ezeket nem osztják meg automatikusan. Új edzővel először egy rögzített edzést nézzetek át közösen."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "A Fitliner funkcióinak megtekintése",
+        "href": "/hu/features#feature-trainers"
+      }
+    }
+  }
+}

@@ -25,7 +25,7 @@ export default function RoleGateway({ locale }: { locale: string }) {
         {cards.map((card, i) => (
           <Link
             key={audiences[i].path}
-            href={i === 0 ? "/sk/zacat" : `/${locale}/${audiences[i].path}`}
+            href={i === 0 ? (locale === "sk" ? "/sk/zacat" : `/${locale}/features#feature-training`) : `/${locale}/${audiences[i].path}`}
             className="group flex flex-col overflow-hidden rounded-[28px] border border-white/10 bg-gradient-to-br from-[#211a33] to-[#15131c] transition hover:border-[#9a70ff] focus-visible:outline-2 focus-visible:outline-[#c4b5fd] motion-safe:hover:-translate-y-1"
           >
             <div className="relative aspect-[3/2] overflow-hidden">

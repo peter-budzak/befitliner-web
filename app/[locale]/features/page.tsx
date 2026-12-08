@@ -10,6 +10,7 @@ import { isSiteLocale } from "@/lib/seo";
 import { FEATURE_LOCALES, featureCopy, isFeatureLocale } from "@/lib/features";
 import { PARTNER_LANGUAGE_NAMES } from "@/lib/partners/locales";
 import "./features.css";
+import {guideLabels, GUIDES, type GuideSlug} from "@/lib/guides";
 
 type Props = { params: Promise<{ locale: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -28,6 +29,7 @@ export default async function Features({ params }: Props) {
   const { locale } = await params;
   if (!isFeatureLocale(locale)) notFound();
   const t = featureCopy(locale);
+  const guides = guideLabels(locale);
   const homeLocale = isSiteLocale(locale) ? locale : "en";
   const ios =
     process.env.NEXT_PUBLIC_APPSTORE_URL ||
@@ -54,7 +56,7 @@ export default async function Features({ params }: Props) {
           </summary>
           <div>
             {FEATURE_LOCALES.map((l) => (
-              <Link
+              <a
                 key={l}
                 href={`/${l}/features`}
                 lang={l}
@@ -62,7 +64,7 @@ export default async function Features({ params }: Props) {
                 aria-current={l === locale ? "page" : undefined}
               >
                 {PARTNER_LANGUAGE_NAMES[l]}
-              </Link>
+              </a>
             ))}
           </div>
         </details>
@@ -136,6 +138,8 @@ export default async function Features({ params }: Props) {
                   (locale === "pl" && related === "gyms")
                     ? locale
                     : "en";
+                const guideSlug: GuideSlug | undefined = ({training: 'workout-diary', nutrition: 'food-diary', trainers: 'shared-training-diary', health: 'health-report-timeline', owners: 'gym-management-software-checklist', gyms: 'phone-gym-access'} as Partial<Record<string,GuideSlug>>)[id];
+                const guide = guideSlug ? GUIDES[locale][guideSlug] : undefined;
                 return (
                   <article
                     className={`feature-card ${g.id === "highlights" ? "feature-card-highlight" : ""}`}
@@ -168,6 +172,7 @@ export default async function Features({ params }: Props) {
                           <li key={text}>{text}</li>
                         ))}
                       </ul>
+                      {guide && <Link className="features-text-link feature-related" href={`/${locale}/guides/${guide.slug}`}>{guide.title} ↗</Link>}
                       {related && (
                         <Link
                           className="features-text-link feature-related"
@@ -185,6 +190,7 @@ export default async function Features({ params }: Props) {
             </div>
           </section>
         ))}
+        <section className="features-availability" aria-labelledby="feature-guides"><h2 id="feature-guides">{guides.guides}</h2><p>{guides.intro}</p><Link className="features-text-link" href={`/${locale}/guides`}>{guides.heading} ↗</Link></section>
         <aside className="features-availability" id="availability">
           <h2>{t.availabilityTitle}</h2>
           <p>{t.availability}</p>

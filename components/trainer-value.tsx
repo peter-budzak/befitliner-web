@@ -16,7 +16,7 @@ const benefitIcons = [
   "M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14M6 9h3m6 0h3M6 13h3m6 0h3",
 ];
 
-export function TrainerIntro({ locale, onNext }: { locale: string; onNext: () => void }) {
+export function TrainerIntro({ locale, onNext, ready = true }: { locale: string; onNext: () => void; ready?: boolean }) {
   const copy = trainerIntroCopy[locales.find((item) => item === locale) ?? "en"];
 
   function startProfile() {
@@ -29,6 +29,7 @@ export function TrainerIntro({ locale, onNext }: { locale: string; onNext: () =>
       type="button"
       className={`${cta} flex items-center justify-between gap-3 text-left shadow-[0_8px_40px_-12px_#7947ff]`}
       onClick={startProfile}
+      disabled={!ready}
     >
       {copy.start}
       <span aria-hidden="true">↗</span>
