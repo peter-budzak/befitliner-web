@@ -3,10 +3,10 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import JsonLd from '@/components/seo/json-ld';
-import {OPEN_GRAPH_LOCALES, SITE_URL} from '@/lib/seo';
+import {gymAlternates, gymOrigin} from '@/lib/gym-discovery';
+import {LOCALES, OPEN_GRAPH_LOCALES, SITE_URL} from '@/lib/seo';
 import { supabase } from '@/lib/supabase';
 
-const LOCALES = ['en', 'sk', 'de', 'es', 'fr', 'zh-Hans'] as const;
 const LOCALE_LABELS: Record<(typeof LOCALES)[number], string> = {
   en: 'EN',
   sk: 'SK',
@@ -364,10 +364,6 @@ function gymPageMetaTitle(gymName: string, locale: string) {
   return `${gymName} – open the gym with Fitliner`;
 }
 
-function gymPageMetaDescription(copy: Copy) {
-  return `${copy.titleBody} ${copy.benefits}`;
-}
-
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const resolvedParams = params instanceof Promise ? await params : params;
   const slug = resolvedParams.slug;
@@ -392,13 +388,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   const title = gymPageMetaTitle(gym.name, locale);
-  const description = gymPageMetaDescription(copy);
-  const url = `https://${gym.slug}.befitliner.com/${locale}`;
+  const location = [gym.name, gym.address?.trim()].filter(Boolean).join(' · ');
+  const description = `${location}. ${copy.titleBody}`;
+  const url = `${gymOrigin(gym.slug)}/${locale}`;
   const imageUrl = `${SITE_URL}/og/gym-default.png`;
-  const languages = Object.fromEntries([
-    ...LOCALES.map((item) => [item, `https://${gym.slug}.befitliner.com/${item}`]),
-    ['x-default', `https://${gym.slug}.befitliner.com/sk`],
-  ]);
+  const languages = gymAlternates(gym.slug);
 
   return {
     title: {absolute: title},
@@ -482,7 +476,7 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
   const tiktokUrl = cleanUrl(gym.tiktok);
   const promotion = promotions?.[0];
   const videoEmbedUrl = youtubeEmbedUrl(gym.public_video_url);
-  const gymUrl = `https://${gym.slug}.befitliner.com/${locale}`;
+  const gymUrl = `${gymOrigin(gym.slug)}/${locale}`;
   const sameAs = [websiteUrl, facebookUrl, instagramUrl, tiktokUrl].filter((value): value is string => Boolean(value));
   const gymSchema: Record<string, unknown> = {
     '@context': 'https://schema.org',
@@ -513,7 +507,7 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
       <section className="mx-auto flex min-h-screen w-full max-w-3xl flex-col px-6 py-8 sm:px-8">
         <header className="mb-10 flex items-center justify-between gap-4">
           <Link
-            href={`/${locale}`}
+            href={`${SITE_URL}/${locale}`}
             className="inline-flex items-start text-white hover:text-white/85"
             aria-label="Fitliner homepage"
           >
@@ -532,7 +526,8 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
               return (
                 <Link
                   key={targetLocale}
-                  href={`/g/${slug}/${targetLocale}`}
+                  href={`${gymOrigin(gym.slug)}/${targetLocale}`}
+                  hrefLang={targetLocale}
                   aria-current={isActive ? 'page' : undefined}
                   className={[
                     'rounded-full border px-3 py-1.5 text-[11px] font-bold transition',
@@ -558,7 +553,8 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
                 return (
                   <Link
                     key={targetLocale}
-                    href={`/g/${slug}/${targetLocale}`}
+                    href={`${gymOrigin(gym.slug)}/${targetLocale}`}
+                    hrefLang={targetLocale}
                     aria-current={isActive ? 'page' : undefined}
                     className={[
                       'block rounded-xl px-3 py-2 text-sm font-bold transition',

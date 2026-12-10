@@ -341,13 +341,21 @@ export default function TrainerJoin({
     autoSaveRequest.current = draft.request;
     void finish();
   }, [callback, callbackReady, draft, done, slugConflict, userEmail, finish]);
+  if (!draft && callback) {
+    return <main className="min-h-screen bg-[#111015] text-white p-10" aria-busy="true">FITLINER</main>;
+  }
   if (!draft)
     return (
       <main
         className="min-h-screen bg-[#111015] text-white p-10"
         aria-busy="true"
       >
-        FITLINER
+        <div className="mx-auto max-w-xl">
+          <Link href={`/${locale}`} className="font-extrabold tracking-[.22em]">FITLINER</Link>
+          <section className="pt-12 pb-10">
+            <TrainerIntro locale={locale} onNext={() => {}} ready={false} />
+          </section>
+        </div>
       </main>
     );
   const questions = fieldKeys.filter(

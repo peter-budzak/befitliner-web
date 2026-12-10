@@ -1,6 +1,10 @@
-export const GUIDE_LOCALES = ['en', 'sk'] as const;
+import newArticles from '@/messages/guides/articles.json';
+import guideUi from '@/messages/guides/ui.json';
+import {absoluteUrl} from './seo';
+
+export const GUIDE_LOCALES = ['en', 'sk', 'de', 'es', 'fr', 'zh-Hans', 'pl', 'hu'] as const;
 export type GuideLocale = (typeof GUIDE_LOCALES)[number];
-export const GUIDE_SLUGS = ['phone-gym-access', 'gym-management-software-checklist', 'health-report-timeline'] as const;
+export const GUIDE_SLUGS = ['phone-gym-access', 'gym-management-software-checklist', 'health-report-timeline', 'workout-diary', 'food-diary', 'shared-training-diary'] as const;
 export type GuideSlug = (typeof GUIDE_SLUGS)[number];
 
 export type GuideSection = {
@@ -16,12 +20,14 @@ export type Guide = {
   eyebrow: string;
   intro: string;
   readingTime: string;
+  publishedAt?: string;
+  modifiedAt?: string;
   takeaways: string[];
   sections: GuideSection[];
   relatedProduct: {label: string; href: string};
 };
 
-export const GUIDES: Record<GuideLocale, Record<GuideSlug, Guide>> = {
+const LEGACY_GUIDES: Record<'en' | 'sk', Partial<Record<GuideSlug, Guide>>> = {
   en: {
     'phone-gym-access': {
       slug: 'phone-gym-access',
@@ -217,3 +223,17 @@ export function isGuideLocale(value: string): value is GuideLocale {
 export function isGuideSlug(value: string): value is GuideSlug {
   return GUIDE_SLUGS.includes(value as GuideSlug);
 }
+
+
+export const GUIDES = Object.fromEntries(GUIDE_LOCALES.map(locale => [locale, {
+  ...(locale === 'en' || locale === 'sk' ? LEGACY_GUIDES[locale] : {}),
+  ...newArticles[locale],
+}])) as Record<GuideLocale, Partial<Record<GuideSlug, Guide>>>;
+export const guideLabels = (locale: GuideLocale) => guideUi[locale];
+export const guidesForLocale = (locale: GuideLocale): Guide[] => Object.values(GUIDES[locale]).filter((guide): guide is Guide => Boolean(guide));
+export function guideLanguages(slug?: string) {
+  const locales = GUIDE_LOCALES.filter(locale => !slug || Boolean(GUIDES[locale][slug as GuideSlug]));
+  const suffix = slug ? `/${slug}` : '';
+  return Object.fromEntries([...locales.map(locale => [locale, absoluteUrl(`/${locale}/guides${suffix}`)]), ['x-default', absoluteUrl(`/en/guides${suffix}`)]]);
+}
+export const guideHome = (locale: GuideLocale) => locale === 'pl' || locale === 'hu' ? `/${locale}/features` : `/${locale}`;

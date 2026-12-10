@@ -1,6 +1,17 @@
 import {notFound} from 'next/navigation';
 import TrainerJoin from '@/components/trainer-join';
-import {isSiteLocale,pageMetadata} from '@/lib/seo';
-import {joinCopy} from '@/lib/trainer-join-copy';
-export async function generateMetadata({params}:{params:Promise<{locale:string}>}){const {locale}=await params;if(!isSiteLocale(locale))return {};const t=joinCopy(locale);return pageMetadata({locale,path:'trainers',title:t.intro,description:t.introBody});}
-export default async function Page({params}:{params:Promise<{locale:string}>}){const {locale}=await params;if(!isSiteLocale(locale))notFound();return <TrainerJoin locale={locale}/>;}
+import {isSiteLocale, pageMetadata, TRAINERS_SEO} from '@/lib/seo';
+
+type PageProps = {params: Promise<{locale: string}>};
+
+export async function generateMetadata({params}: PageProps) {
+  const {locale} = await params;
+  if (!isSiteLocale(locale)) return {};
+  return pageMetadata({locale, path: 'trainers', ...TRAINERS_SEO[locale]});
+}
+
+export default async function Page({params}: PageProps) {
+  const {locale} = await params;
+  if (!isSiteLocale(locale)) notFound();
+  return <TrainerJoin locale={locale}/>;
+}

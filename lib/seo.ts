@@ -10,11 +10,13 @@ export type SiteLocale = (typeof LOCALES)[number];
 // Polish currently has a dedicated gym landing page only.
 export const GYM_LOCALES = [...LOCALES, 'pl'] as const;
 export type GymLocale = (typeof GYM_LOCALES)[number];
+export type ContentLocale = GymLocale | 'hu';
 export function isGymLocale(value: string): value is GymLocale {
   return GYM_LOCALES.includes(value as GymLocale);
 }
 
-export const LANGUAGE_TAGS: Record<GymLocale, string> = {
+export const LANGUAGE_TAGS: Record<ContentLocale, string> = {
+  hu: 'hu',
   pl: 'pl',
   en: 'en',
   sk: 'sk',
@@ -24,7 +26,8 @@ export const LANGUAGE_TAGS: Record<GymLocale, string> = {
   'zh-Hans': 'zh-Hans'
 };
 
-export const OPEN_GRAPH_LOCALES: Record<GymLocale, string> = {
+export const OPEN_GRAPH_LOCALES: Record<ContentLocale, string> = {
+  hu: 'hu_HU',
   pl: 'pl_PL',
   en: 'en_US',
   sk: 'sk_SK',
@@ -115,6 +118,33 @@ export const GYMS_SEO: Record<SiteLocale, {title: string; description: string}> 
   }
 };
 
+export const TRAINERS_SEO: Record<SiteLocale, {title: string; description: string}> = {
+  sk: {
+    title: 'Rezervačný systém pre osobných trénerov | Fitliner',
+    description: 'Ponúkni osobné tréningy aj skupinové lekcie na vlastnej stránke. Klienti si vyberú termín a zaplatia online. Rezervácie uvidíš v kalendári.'
+  },
+  en: {
+    title: 'Online Booking for Personal Trainers | Fitliner',
+    description: 'List personal training sessions and group classes on your own booking page. Clients choose a time and pay online. Confirmed bookings appear in your calendar.'
+  },
+  de: {
+    title: 'Online-Buchung für Personal Trainer | Fitliner',
+    description: 'Biete Einzeltrainings und Gruppenkurse auf deiner Buchungsseite an. Deine Kunden wählen einen Termin und bezahlen online. Alle Buchungen siehst du im Kalender.'
+  },
+  es: {
+    title: 'Reservas online para entrenadores personales | Fitliner',
+    description: 'Ofrece entrenamientos personales y clases en grupo en tu página de reservas. Tus clientes eligen un horario y pagan online. Consulta las reservas en tu calendario.'
+  },
+  fr: {
+    title: 'Réservation en ligne pour coachs sportifs | Fitliner',
+    description: 'Proposez des séances individuelles et des cours collectifs sur votre page. Vos clients réservent et paient en ligne. Retrouvez les réservations dans votre agenda.'
+  },
+  'zh-Hans': {
+    title: '私人教练在线课程预约系统 | Fitliner',
+    description: '在专属预约页面展示私教课和团体课。客户可以选择时间并在线付款，你可以在日历中查看已确认的预约。'
+  }
+};
+
 export const SUPPORT_SEO: Record<SiteLocale, {title: string; description: string}> = {
   en: {title: 'Fitliner Support', description: 'Get help with the Fitliner app, sign-in, gym access, memberships, payments, Health Card or your account.'},
   sk: {title: 'Fitliner podpora', description: 'Pomoc s aplikáciou Fitliner, prihlásením, vstupom do fitka, členstvom, platbou, Zdravotnou kartou alebo účtom.'},
@@ -150,7 +180,7 @@ export function pageMetadata({
   index = true,
   languages = localizedAlternates(path)
 }: {
-  locale: GymLocale;
+  locale: ContentLocale;
   path?: string;
   title: string;
   description: string;
@@ -184,7 +214,7 @@ export function pageMetadata({
       title,
       description,
       locale: OPEN_GRAPH_LOCALES[locale],
-      alternateLocale: (path === 'gyms' ? GYM_LOCALES : LOCALES).filter((item) => item !== locale).map((item) => OPEN_GRAPH_LOCALES[item]),
+      alternateLocale: Object.keys(languages).filter((item) => item !== locale && item !== 'x-default' && item in OPEN_GRAPH_LOCALES).map((item) => OPEN_GRAPH_LOCALES[item as ContentLocale]),
       images: [{url: imageUrl, width: 1200, height: 630, alt: title}]
     },
     twitter: {

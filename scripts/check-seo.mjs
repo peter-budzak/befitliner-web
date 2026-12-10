@@ -24,6 +24,9 @@ if (!robots.body.includes(`Sitemap: ${canonicalOrigin}/sitemap.xml`)) {
 const sitemap = await fetchText('/sitemap.xml');
 if (!sitemap.body.includes(`<loc>${canonicalOrigin}/en</loc>`)) errors.push('/sitemap.xml: missing English home');
 if (sitemap.body.includes('http://localhost')) errors.push('/sitemap.xml: contains localhost URL');
+if (/\/(members|zacat)(?:<\/loc>|")/.test(sitemap.body)) {
+  errors.push('/sitemap.xml: includes a retired member URL or the noindex start page');
+}
 
 const indexNowKeyFile = await fetchText(`/${indexNowKey}.txt`);
 if (indexNowKeyFile.body.trim() !== indexNowKey) {
@@ -33,11 +36,12 @@ if (indexNowKeyFile.body.trim() !== indexNowKey) {
 const indexable = locales.flatMap((locale) => [
   {path: `/${locale}`, alternates: 7},
   {path: `/${locale}/health`, alternates: 7},
-  {path: `/${locale}/gyms`, alternates: 7}
+  {path: `/${locale}/gyms`, alternates: 8}
 ]);
+indexable.push({path: '/pl/gyms', alternates: 8});
 
 for (const locale of ['en', 'sk']) {
-  indexable.push({path: `/${locale}/guides`, alternates: 3});
+  indexable.push({path: `/${locale}/guides`, alternates: 9});
   for (const slug of guideSlugs) indexable.push({path: `/${locale}/guides/${slug}`, alternates: 3});
 }
 
