@@ -60,11 +60,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ]);
 
   const guides: MetadataRoute.Sitemap = GUIDE_LOCALES.flatMap(locale => [
-    {url:absoluteUrl(`/${locale}/guides`),lastModified:new Date('2026-12-08T00:00:00Z'),changeFrequency:'monthly' as const,priority:0.75,alternates:{languages:guideLanguages()}},
+    {url:absoluteUrl(`/${locale}/guides`),lastModified:new Date('2026-12-10T00:00:00Z'),changeFrequency:'monthly' as const,priority:0.75,alternates:{languages:guideLanguages()}},
     ...guidesForLocale(locale).map(guide=>({url:absoluteUrl(`/${locale}/guides/${guide.slug}`),lastModified:new Date(guide.modifiedAt ?? guide.publishedAt ?? '2026-07-28T00:00:00Z'),changeFrequency:'yearly' as const,priority:0.7,alternates:{languages:guideLanguages(guide.slug)}}))
   ]);
 
-  return [...FEATURE_LOCALES.map(locale=>({url:absoluteUrl(`/${locale}/features`),lastModified:new Date('2026-12-08T00:00:00Z'),changeFrequency:'monthly' as const,priority:0.85,alternates:{languages:featureAlternates()},images:[socialImage("features",locale)]})), ...PARTNER_LOCALES.map(locale=>({url:absoluteUrl(`/${locale}/partners`),lastModified:new Date('2026-11-01T00:00:00Z'),changeFrequency:'monthly' as const,priority:0.8,alternates:{languages:partnerAlternates()},images:[socialImage("partners",locale)]})), ...productPages, {
+  return [...FEATURE_LOCALES.map(locale=>({url:absoluteUrl(`/${locale}/features`),lastModified:new Date('2026-12-10T00:00:00Z'),changeFrequency:'monthly' as const,priority:0.85,alternates:{languages:featureAlternates()},images:[socialImage("features",locale)]})), ...PARTNER_LOCALES.map(locale=>({url:absoluteUrl(`/${locale}/partners`),lastModified:new Date('2026-11-01T00:00:00Z'),changeFrequency:'monthly' as const,priority:0.8,alternates:{languages:partnerAlternates()},images:[socialImage("partners",locale)]})), ...productPages, {
     url: absoluteUrl('/pl/gyms'),
     lastModified: new Date('2026-10-01T00:00:00Z'),
     changeFrequency: 'monthly',
