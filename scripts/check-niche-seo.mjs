@@ -3,7 +3,6 @@ import fs from "node:fs";
 const origin = "https://www.befitliner.com";
 const base = process.env.SEO_BASE_URL || "http://127.0.0.1:3128";
 const locales = ["en", "sk", "de", "es", "fr", "zh-Hans", "pl", "hu"];
-const slugs = ["workout-diary", "food-diary", "shared-training-diary"];
 const copy = JSON.parse(
   fs.readFileSync("messages/guides/articles.json", "utf8"),
 );
@@ -57,7 +56,7 @@ for (const locale of locales) {
     features.body.includes(`href="/${locale}/guides"`),
     locale + " hub inbound link",
   );
-  for (const slug of slugs) {
+  for (const slug of Object.keys(copy[locale])) {
     const path = `/${locale}/guides/${slug}`,
       page = pages.find((p) => p.path === path);
     assert.ok(page, path);
@@ -77,7 +76,7 @@ for (const locale of locales) {
       path + " feature inbound link",
     );
     assert.ok(
-      page.body.includes("2026-12-08"),
+      page.body.includes(copy[locale][slug].publishedAt),
       path + " actual publication date",
     );
     assert.ok(page.body.includes("datePublished"), path + " Article date");
@@ -117,9 +116,13 @@ for (const locale of ["en", "sk"]) {
   );
   assert.equal(
     alternates(page.body),
-    3,
-    "legacy guides only advertise actual translations",
+    9,
+    "gym guides advertise all eight actual translations",
   );
+}
+for (const locale of ["en", "sk"]) {
+  const page = pages.find(p => p.path === `/${locale}/guides/health-report-timeline`);
+  assert.equal(alternates(page.body), 3, "medical guide keeps only actual translations");
 }
 const unavailable = await get("/pl/guides/health-report-timeline");
 assert.equal(
@@ -131,7 +134,7 @@ console.log(
   JSON.stringify(
     {
       canonicalPages: pages.length,
-      newArticles: locales.length * slugs.length,
+      catalogueArticles: locales.reduce((total, locale) => total + Object.keys(copy[locale]).length, 0),
       guideHubs: locales.length,
       trainerSsrPages: 6,
       memberAliasRedirects: 6,

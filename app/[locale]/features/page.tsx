@@ -138,8 +138,18 @@ export default async function Features({ params }: Props) {
                   (locale === "pl" && related === "gyms")
                     ? locale
                     : "en";
-                const guideSlug: GuideSlug | undefined = ({training: 'workout-diary', nutrition: 'food-diary', trainers: 'shared-training-diary', health: 'health-report-timeline', owners: 'gym-management-software-checklist', gyms: 'phone-gym-access'} as Partial<Record<string,GuideSlug>>)[id];
-                const guide = guideSlug ? GUIDES[locale][guideSlug] : undefined;
+                const guideSlugs = ({
+                  training: ['workout-diary'],
+                  nutrition: ['food-diary'],
+                  trainers: ['shared-training-diary', 'personal-trainer-profile'],
+                  health: ['health-report-timeline'],
+                  owners: ['gym-management-software-checklist'],
+                  gyms: ['phone-gym-access'],
+                } as Partial<Record<string, GuideSlug[]>>)[id] ?? [];
+                const relatedGuides = guideSlugs.flatMap(slug => {
+                  const guide = GUIDES[locale][slug];
+                  return guide ? [guide] : [];
+                });
                 return (
                   <article
                     className={`feature-card ${g.id === "highlights" ? "feature-card-highlight" : ""}`}
@@ -172,7 +182,11 @@ export default async function Features({ params }: Props) {
                           <li key={text}>{text}</li>
                         ))}
                       </ul>
-                      {guide && <Link className="features-text-link feature-related" href={`/${locale}/guides/${guide.slug}`}>{guide.title} ↗</Link>}
+                      {relatedGuides.map(guide => (
+                        <Link key={guide.slug} className="features-text-link feature-related" href={`/${locale}/guides/${guide.slug}`}>
+                          {guide.title} ↗
+                        </Link>
+                      ))}
                       {related && (
                         <Link
                           className="features-text-link feature-related"

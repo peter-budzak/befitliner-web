@@ -137,6 +137,55 @@
         "label": "See the documented Fitliner features",
         "href": "/en/features#feature-trainers"
       }
+    },
+    "personal-trainer-profile": {
+      "slug": "personal-trainer-profile",
+      "title": "Personal trainer profile: explain your services and start client collaboration",
+      "description": "A practical checklist for a personal trainer profile: specialities, service descriptions, client expectations and permission-based training diary sharing.",
+      "eyebrow": "Guide for personal trainers",
+      "intro": "A useful trainer profile answers three questions before someone contacts you: who you help, what working together involves and how to take the next step. Clear service information matters more than a long list of fitness keywords. Use this checklist to prepare your presentation and the first client conversation in Fitliner.",
+      "readingTime": "4 min read",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Describe a specific audience and the service you actually provide.",
+        "Separate a service description from a confirmed booking or payment.",
+        "Agree on diary permissions with each client; a profile does not grant access."
+      ],
+      "sections": [
+        {
+          "heading": "1. Make your specialities concrete",
+          "paragraphs": [
+            "Replace “training for everyone” with an honest description of your experience, preferred training setting and clients you can support. State the languages you use and where or how you work, when relevant. Only list qualifications you hold and can explain.",
+            "For example, a strength coach could describe how they help beginners learn exercise technique and maintain a training record. Avoid guaranteed weight-loss results, invented testimonials or medical claims."
+          ]
+        },
+        {
+          "heading": "2. Explain what a service includes",
+          "paragraphs": [
+            "Give each service a clear name and describe the format, intended audience and what the client receives. Clarify whether an offer concerns one session, ongoing guidance or another arrangement. State prices and conditions only when they are current and applicable.",
+            "A published description is not proof that online booking, payment or a particular time slot is available. Confirm the current options in your account and explain the agreed next step to the client."
+          ]
+        },
+        {
+          "heading": "3. Agree on communication and diary access",
+          "paragraphs": [
+            "Fitliner supports trainer presentation, communication and training diary collaboration based on permissions. Discuss what the client wants help with, how often you will respond and which training records you need to see.",
+            "The owner must accept a sharing request. Viewing, collaborating and editing are different permissions. Diary sharing does not automatically expose health reports, payments or private conversations. Review access when the relationship changes and remove it when no longer needed."
+          ]
+        },
+        {
+          "heading": "4. Review the presentation as a new client",
+          "paragraphs": [
+            "Check the name, photo, biography, specialities and service wording together. Ask someone unfamiliar with your work to explain what they would receive and how they would contact you. Correct unclear promises before directing visitors to the profile.",
+            "A profile visible inside the app and a web page accessible to search engines are different things. Check any public web address separately before using it in a website link. Keep your own website and other public business descriptions consistent, and update them when your services change."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Explore trainer features",
+        "href": "/en/features#feature-trainers"
+      }
     }
   },
   "sk": {
@@ -275,6 +324,55 @@
       ],
       "relatedProduct": {
         "label": "Pozrieť funkcie Fitlineru",
+        "href": "/sk/features#feature-trainers"
+      }
+    },
+    "personal-trainer-profile": {
+      "slug": "personal-trainer-profile",
+      "title": "Profil osobného trénera: ako predstaviť služby a začať spoluprácu",
+      "description": "Praktický postup pre profil trénera: špecializácia, opis služieb, očakávania klienta a bezpečné zdieľanie tréningového denníka podľa oprávnení.",
+      "eyebrow": "Návod pre osobných trénerov",
+      "intro": "Dobrý profil trénera odpovie ešte pred prvou správou na tri otázky: komu pomáhate, čo spolupráca zahŕňa a ako začať. Jasný opis služby je užitočnejší než zoznam všeobecných fitness fráz. Tento postup vám pomôže pripraviť prezentáciu aj prvý rozhovor s klientom vo Fitlineri.",
+      "readingTime": "4 min čítania",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Pomenujte konkrétnu cieľovú skupinu a služby, ktoré poskytujete.",
+        "Opis služby odlíšte od potvrdenej rezervácie alebo platby.",
+        "Prístup k denníku dohodnite s klientom; samotný profil ho neudeľuje."
+      ],
+      "sections": [
+        {
+          "heading": "1. Opíšte svoju špecializáciu konkrétne",
+          "paragraphs": [
+            "Namiesto „tréning pre každého“ uveďte svoje skúsenosti, prostredie a klientov, ktorým viete pomôcť. Ak je to relevantné, doplňte jazyk a miesto alebo spôsob spolupráce. Uvádzajte iba kvalifikácie, ktoré skutočne máte.",
+            "Tréner silového tréningu môže napríklad vysvetliť, ako pomáha začiatočníkom s technikou cvikov a vedením tréningových záznamov. Vyhnite sa garantovanému chudnutiu, vymysleným referenciám a zdravotným tvrdeniam."
+          ]
+        },
+        {
+          "heading": "2. Vysvetlite obsah služby",
+          "paragraphs": [
+            "Každú službu zrozumiteľne pomenujte a opíšte jej formát, cieľovú skupinu a výstup pre klienta. Ujasnite, či ide o jedno stretnutie, priebežné vedenie alebo iný spôsob spolupráce. Ceny a podmienky uvádzajte iba v aktuálnej a platnej podobe.",
+            "Zverejnený opis ešte nepotvrdzuje dostupnosť online rezervácie, platby ani konkrétneho termínu. Overte možnosti vo svojom účte a klientovi vysvetlite dohodnutý ďalší krok."
+          ]
+        },
+        {
+          "heading": "3. Dohodnite komunikáciu a oprávnenia",
+          "paragraphs": [
+            "Fitliner podporuje prezentáciu trénera, komunikáciu a spoluprácu v tréningovom denníku podľa udelených oprávnení. Dohodnite sa, s čím klient potrebuje pomôcť, kedy odpovedáte a ktoré záznamy potrebujete vidieť.",
+            "Vlastník musí žiadosť o zdieľanie prijať. Prezeranie, spolupráca a úpravy sú rozdielne oprávnenia. Zdieľanie denníka automaticky nesprístupňuje zdravotné správy, platby ani súkromné rozhovory. Pri zmene spolupráce oprávnenia skontrolujte a nepotrebný prístup odoberte."
+          ]
+        },
+        {
+          "heading": "4. Skontrolujte profil očami nového klienta",
+          "paragraphs": [
+            "Posúďte meno, fotografiu, bio, špecializácie aj opisy služieb spolu. Nechajte človeka, ktorý vašu prácu nepozná, vysvetliť, čo dostane a ako vás osloví. Nejasné sľuby opravte ešte pred propagáciou.",
+            "Profil dostupný v aplikácii a webová stránka prístupná vyhľadávačom sú odlišné veci. Prípadnú verejnú webovú adresu si osobitne overte pred prelinkovaním. Údaje na vlastnom webe a v ďalších verejných prezentáciách udržiavajte konzistentné a pri zmene služieb ich aktualizujte."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Pozrieť funkcie pre trénerov",
         "href": "/sk/features#feature-trainers"
       }
     }
@@ -417,6 +515,151 @@
         "label": "Die Fitliner-Funktionen ansehen",
         "href": "/de/features#feature-trainers"
       }
+    },
+    "personal-trainer-profile": {
+      "slug": "personal-trainer-profile",
+      "title": "Personal-Trainer-Profil: Leistungen erklären und mit Kunden zusammenarbeiten",
+      "description": "Checkliste für ein Personal-Trainer-Profil: Spezialisierung, Leistungsbeschreibung, Erwartungen und Trainingsfreigaben mit passenden Berechtigungen.",
+      "eyebrow": "Ratgeber für Personal Trainer",
+      "intro": "Ein gutes Trainerprofil beantwortet vor der ersten Nachricht drei Fragen: Wem helfen Sie, was umfasst die Zusammenarbeit und wie beginnt sie? Verständliche Leistungen sind hilfreicher als eine Sammlung von Fitness-Schlagwörtern. Diese Checkliste unterstützt Ihre Präsentation und das erste Kundengespräch in Fitliner.",
+      "readingTime": "4 Min. Lesezeit",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Beschreiben Sie eine konkrete Zielgruppe und tatsächlich angebotene Leistungen.",
+        "Eine Leistungsbeschreibung ist noch keine bestätigte Buchung oder Zahlung.",
+        "Tagebuchzugriff braucht die Zustimmung des Kunden."
+      ],
+      "sections": [
+        {
+          "heading": "1. Spezialisierung verständlich beschreiben",
+          "paragraphs": [
+            "Nennen Sie statt „Training für alle“ Ihre Erfahrung, das Trainingsumfeld und die Menschen, die Sie unterstützen können. Ergänzen Sie bei Bedarf Sprachen, Standort oder Arbeitsweise. Geben Sie nur Qualifikationen an, die Sie tatsächlich besitzen.",
+            "Ein Krafttrainer kann etwa erklären, wie er Einsteigern bei der Übungstechnik und beim Führen von Trainingsaufzeichnungen hilft. Vermeiden Sie garantierte Abnehmerfolge, erfundene Bewertungen und medizinische Versprechen."
+          ]
+        },
+        {
+          "heading": "2. Den Leistungsumfang erklären",
+          "paragraphs": [
+            "Geben Sie jeder Leistung einen klaren Namen und beschreiben Sie Format, Zielgruppe und Ergebnis der Zusammenarbeit. Unterscheiden Sie einzelne Termine von laufender Betreuung. Preise und Bedingungen müssen aktuell und zutreffend sein.",
+            "Ein veröffentlichter Text bestätigt weder Onlinebuchung noch Zahlung oder einen freien Termin. Prüfen Sie die aktuell verfügbaren Möglichkeiten in Ihrem Konto und vereinbaren Sie den nächsten Schritt mit dem Kunden."
+          ]
+        },
+        {
+          "heading": "3. Kommunikation und Zugriffsrechte vereinbaren",
+          "paragraphs": [
+            "Fitliner unterstützt Trainerpräsentation, Kommunikation und die Zusammenarbeit im Trainingstagebuch mit entsprechenden Berechtigungen. Klären Sie Anliegen, Antwortzeiten und die benötigten Trainingsdaten.",
+            "Der Eigentümer muss eine Freigabe annehmen. Lesen, Zusammenarbeiten und Bearbeiten sind unterschiedliche Rechte. Eine Tagebuchfreigabe öffnet nicht automatisch Gesundheitsberichte, Zahlungen oder private Gespräche. Prüfen Sie Rechte bei Veränderungen und entziehen Sie nicht mehr benötigten Zugriff."
+          ]
+        },
+        {
+          "heading": "4. Das Profil aus Kundensicht prüfen",
+          "paragraphs": [
+            "Betrachten Sie Name, Foto, Biografie, Spezialisierungen und Leistungen gemeinsam. Lassen Sie eine unbeteiligte Person erklären, was sie erhält und wie sie Kontakt aufnehmen würde. Korrigieren Sie Unklarheiten vor der Bewerbung.",
+            "Ein innerhalb der App sichtbares Profil ist nicht automatisch eine für Suchmaschinen zugängliche Webseite. Prüfen Sie eine öffentliche Webadresse gesondert, bevor Sie sie verlinken. Halten Sie Angaben auf Ihrer Website und anderen öffentlichen Geschäftsprofilen einheitlich und aktualisieren Sie Änderungen."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Trainerfunktionen ansehen",
+        "href": "/de/features#feature-trainers"
+      }
+    },
+    "phone-gym-access": {
+      "slug": "phone-gym-access",
+      "title": "Fitnessstudio-Zutritt per Smartphone: Berechtigungen und ein Plan für Ausfälle",
+      "description": "Wie mobile Studioschlüssel funktionieren: Mitgliedschaft, App, unterstütztes Schloss, Berechtigungen und ein Ersatzverfahren bei Störungen.",
+      "eyebrow": "Ratgeber zum Studiozutritt",
+      "intro": "Das Smartphone ersetzt eine Karte nur, wenn Konto, Mitgliedschaft, App und Türsystem zusammenarbeiten. Entscheidend ist deshalb nicht allein die Schaltfläche zum Öffnen, sondern der gesamte Ablauf einschließlich Berechtigungen, Fehlern und Unterstützung vor Ort.",
+      "readingTime": "4 Min. Lesezeit",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Ein mobiler Schlüssel ist eine Zugangsberechtigung mit festgelegter Gültigkeit.",
+        "Die tatsächliche Funktion hängt von der unterstützten Hardware und Konfiguration ab.",
+        "Das Studio braucht ein Ersatzverfahren; eine Besucherprognose ist kein Sicherheitszähler."
+      ],
+      "sections": [
+        {
+          "heading": "Was bei einem Zutrittsversuch zusammenkommt",
+          "paragraphs": [
+            "Die App identifiziert das angemeldete Mitglied. Das System prüft, ob Mitgliedschaft oder Eintritt für dieses Studio und diesen Zeitpunkt gültig sind. Anschließend erreicht eine technische Anweisung das unterstützte Schloss oder den Controller. Das physische Gerät führt den Vorgang aus; ein Ereignisprotokoll kann die Fehlersuche unterstützen."
+          ]
+        },
+        {
+          "heading": "Bluetooth, Internet und Telefonberechtigungen",
+          "paragraphs": [
+            "Je nach unterstützter Lösung kommuniziert das Telefon über Bluetooth, eine Verbindung zu Geräten in der Nähe oder das Internet. Lesen Sie die tatsächliche Berechtigungsabfrage. Eine deaktivierte Berechtigung kann den Zutritt verhindern.",
+            "Allein das Öffnen einer nahen Tür erfordert keine dauerhafte präzise GPS-Ortung. Offline gespeicherte Trainingseinträge bedeuten jedoch nicht, dass die Studiotür ohne Internet funktioniert. Testen Sie diese Eigenschaft am konkreten Zugangssystem."
+          ]
+        },
+        {
+          "heading": "Verantwortung und Störungen",
+          "paragraphs": [
+            "Mitglieder müssen Konto, Anmeldelinks und entsperrtes Telefon schützen und dürfen persönliche Schlüssel nicht verleihen. Das Studio verantwortet Installation, Gebäude, Fluchtwege und die Zutrittsregeln.",
+            "Ein leerer Telefonakku, fehlende Verbindung oder ein defektes Schloss brauchen ein vorher vereinbartes Verfahren. Halten Sie den Kontakt zum Studio am Eingang bereit und prüfen Sie, wie Personal eine gültige Mitgliedschaft kontrolliert. Erzwingen oder umgehen Sie keine Türöffnung. Bei Gefahr gilt das örtliche Notfallverfahren."
+          ]
+        },
+        {
+          "heading": "So ordnen Sie Fitliner ein",
+          "paragraphs": [
+            "Fitliner kann ein verifiziertes Konto und eine gültige Berechtigung mit unterstütztem Smart-Lock-Zutritt verbinden. Technische Ereignisse können fehlgeschlagene Versuche nachvollziehbar machen. Die Verfügbarkeit hängt von der Einrichtung des Studios ab.",
+            "Aus Zutrittsaktivitäten abgeleitete Auslastungsschätzungen können verspätete oder fehlende Ereignisse enthalten. Sie helfen bei der Wahl einer Trainingszeit, ersetzen aber keine sicherheitsrelevante Personenzählung. Testen Sie den Ablauf einschließlich Ersatzverfahren vor dem regulären Einsatz."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Funktionen für Studiomitglieder ansehen",
+        "href": "/de/features#feature-gyms"
+      }
+    },
+    "gym-management-software-checklist": {
+      "slug": "gym-management-software-checklist",
+      "title": "Fitnessstudio-Software auswählen: Checkliste für Betreiber",
+      "description": "Prüfen Sie Mitgliedschaften, Zahlungen, Zutrittskontrolle, Datenexport, Support und Gesamtkosten, bevor Sie eine Fitnessstudio-Software auswählen.",
+      "eyebrow": "Ratgeber für Studiobetreiber",
+      "intro": "Eine Studioverwaltung beeinflusst den Eingang, die Einnahmen und die tägliche Arbeit. Beginnen Sie mit Ihren realen Abläufen und prüfen Sie ein System auch dann, wenn etwas schiefgeht. Diese Checkliste hilft bei einem strukturierten Vergleich statt einer Entscheidung allein nach der Produktdemo.",
+      "readingTime": "4 Min. Lesezeit",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Vergleichen Sie reale Arbeitsabläufe statt bloßer Funktionslisten.",
+        "Prüfen Sie fehlgeschlagene Zahlungen und Türöffnungen.",
+        "Klären Sie Kosten, Zuständigkeiten und Datenexport vor einem Wechsel."
+      ],
+      "sections": [
+        {
+          "heading": "1. Die wichtigsten Abläufe aufschreiben",
+          "paragraphs": [
+            "Beschreiben Sie Anmeldung, ersten Besuch, Verlängerung, Zahlungsfehler, Telefonwechsel und Kündigung. Ergänzen Sie manuelle Korrekturen durch das Personal. Lassen Sie den Anbieter diese Wege zeigen und notieren Sie, wo Daten erneut eingegeben oder zwischen Systemen übertragen werden müssen."
+          ]
+        },
+        {
+          "heading": "2. Zutritt und Mitgliedschaft gemeinsam testen",
+          "paragraphs": [
+            "Fragen Sie nach unterstützten Schlössern, Installation, Eigentum und Hardwarewartung. Prüfen Sie, wie schnell ein Zutrittsrecht entzogen wird und welche Informationen nach einem Fehler vorliegen.",
+            "Ein Ersatzverfahren muss auch außerhalb betreuter Zeiten funktionieren. Gehen Sie nicht davon aus, dass jede gewünschte Funktion wie Gastzugang oder Anti-Passback unterstützt wird; lassen Sie Ihre konkreten Anforderungen bestätigen."
+          ]
+        },
+        {
+          "heading": "3. Zahlungen und Datenverantwortung klären",
+          "paragraphs": [
+            "Fragen Sie, wer die Leistung verkauft, Auszahlungen erhält und Rückerstattungen bearbeitet. Prüfen Sie wiederkehrende Preise, Gebühren und das Verhalten bei fehlgeschlagener Zahlung oder Kündigung. Eine Kontolöschung beendet nicht zwangsläufig ein separat verwaltetes Abonnement.",
+            "Klären Sie den Umgang mit Mitglieder- und Zutrittsdaten, Exportmöglichkeiten, Aufbewahrung und Löschanfragen. Fordern Sie die für Ihr Studio erforderlichen Vertrags- und Datenschutzinformationen an, statt sie aus einer Funktionsliste abzuleiten."
+          ]
+        },
+        {
+          "heading": "4. Gesamtkosten vergleichen und klein starten",
+          "paragraphs": [
+            "Berücksichtigen Sie Einrichtung, Hardware, Zahlungs- und Plattformgebühren, Support, Vertragslaufzeit und Arbeitszeit. Klären Sie, was mit Daten und Hardware am Vertragsende geschieht.",
+            "Testen Sie zunächst einen Standort oder Eingang. Legen Sie vorher Kriterien fest: erfolgreiche Eintritte, Personalaufwand, abgeschlossene Käufe und Supportfälle. Ein Anbieter passt, wenn er die erforderlichen Abläufe nachweisbar abdeckt und Zuständigkeiten klar sind. Prüfen Sie bei Fitliner die aktuell für Ihr Studio verfügbaren Funktionen und Integrationen."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Funktionen für Betreiber ansehen",
+        "href": "/de/features#feature-owners"
+      }
     }
   },
   "es": {
@@ -556,6 +799,151 @@
       "relatedProduct": {
         "label": "Ver las funciones de Fitliner",
         "href": "/es/features#feature-trainers"
+      }
+    },
+    "personal-trainer-profile": {
+      "slug": "personal-trainer-profile",
+      "title": "Perfil de entrenador personal: presenta tus servicios y trabaja con clientes",
+      "description": "Lista práctica para tu perfil de entrenador: especialidades, descripción de servicios, expectativas y acceso autorizado al diario de entrenamiento.",
+      "eyebrow": "Guía para entrenadores personales",
+      "intro": "Un buen perfil responde a tres preguntas antes del primer mensaje: a quién ayudas, qué incluye trabajar contigo y cómo empezar. Unos servicios claros aportan más que una lista de palabras de fitness. Usa esta guía para preparar tu presentación y la primera conversación con un cliente en Fitliner.",
+      "readingTime": "4 min de lectura",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Define un público concreto y los servicios que realmente ofreces.",
+        "Una descripción no equivale a una reserva o un pago confirmado.",
+        "El acceso al diario requiere la aceptación de su propietario."
+      ],
+      "sections": [
+        {
+          "heading": "1. Explica tu especialidad",
+          "paragraphs": [
+            "Sustituye “entrenamiento para todos” por tu experiencia, el entorno de trabajo y las personas a las que puedes ayudar. Añade idiomas, ubicación o modalidad cuando corresponda. Incluye solo titulaciones que realmente poseas.",
+            "Un entrenador de fuerza podría explicar cómo ayuda a principiantes con la técnica y el registro de entrenamientos. Evita promesas de pérdida de peso garantizada, testimonios inventados o afirmaciones médicas."
+          ]
+        },
+        {
+          "heading": "2. Describe qué incluye cada servicio",
+          "paragraphs": [
+            "Pon un nombre claro a cada servicio y explica formato, destinatarios y qué recibe el cliente. Distingue una sesión de un acompañamiento continuado. Publica precios y condiciones únicamente cuando estén vigentes y sean aplicables.",
+            "Una descripción publicada no confirma que haya reserva en línea, pago o una hora libre. Comprueba las opciones actuales de tu cuenta y acuerda el siguiente paso con el cliente."
+          ]
+        },
+        {
+          "heading": "3. Acuerda comunicación y permisos",
+          "paragraphs": [
+            "Fitliner permite presentar al entrenador, comunicarse y colaborar en el diario de entrenamiento mediante permisos. Hablad de los objetivos de la colaboración, de cuándo responderás y de los registros que necesitas consultar.",
+            "El propietario debe aceptar la solicitud. Ver, colaborar y editar son permisos distintos. Compartir el diario no da acceso automático a informes de salud, pagos o conversaciones privadas. Revisa los permisos si cambia la relación y retira los accesos innecesarios."
+          ]
+        },
+        {
+          "heading": "4. Revisa el perfil como un cliente nuevo",
+          "paragraphs": [
+            "Comprueba juntos nombre, fotografía, biografía, especialidades y servicios. Pide a alguien que no conozca tu trabajo que explique qué recibiría y cómo contactaría contigo. Corrige las promesas ambiguas antes de promocionarlo.",
+            "Un perfil visible dentro de la aplicación y una página web accesible a buscadores son cosas diferentes. Verifica por separado cualquier dirección pública antes de enlazarla. Mantén coherentes tu web y otras presentaciones públicas, y actualízalas cuando cambien los servicios."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Ver funciones para entrenadores",
+        "href": "/es/features#feature-trainers"
+      }
+    },
+    "phone-gym-access": {
+      "slug": "phone-gym-access",
+      "title": "Acceso al gimnasio con el móvil: permisos y qué hacer si falla",
+      "description": "Cómo funciona una llave móvil del gimnasio: cuenta, membresía, cerradura compatible, permisos del teléfono y un procedimiento alternativo.",
+      "eyebrow": "Guía de acceso al gimnasio",
+      "intro": "El móvil solo sustituye a una tarjeta cuando la cuenta, la membresía, la aplicación y la puerta funcionan juntas. La cuestión no es únicamente si existe un botón para abrir, sino cómo se valida el permiso y qué ocurre cuando algo falla.",
+      "readingTime": "4 min de lectura",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Una llave móvil representa un permiso con una vigencia determinada.",
+        "El funcionamiento depende de la instalación y del hardware compatible.",
+        "El gimnasio necesita un plan alternativo; la afluencia estimada no es un contador de seguridad."
+      ],
+      "sections": [
+        {
+          "heading": "Qué sucede durante un intento de entrada",
+          "paragraphs": [
+            "La aplicación identifica al miembro conectado. El sistema comprueba si la membresía o el pase son válidos para ese gimnasio y ese momento. Después envía la instrucción necesaria a la cerradura o al controlador compatible. El dispositivo físico ejecuta la operación y un registro técnico puede ayudar a investigar errores."
+          ]
+        },
+        {
+          "heading": "Bluetooth, conexión y permisos",
+          "paragraphs": [
+            "Según la solución compatible, el teléfono se comunica mediante Bluetooth, dispositivos cercanos o internet. Lee la solicitud real de permisos: desactivarlos puede impedir la entrada.",
+            "Abrir una puerta cercana no exige por sí mismo seguimiento GPS preciso continuo. Guardar un entrenamiento sin conexión tampoco demuestra que la puerta funcione sin internet. Comprueba esa capacidad en el sistema instalado."
+          ]
+        },
+        {
+          "heading": "Responsabilidades y alternativas",
+          "paragraphs": [
+            "El miembro debe proteger su cuenta, enlaces de acceso y teléfono desbloqueado, y no prestar una llave personal. El gimnasio se ocupa del edificio, la instalación, las salidas de emergencia y las reglas de acceso.",
+            "Un móvil sin batería, una conexión caída o una cerradura averiada requieren un procedimiento previo. El contacto de ayuda debe estar visible y el personal debe saber verificar la membresía. No fuerces puertas ni eludas cerraduras. Ante una situación peligrosa, sigue el plan de emergencia del establecimiento."
+          ]
+        },
+        {
+          "heading": "Cómo encaja Fitliner",
+          "paragraphs": [
+            "Fitliner puede vincular una cuenta verificada y un permiso válido con el acceso mediante cerraduras inteligentes compatibles. Los eventos técnicos ayudan a explicar intentos fallidos. La disponibilidad depende de la configuración del gimnasio.",
+            "Las estimaciones de afluencia derivadas de los accesos pueden omitir personas o incluir eventos retrasados. Sirven para elegir una hora más tranquila, no para determinar el aforo de seguridad. Prueba la entrada y el procedimiento alternativo antes de utilizarlos de forma habitual."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Ver funciones para miembros de gimnasios",
+        "href": "/es/features#feature-gyms"
+      }
+    },
+    "gym-management-software-checklist": {
+      "slug": "gym-management-software-checklist",
+      "title": "Cómo elegir software de gestión de gimnasios: lista práctica",
+      "description": "Compara membresías, pagos, control de acceso, exportación de datos, soporte y coste total antes de elegir software para tu gimnasio.",
+      "eyebrow": "Guía para responsables de gimnasios",
+      "intro": "El software del gimnasio afecta a la puerta, los ingresos y el trabajo diario. Empieza por los procesos reales y comprueba también las situaciones de fallo. Esta lista permite comparar soluciones más allá de una demostración comercial.",
+      "readingTime": "4 min de lectura",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Compara recorridos reales y no solo listas de funciones.",
+        "Comprueba fallos de pago y de apertura de puertas.",
+        "Aclara costes, responsabilidades y exportación de datos antes de migrar."
+      ],
+      "sections": [
+        {
+          "heading": "1. Anota los procesos importantes",
+          "paragraphs": [
+            "Describe el alta, la primera visita, la renovación, un pago fallido, el cambio de móvil y la cancelación. Incluye las correcciones del personal. Pide al proveedor que muestre esos recorridos y señala dónde hay que volver a introducir información o copiarla entre sistemas."
+          ]
+        },
+        {
+          "heading": "2. Prueba juntos acceso y membresía",
+          "paragraphs": [
+            "Pregunta por cerraduras compatibles, instalación, propiedad y mantenimiento del hardware. Comprueba cuánto tarda en retirarse un permiso y qué registros quedan tras un intento fallido.",
+            "El procedimiento alternativo debe contemplar las horas sin personal. No presupongas funciones como acceso de invitados o control antirretorno: solicita confirmación de cada necesidad concreta."
+          ]
+        },
+        {
+          "heading": "3. Aclara pagos y responsabilidad sobre los datos",
+          "paragraphs": [
+            "Identifica al vendedor, al receptor de los fondos y al responsable de los reembolsos. Revisa precios recurrentes, comisiones y el efecto de un impago o una cancelación. Borrar una cuenta no implica necesariamente cancelar una suscripción gestionada por separado.",
+            "Comprueba quién controla los datos de miembros y accesos, qué puede exportarse y cómo se atienden conservación y borrado. Solicita la documentación contractual y de privacidad que necesita tu negocio; no la deduzcas de una lista de funciones."
+          ]
+        },
+        {
+          "heading": "4. Calcula el coste completo y empieza con una prueba",
+          "paragraphs": [
+            "Incluye instalación, hardware, comisiones de pago, plataforma, soporte, permanencia y tiempo del personal. Aclara qué sucede con los datos y los dispositivos al terminar el contrato.",
+            "Prueba primero una sede o una entrada. Define criterios antes de empezar: accesos correctos, tiempo de trabajo, compras completadas y consultas de soporte. La solución debe demostrar que cubre tus procesos y asigna responsabilidades claras. En Fitliner, confirma las funciones e integraciones disponibles para tu gimnasio."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Ver funciones para responsables de gimnasios",
+        "href": "/es/features#feature-owners"
       }
     }
   },
@@ -697,6 +1085,151 @@
         "label": "Voir les fonctionnalités Fitliner",
         "href": "/fr/features#feature-trainers"
       }
+    },
+    "personal-trainer-profile": {
+      "slug": "personal-trainer-profile",
+      "title": "Profil de coach sportif : présenter ses services et collaborer avec ses clients",
+      "description": "Une méthode pratique pour votre profil de coach : spécialités, prestations, attentes des clients et partage autorisé du carnet d’entraînement.",
+      "eyebrow": "Guide pour les coachs sportifs",
+      "intro": "Un profil utile répond à trois questions avant le premier message : qui accompagnez-vous, que comprend votre prestation et comment commencer ? Une offre claire vaut mieux qu’une liste de mots-clés fitness. Cette méthode vous aide à préparer votre présentation et le premier échange avec un client dans Fitliner.",
+      "readingTime": "4 min de lecture",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Décrivez un public précis et les prestations réellement proposées.",
+        "Une description ne constitue pas une réservation ou un paiement confirmé.",
+        "L’accès au carnet nécessite l’accord de son propriétaire."
+      ],
+      "sections": [
+        {
+          "heading": "1. Rendre votre spécialité concrète",
+          "paragraphs": [
+            "Remplacez « entraînement pour tous » par votre expérience, votre cadre de travail et les personnes que vous pouvez accompagner. Précisez les langues, le lieu ou la méthode si cela est pertinent. Mentionnez uniquement les qualifications que vous possédez.",
+            "Un coach de musculation peut expliquer comment il aide les débutants à apprendre les mouvements et à tenir un carnet. Évitez les résultats de perte de poids garantis, les témoignages inventés et les promesses médicales."
+          ]
+        },
+        {
+          "heading": "2. Expliquer le contenu de chaque prestation",
+          "paragraphs": [
+            "Donnez un nom clair à chaque service, puis précisez son format, son public et ce que reçoit le client. Distinguez une séance d’un suivi régulier. Les tarifs et conditions doivent être à jour et applicables.",
+            "Un texte publié ne confirme ni une réservation en ligne, ni un paiement, ni un créneau disponible. Vérifiez les possibilités actuelles de votre compte et convenez de la prochaine étape avec le client."
+          ]
+        },
+        {
+          "heading": "3. Définir la communication et les autorisations",
+          "paragraphs": [
+            "Fitliner permet la présentation du coach, la communication et la collaboration dans le carnet d’entraînement selon les autorisations. Discutez du besoin du client, des délais de réponse et des données nécessaires.",
+            "Le propriétaire doit accepter la demande de partage. Consulter, collaborer et modifier correspondent à des droits distincts. Le partage du carnet n’ouvre pas automatiquement les rapports de santé, les paiements ou les conversations privées. Réévaluez les droits et retirez les accès devenus inutiles."
+          ]
+        },
+        {
+          "heading": "4. Relire avec le regard d’un nouveau client",
+          "paragraphs": [
+            "Vérifiez ensemble le nom, la photo, la biographie, les spécialités et les prestations. Demandez à une personne extérieure d’expliquer ce qu’elle recevrait et comment elle vous contacterait. Corrigez les ambiguïtés avant la promotion.",
+            "Un profil visible dans l’application n’est pas automatiquement une page web accessible aux moteurs de recherche. Vérifiez séparément une éventuelle adresse publique avant de créer un lien. Gardez des informations cohérentes sur votre site et vos autres présentations publiques, puis actualisez-les lorsque vos services changent."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Découvrir les fonctions pour les coachs",
+        "href": "/fr/features#feature-trainers"
+      }
+    },
+    "phone-gym-access": {
+      "slug": "phone-gym-access",
+      "title": "Entrer à la salle avec son téléphone : autorisations et solution de secours",
+      "description": "Comprendre la clé mobile d’une salle de sport : compte, abonnement, serrure compatible, autorisations et procédure en cas de panne.",
+      "eyebrow": "Guide d’accès à la salle",
+      "intro": "Le téléphone remplace une carte seulement si le compte, l’abonnement, l’application et la porte fonctionnent ensemble. L’essentiel n’est donc pas seulement le bouton d’ouverture, mais la vérification des droits et la gestion des incidents.",
+      "readingTime": "4 min de lecture",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Une clé mobile représente un droit d’accès avec une durée de validité.",
+        "Le fonctionnement dépend du matériel compatible et de son installation.",
+        "La salle doit prévoir une solution de secours ; une estimation de fréquentation n’est pas un compteur de sécurité."
+      ],
+      "sections": [
+        {
+          "heading": "Les étapes d’une tentative d’entrée",
+          "paragraphs": [
+            "L’application identifie le membre connecté. Le système vérifie que son abonnement ou son pass est valable pour cette salle à cet instant. Il transmet ensuite l’instruction nécessaire à la serrure ou au contrôleur compatible. Le dispositif physique exécute l’action ; un journal technique peut faciliter le diagnostic d’un échec."
+          ]
+        },
+        {
+          "heading": "Bluetooth, connexion et autorisations",
+          "paragraphs": [
+            "Selon la solution prise en charge, le téléphone utilise Bluetooth, les appareils à proximité ou internet. Lisez la demande réelle d’autorisation : la désactiver peut empêcher l’entrée.",
+            "Ouvrir une porte proche ne nécessite pas, en soi, un suivi GPS précis permanent. Enregistrer un entraînement hors ligne ne signifie pas que la porte fonctionne sans internet. Vérifiez cette capacité sur le système installé."
+          ]
+        },
+        {
+          "heading": "Responsabilités et incidents",
+          "paragraphs": [
+            "Le membre doit protéger son compte, ses liens de connexion et son téléphone déverrouillé, sans prêter sa clé personnelle. La salle reste responsable du bâtiment, de l’installation, des issues de secours et des règles d’accès.",
+            "Une batterie vide, une connexion indisponible ou une serrure défectueuse exigent une procédure prévue à l’avance. Affichez le contact d’assistance et vérifiez comment le personnel contrôle l’abonnement. Ne forcez pas la porte et ne contournez pas la serrure. En cas de danger, appliquez la procédure d’urgence locale."
+          ]
+        },
+        {
+          "heading": "La place de Fitliner",
+          "paragraphs": [
+            "Fitliner peut relier un compte vérifié et un droit valide à une serrure connectée compatible. Les événements techniques aident à comprendre les tentatives échouées. La disponibilité dépend de la configuration de la salle.",
+            "Les estimations de fréquentation tirées des accès peuvent comporter des événements manquants ou retardés. Elles aident à choisir un créneau plus calme, mais ne remplacent pas un comptage de sécurité. Testez le parcours et la solution de secours avant l’utilisation régulière."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Découvrir les fonctions pour les adhérents",
+        "href": "/fr/features#feature-gyms"
+      }
+    },
+    "gym-management-software-checklist": {
+      "slug": "gym-management-software-checklist",
+      "title": "Choisir un logiciel de gestion de salle de sport : liste de contrôle",
+      "description": "Comparez abonnements, paiements, contrôle d’accès, export des données, assistance et coût total avant de choisir un logiciel de salle de sport.",
+      "eyebrow": "Guide pour les gérants de salles",
+      "intro": "Le logiciel d’une salle influence l’entrée, les encaissements et le travail quotidien. Partez des parcours réels et testez aussi les situations d’échec. Cette liste vous aide à comparer les solutions au-delà de la démonstration commerciale.",
+      "readingTime": "4 min de lecture",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Comparez les parcours de travail plutôt que des listes de fonctions.",
+        "Testez les paiements et les ouvertures de porte qui échouent.",
+        "Clarifiez coûts, responsabilités et export des données avant le changement."
+      ],
+      "sections": [
+        {
+          "heading": "1. Décrire les parcours essentiels",
+          "paragraphs": [
+            "Notez l’inscription, la première visite, le renouvellement, un paiement refusé, le changement de téléphone et la résiliation. Ajoutez les corrections effectuées par l’équipe. Demandez au fournisseur de montrer ces parcours et relevez les ressaisies ou transferts manuels entre systèmes."
+          ]
+        },
+        {
+          "heading": "2. Tester ensemble accès et abonnement",
+          "paragraphs": [
+            "Vérifiez les serrures compatibles, leur installation, leur propriété et leur entretien. Demandez le délai de retrait d’un droit et les informations disponibles après un échec.",
+            "La procédure de secours doit inclure les heures sans personnel. Ne supposez pas que les fonctions souhaitées, comme les invités ou l’anti-retour, sont prises en charge : faites confirmer chaque besoin concret."
+          ]
+        },
+        {
+          "heading": "3. Clarifier les paiements et les données",
+          "paragraphs": [
+            "Identifiez le vendeur, le bénéficiaire des versements et le responsable des remboursements. Examinez les tarifs récurrents, les frais et le traitement des impayés ou résiliations. Supprimer un compte ne résilie pas nécessairement un abonnement géré séparément.",
+            "Vérifiez les responsabilités sur les données des adhérents et les accès, l’export, la conservation et les demandes d’effacement. Demandez les documents contractuels et de confidentialité nécessaires à votre activité, sans les déduire de la liste des fonctions."
+          ]
+        },
+        {
+          "heading": "4. Calculer le coût complet et commencer par un pilote",
+          "paragraphs": [
+            "Incluez installation, matériel, frais de paiement, plateforme, assistance, durée d’engagement et temps de travail. Clarifiez le devenir des données et des équipements à la fin du contrat.",
+            "Testez un site ou une entrée et fixez d’abord les critères : entrées réussies, temps de gestion, achats finalisés et demandes d’aide. La solution doit démontrer son adéquation aux parcours et des responsabilités claires. Pour Fitliner, confirmez les fonctions et intégrations disponibles pour votre salle."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Découvrir les fonctions pour les gérants",
+        "href": "/fr/features#feature-owners"
+      }
     }
   },
   "zh-Hans": {
@@ -836,6 +1369,151 @@
       "relatedProduct": {
         "label": "查看 Fitliner 功能",
         "href": "/zh-Hans/features#feature-trainers"
+      }
+    },
+    "personal-trainer-profile": {
+      "slug": "personal-trainer-profile",
+      "title": "私人教练个人资料：清楚介绍服务并开始与客户协作",
+      "description": "私人教练资料实用清单：说明专长、服务内容与客户预期，并在获得授权后协作查看训练日志。",
+      "eyebrow": "私人教练指南",
+      "intro": "有用的教练资料应在客户发来第一条消息前回答三个问题：你帮助谁、合作包含什么、怎样开始。清楚的服务介绍比堆砌健身关键词更重要。这份清单可以帮助你准备 Fitliner 中的个人展示，以及与新客户的第一次沟通。",
+      "readingTime": "阅读约 4 分钟",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "明确适合的客户群体，只介绍实际提供的服务。",
+        "服务介绍不等于已确认的预约或付款。",
+        "教练资料本身不会授予训练日志访问权限。"
+      ],
+      "sections": [
+        {
+          "heading": "1. 具体说明你的专长",
+          "paragraphs": [
+            "不要只写“适合所有人的训练”。请介绍自己的经验、训练环境以及能够帮助的人群。根据实际情况补充工作语言、地点或合作方式，只列出确实拥有的资质。",
+            "例如，力量教练可以说明如何帮助初学者学习动作技术、记录训练内容。不要承诺一定减重，不要编造客户评价，也不要作出医疗承诺。"
+          ]
+        },
+        {
+          "heading": "2. 说明每项服务包含什么",
+          "paragraphs": [
+            "为每项服务取一个易懂的名称，写清形式、适合人群以及客户会获得的内容。区分单次课程、持续指导或其他合作安排。价格和条件必须是当前有效、适用的信息。",
+            "发布服务描述并不能证明已开通在线预约、付款或存在某个空闲时段。请在自己的账户中确认当前可用选项，并与客户明确下一步。"
+          ]
+        },
+        {
+          "heading": "3. 约定沟通方式与日志权限",
+          "paragraphs": [
+            "Fitliner 支持教练展示、沟通和基于权限的训练日志协作。先了解客户需要什么帮助，约定回复时间，以及需要查看哪些训练记录。",
+            "日志所有者必须接受共享请求。查看、协作和编辑是不同权限。共享训练日志不会自动开放健康报告、付款或私人聊天。合作方式变化时应重新检查权限，并撤销不再需要的访问。"
+          ]
+        },
+        {
+          "heading": "4. 以新客户的视角检查资料",
+          "paragraphs": [
+            "一起检查姓名、照片、自我介绍、专长与服务说明。请不了解你工作的人复述他们将获得什么、会如何联系你。推广前先修正模糊或容易误解的承诺。",
+            "应用内可见的资料与搜索引擎能够访问的网页是不同的。添加网站链接前，应单独确认公开网址及其可访问性。让自己网站和其他公开业务介绍保持一致，服务变化时及时更新。"
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "了解教练功能",
+        "href": "/zh-Hans/features#feature-trainers"
+      }
+    },
+    "phone-gym-access": {
+      "slug": "phone-gym-access",
+      "title": "用手机进入健身房：访问权限与故障备用方案",
+      "description": "了解健身房手机钥匙的工作流程：账户、有效会籍、兼容门锁、手机权限，以及连接或设备故障时的备用流程。",
+      "eyebrow": "健身房入场指南",
+      "intro": "只有账户、会籍、应用和门禁设备配合工作时，手机才能代替实体卡。关键不只是是否有“开门”按钮，还包括如何验证入场权限、如何处理故障，以及谁负责现场支持。",
+      "readingTime": "阅读约 4 分钟",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "手机钥匙代表具有适用范围和有效期的入场权限。",
+        "能否使用取决于兼容硬件和健身房的实际配置。",
+        "健身房需要备用流程；客流估算不能代替安全人数统计。"
+      ],
+      "sections": [
+        {
+          "heading": "一次入场尝试包括什么",
+          "paragraphs": [
+            "应用识别已登录的会员。系统检查会籍或通行资格是否适用于当前健身房和时间，然后向兼容门锁或控制器发送必要的技术指令。物理设备执行开门操作；技术事件记录可以帮助排查失败原因。"
+          ]
+        },
+        {
+          "heading": "蓝牙、网络与手机权限",
+          "paragraphs": [
+            "根据具体兼容方案，手机可能使用蓝牙、附近设备通信或互联网。请阅读实际权限提示，关闭必要权限可能导致无法入场。",
+            "打开附近的门本身不需要持续精确 GPS 跟踪。能离线保存训练记录，也不意味着健身房门禁能离线开门。应在实际安装的门禁系统上确认并测试这一点。"
+          ]
+        },
+        {
+          "heading": "责任分工与故障处理",
+          "paragraphs": [
+            "会员应保护账户、登录链接和已解锁的手机，不要转借个人钥匙。健身房负责建筑、设备安装、紧急出口和入场规则。",
+            "手机没电、网络中断或门锁故障都需要预先安排处理方式。入口应提供清楚的支持联系方式，并确定员工如何核实有效会籍。不要强行开门或绕过门锁。发生危险时，应遵循场所的紧急程序及当地求助指引。"
+          ]
+        },
+        {
+          "heading": "Fitliner 在流程中的作用",
+          "paragraphs": [
+            "Fitliner 可以把已验证账户和有效入场资格连接到受支持的智能门锁。技术事件能够帮助解释失败的尝试。具体可用性取决于健身房的配置。",
+            "根据入场活动生成的客流估算可能遗漏人员或包含延迟事件。它可以辅助选择较安静的训练时间，但不能用于消防或其他安全容量判断。正式使用前，应测试正常流程和备用流程。"
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "了解健身房会员功能",
+        "href": "/zh-Hans/features#feature-gyms"
+      }
+    },
+    "gym-management-software-checklist": {
+      "slug": "gym-management-software-checklist",
+      "title": "如何选择健身房管理系统：经营者实用检查清单",
+      "description": "选择健身房管理软件前，逐项核实会籍、付款、门禁、数据导出、支持责任和总成本，并通过小规模试运行验证。",
+      "eyebrow": "健身房经营者指南",
+      "intro": "健身房管理系统影响入场、收入和员工的日常工作。比较软件应从真实流程开始，同时测试失败场景。这份清单帮助你在演示之外判断系统是否适合自己的经营方式。",
+      "readingTime": "阅读约 4 分钟",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "比较实际工作流程，而不是只看功能数量。",
+        "测试付款失败和门禁故障的处理方式。",
+        "切换前明确总成本、责任与数据导出安排。"
+      ],
+      "sections": [
+        {
+          "heading": "1. 写出关键业务流程",
+          "paragraphs": [
+            "列出新会员注册、首次到店、续费、付款失败、更换手机和取消的过程，并补充员工手动纠正会籍的操作。请供应商演示这些流程，记录哪里仍需重复输入或跨系统复制信息。"
+          ]
+        },
+        {
+          "heading": "2. 一起测试门禁与会籍",
+          "paragraphs": [
+            "核实兼容门锁、安装方式、所有权和硬件维护责任。了解撤销入场权限需要多久，以及失败尝试后可以查看什么记录。",
+            "备用流程应覆盖无人值守的时段。不要假设访客入场、防重复入场等需求一定受到支持；应逐项确认你的具体要求。"
+          ]
+        },
+        {
+          "heading": "3. 明确付款与数据责任",
+          "paragraphs": [
+            "确认谁是服务卖方、谁收取款项、谁处理退款。检查周期价格、费用以及付款失败或取消后的会籍状态。删除应用账户不一定会终止另行管理的订阅。",
+            "了解谁负责会员和门禁数据，可以导出哪些资料，如何处理保存期限和删除请求。应索取自己业务所需的合同与隐私文件，而不是从功能列表推断这些安排。"
+          ]
+        },
+        {
+          "heading": "4. 计算总成本并小规模试运行",
+          "paragraphs": [
+            "把设置、硬件、支付费用、平台费用、支持、合同期限和员工时间一起计算。确认合同结束后数据和硬件如何处理。",
+            "先在一个场所或入口试运行，并提前定义成功标准：入场成功率、员工时间、完成购买和支持请求。合适的系统应证明它能覆盖所需流程，且各方责任清楚。评估 Fitliner 时，请确认你的健身房目前可用的功能与集成。"
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "了解健身房经营者功能",
+        "href": "/zh-Hans/features#feature-owners"
       }
     }
   },
@@ -977,6 +1655,151 @@
         "label": "Zobacz funkcje Fitliner",
         "href": "/pl/features#feature-trainers"
       }
+    },
+    "personal-trainer-profile": {
+      "slug": "personal-trainer-profile",
+      "title": "Profil trenera personalnego: jak opisać usługi i rozpocząć współpracę",
+      "description": "Praktyczna lista dla trenera: specjalizacje, opis usług, oczekiwania klienta i współpraca w dzienniku treningowym zgodnie z uprawnieniami.",
+      "eyebrow": "Poradnik dla trenerów personalnych",
+      "intro": "Dobry profil odpowiada przed pierwszą wiadomością na trzy pytania: komu pomagasz, co obejmuje współpraca i jak ją rozpocząć. Jasny opis usług jest cenniejszy niż lista ogólnych haseł fitness. Ta lista pomoże przygotować prezentację oraz pierwszą rozmowę z klientem w Fitlinerze.",
+      "readingTime": "4 min czytania",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Określ konkretną grupę klientów i faktycznie oferowane usługi.",
+        "Opis usługi nie oznacza potwierdzonej rezerwacji ani płatności.",
+        "Dostęp do dziennika wymaga zgody właściciela."
+      ],
+      "sections": [
+        {
+          "heading": "1. Konkretnie opisz specjalizację",
+          "paragraphs": [
+            "Zamiast „trening dla każdego” podaj swoje doświadczenie, środowisko pracy i osoby, którym możesz pomóc. W razie potrzeby dodaj języki, lokalizację lub sposób współpracy. Wymieniaj tylko posiadane kwalifikacje.",
+            "Trener siłowy może wyjaśnić, jak pomaga początkującym uczyć się techniki i prowadzić zapisy treningowe. Unikaj gwarancji schudnięcia, zmyślonych opinii i obietnic medycznych."
+          ]
+        },
+        {
+          "heading": "2. Wyjaśnij zakres usługi",
+          "paragraphs": [
+            "Nadaj każdej usłudze zrozumiałą nazwę. Opisz formę, odbiorców i to, co otrzymuje klient. Odróżnij pojedynczą sesję od stałego prowadzenia. Ceny i warunki publikuj tylko wtedy, gdy są aktualne i obowiązujące.",
+            "Sam opis nie potwierdza dostępności rezerwacji online, płatności ani konkretnego terminu. Sprawdź bieżące możliwości konta i uzgodnij z klientem następny krok."
+          ]
+        },
+        {
+          "heading": "3. Uzgodnij komunikację i uprawnienia",
+          "paragraphs": [
+            "Fitliner wspiera prezentację trenera, komunikację i współpracę w dzienniku treningowym zgodnie z uprawnieniami. Ustal potrzeby klienta, czas odpowiedzi i zakres potrzebnych zapisów.",
+            "Właściciel musi zaakceptować prośbę o udostępnienie. Podgląd, współpraca i edycja to różne uprawnienia. Udostępnienie dziennika nie otwiera automatycznie raportów zdrowotnych, płatności ani prywatnych rozmów. Przy zmianie współpracy sprawdź uprawnienia i cofnij niepotrzebny dostęp."
+          ]
+        },
+        {
+          "heading": "4. Spójrz na profil oczami nowego klienta",
+          "paragraphs": [
+            "Oceń razem imię, zdjęcie, biografię, specjalizacje i usługi. Poproś osobę nieznającą twojej pracy, aby wyjaśniła, co otrzyma i jak się skontaktuje. Usuń niejasne obietnice przed promocją.",
+            "Profil widoczny w aplikacji nie jest automatycznie stroną dostępną dla wyszukiwarek. Osobno sprawdź publiczny adres internetowy, zanim go podlinkujesz. Zachowaj spójność informacji na własnej stronie i innych publicznych profilach, a po zmianie usług zaktualizuj opisy."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Zobacz funkcje dla trenerów",
+        "href": "/pl/features#feature-trainers"
+      }
+    },
+    "phone-gym-access": {
+      "slug": "phone-gym-access",
+      "title": "Wejście na siłownię telefonem: uprawnienia i plan na awarię",
+      "description": "Jak działa mobilny klucz do siłowni: konto, ważny karnet, zgodny zamek, uprawnienia telefonu i procedura zastępcza w razie awarii.",
+      "eyebrow": "Poradnik dostępu do siłowni",
+      "intro": "Telefon zastępuje kartę tylko wtedy, gdy konto, karnet, aplikacja i drzwi działają razem. Ważny jest więc cały proces sprawdzania uprawnień oraz postępowania przy awarii, a nie sam przycisk otwierania.",
+      "readingTime": "4 min czytania",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Mobilny klucz oznacza uprawnienie o określonym zakresie i ważności.",
+        "Działanie zależy od zgodnego sprzętu i konfiguracji siłowni.",
+        "Siłownia potrzebuje procedury zastępczej; szacowana frekwencja nie jest licznikiem bezpieczeństwa."
+      ],
+      "sections": [
+        {
+          "heading": "Co dzieje się przy próbie wejścia",
+          "paragraphs": [
+            "Aplikacja identyfikuje zalogowanego członka. System sprawdza, czy karnet lub wejściówka są ważne dla tej siłowni i tego momentu. Następnie przekazuje potrzebne polecenie zgodnemu zamkowi lub kontrolerowi. Urządzenie fizycznie wykonuje operację; zapis techniczny może pomóc wyjaśnić błąd."
+          ]
+        },
+        {
+          "heading": "Bluetooth, sieć i uprawnienia telefonu",
+          "paragraphs": [
+            "Zależnie od obsługiwanego rozwiązania telefon korzysta z Bluetooth, urządzeń w pobliżu lub internetu. Przeczytaj rzeczywisty komunikat o uprawnieniach; ich wyłączenie może uniemożliwić wejście.",
+            "Samo otwieranie pobliskich drzwi nie wymaga ciągłego dokładnego śledzenia GPS. Możliwość zapisania treningu offline nie oznacza jednak otwierania drzwi bez internetu. Sprawdź to w konkretnym systemie."
+          ]
+        },
+        {
+          "heading": "Odpowiedzialność i awarie",
+          "paragraphs": [
+            "Członek powinien chronić konto, linki logowania i odblokowany telefon oraz nie pożyczać osobistego klucza. Siłownia odpowiada za budynek, montaż, wyjścia awaryjne i zasady dostępu.",
+            "Rozładowany telefon, brak sieci lub uszkodzony zamek wymagają uzgodnionej procedury. Przy wejściu powinien znajdować się kontakt do pomocy, a personel musi wiedzieć, jak zweryfikować karnet. Nie forsuj drzwi ani nie obchodź zamka. W razie zagrożenia stosuj lokalne procedury awaryjne."
+          ]
+        },
+        {
+          "heading": "Jak wpisuje się w to Fitliner",
+          "paragraphs": [
+            "Fitliner może łączyć zweryfikowane konto i ważne uprawnienie z obsługiwanym inteligentnym zamkiem. Zdarzenia techniczne pomagają wyjaśnić nieudane próby. Dostępność zależy od konfiguracji siłowni.",
+            "Szacunki frekwencji oparte na wejściach mogą pomijać osoby lub zawierać opóźnione zdarzenia. Pomagają wybrać spokojniejszą porę treningu, ale nie zastępują liczenia osób na potrzeby bezpieczeństwa. Przed regularnym użyciem przetestuj wejście i rozwiązanie zastępcze."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Zobacz funkcje dla członków siłowni",
+        "href": "/pl/features#feature-gyms"
+      }
+    },
+    "gym-management-software-checklist": {
+      "slug": "gym-management-software-checklist",
+      "title": "Jak wybrać oprogramowanie do zarządzania siłownią: lista kontrolna",
+      "description": "Porównaj karnety, płatności, kontrolę dostępu, eksport danych, wsparcie i pełny koszt przed wyborem systemu zarządzania siłownią.",
+      "eyebrow": "Poradnik dla właścicieli siłowni",
+      "intro": "System zarządzania wpływa na wejście, przychody i codzienną pracę zespołu. Zacznij od rzeczywistych procesów i sprawdź również sytuacje awaryjne. Ta lista pomaga porównać rozwiązania poza samą prezentacją handlową.",
+      "readingTime": "4 min czytania",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Porównuj rzeczywiste procesy zamiast samych list funkcji.",
+        "Sprawdź błędy płatności i otwierania drzwi.",
+        "Przed zmianą ustal koszty, odpowiedzialność i eksport danych."
+      ],
+      "sections": [
+        {
+          "heading": "1. Opisz najważniejsze procesy",
+          "paragraphs": [
+            "Zapisz rejestrację, pierwszą wizytę, odnowienie, nieudaną płatność, zmianę telefonu i rezygnację. Dodaj ręczne poprawki personelu. Poproś dostawcę o pokazanie tych ścieżek i zaznacz miejsca wymagające ponownego wpisywania lub kopiowania danych między systemami."
+          ]
+        },
+        {
+          "heading": "2. Testuj razem dostęp i karnety",
+          "paragraphs": [
+            "Zapytaj o zgodne zamki, instalację, własność i konserwację sprzętu. Sprawdź czas cofnięcia uprawnień oraz dostępne informacje po nieudanej próbie.",
+            "Procedura zastępcza musi uwzględniać godziny bez obsługi. Nie zakładaj dostępności takich funkcji jak goście czy blokada ponownego wejścia; uzyskaj potwierdzenie konkretnych wymagań."
+          ]
+        },
+        {
+          "heading": "3. Wyjaśnij płatności i odpowiedzialność za dane",
+          "paragraphs": [
+            "Ustal, kto sprzedaje usługę, otrzymuje wypłaty i obsługuje zwroty. Sprawdź cykliczne ceny, opłaty oraz wpływ nieudanej płatności lub rezygnacji na karnet. Usunięcie konta nie musi kończyć abonamentu zarządzanego osobno.",
+            "Wyjaśnij odpowiedzialność za dane członków i wejść, możliwość eksportu, okresy przechowywania i żądania usunięcia. Poproś o potrzebne dokumenty umowne i prywatności, zamiast wyciągać wnioski z listy funkcji."
+          ]
+        },
+        {
+          "heading": "4. Oblicz pełny koszt i zacznij od pilotażu",
+          "paragraphs": [
+            "Uwzględnij wdrożenie, sprzęt, opłaty płatnicze i platformowe, wsparcie, czas umowy i pracę zespołu. Ustal los danych i sprzętu po zakończeniu współpracy.",
+            "Przetestuj jedną lokalizację lub wejście i wcześniej określ kryteria: udane wejścia, czas pracy, zakończone zakupy i zgłoszenia wsparcia. Rozwiązanie powinno wykazać obsługę wymaganych procesów oraz jasny podział obowiązków. W Fitlinerze potwierdź funkcje i integracje dostępne dla twojej siłowni."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Zobacz funkcje dla właścicieli",
+        "href": "/pl/features#feature-owners"
+      }
     }
   },
   "hu": {
@@ -1116,6 +1939,151 @@
       "relatedProduct": {
         "label": "A Fitliner funkcióinak megtekintése",
         "href": "/hu/features#feature-trainers"
+      }
+    },
+    "personal-trainer-profile": {
+      "slug": "personal-trainer-profile",
+      "title": "Személyi edzői profil: szolgáltatások bemutatása és együttműködés az ügyfelekkel",
+      "description": "Gyakorlati ellenőrzőlista edzőknek: szakterület, szolgáltatások, ügyfélelvárások és jogosultsághoz kötött közös munka az edzésnaplóban.",
+      "eyebrow": "Útmutató személyi edzőknek",
+      "intro": "Egy hasznos edzői profil már az első üzenet előtt három kérdésre válaszol: kinek segítesz, mit tartalmaz a közös munka, és hogyan lehet elkezdeni? Az egyértelmű szolgáltatásleírás többet ér egy sor fitneszkulcsszónál. Ez a lista a Fitlinerben készülő bemutatkozást és az első ügyfélbeszélgetést segíti.",
+      "readingTime": "4 perc olvasás",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Konkrét célcsoportot és valóban nyújtott szolgáltatásokat mutass be.",
+        "A leírás önmagában nem visszaigazolt foglalás vagy fizetés.",
+        "Az edzésnaplóhoz a tulajdonos jóváhagyása szükséges."
+      ],
+      "sections": [
+        {
+          "heading": "1. Fogalmazd meg pontosan a szakterületedet",
+          "paragraphs": [
+            "Az „edzés mindenkinek” helyett írd le a tapasztalatodat, a munkakörnyezetedet és azt, kinek tudsz segíteni. Ha szükséges, add meg a nyelveket, a helyszínt vagy az együttműködés módját. Csak tényleges képesítéseket tüntess fel.",
+            "Egy erőnléti edző például elmagyarázhatja, hogyan tanítja a kezdőknek a gyakorlatok technikáját és a naplóvezetést. Ne ígérj garantált fogyást, ne találj ki ügyfélvéleményeket, és ne tegyél orvosi ígéreteket."
+          ]
+        },
+        {
+          "heading": "2. Mondd el, mit tartalmaz a szolgáltatás",
+          "paragraphs": [
+            "Adj érthető nevet a szolgáltatásoknak, és írd le a formát, a célcsoportot és azt, mit kap az ügyfél. Különítsd el az egyszeri alkalmat a folyamatos támogatástól. Csak aktuális, alkalmazható árakat és feltételeket közölj.",
+            "Egy közzétett leírás nem igazolja az online foglalás, a fizetés vagy egy szabad időpont elérhetőségét. Ellenőrizd a fiókod aktuális lehetőségeit, és egyeztesd a következő lépést az ügyféllel."
+          ]
+        },
+        {
+          "heading": "3. Egyeztessétek a kommunikációt és a jogosultságokat",
+          "paragraphs": [
+            "A Fitliner támogatja az edzői bemutatkozást, a kommunikációt és a jogosultságok szerinti együttműködést az edzésnaplóban. Beszéljétek meg az igényeket, a válaszidőt és a szükséges edzésadatok körét.",
+            "A megosztási kérést a tulajdonosnak el kell fogadnia. A megtekintés, az együttműködés és a szerkesztés külön jogosultság. A napló megosztása nem nyitja meg automatikusan az egészségügyi jelentéseket, a fizetéseket vagy a privát beszélgetéseket. A kapcsolat változásakor vizsgáljátok felül és vonjátok vissza a felesleges hozzáférést."
+          ]
+        },
+        {
+          "heading": "4. Nézd át új ügyfélként",
+          "paragraphs": [
+            "Együtt ellenőrizd a nevet, a fényképet, a bemutatkozást, a szakterületeket és a szolgáltatásokat. Kérj meg egy kívülállót, hogy mondja el, mit kapna és hogyan lépne kapcsolatba veled. Promóció előtt javítsd a félreérthető állításokat.",
+            "Az alkalmazásban látható profil nem automatikusan keresőmotorok által elérhető weboldal. Nyilvános webcímet külön ellenőrizz, mielőtt belinkeled. Tartsd egységesen a saját weboldalad és más nyilvános bemutatkozásaid adatait, és szolgáltatásváltozáskor frissítsd őket."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Edzői funkciók megtekintése",
+        "href": "/hu/features#feature-trainers"
+      }
+    },
+    "phone-gym-access": {
+      "slug": "phone-gym-access",
+      "title": "Belépés az edzőterembe telefonnal: jogosultságok és tartalék megoldás",
+      "description": "Így működik a mobil edzőtermi kulcs: fiók, érvényes bérlet, támogatott zár, telefonos engedélyek és eljárás meghibásodás esetére.",
+      "eyebrow": "Útmutató az edzőtermi belépéshez",
+      "intro": "A telefon csak akkor helyettesíti a kártyát, ha a fiók, a bérlet, az alkalmazás és az ajtórendszer együtt működik. Nem csupán a nyitógomb számít, hanem a jogosultság ellenőrzése és az is, mi történik hiba esetén.",
+      "readingTime": "4 perc olvasás",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "A mobilkulcs meghatározott érvényességű belépési jogosultság.",
+        "A működés a támogatott hardvertől és a terem beállításaitól függ.",
+        "A teremnek tartalék eljárás kell; a becsült forgalom nem biztonsági létszámláló."
+      ],
+      "sections": [
+        {
+          "heading": "Mi történik egy belépési kísérletnél?",
+          "paragraphs": [
+            "Az alkalmazás azonosítja a bejelentkezett tagot. A rendszer ellenőrzi, hogy a bérlet vagy a belépő az adott teremben és időpontban érvényes-e. Ezután elküldi a szükséges utasítást a támogatott zárnak vagy vezérlőnek. A fizikai eszköz végrehajtja a műveletet; a technikai eseménynapló segíthet a hibakeresésben."
+          ]
+        },
+        {
+          "heading": "Bluetooth, hálózat és telefonos engedélyek",
+          "paragraphs": [
+            "A támogatott megoldástól függően a telefon Bluetoothon, közeli eszközökön vagy interneten kommunikál. Olvasd el a tényleges engedélykérést: az engedély kikapcsolása megakadályozhatja a belépést.",
+            "Egy közeli ajtó kinyitása önmagában nem igényel folyamatos, pontos GPS-követést. Az edzés offline mentése azonban nem jelenti, hogy az ajtó internet nélkül is nyitható. Ezt a konkrét beléptetőrendszeren kell ellenőrizni."
+          ]
+        },
+        {
+          "heading": "Felelősség és meghibásodás",
+          "paragraphs": [
+            "A tag védje a fiókját, a belépési linkjeit és a feloldott telefonját, és ne adja kölcsön személyes kulcsát. A terem felel az épületért, a telepítésért, a vészkijáratokért és a belépési szabályokért.",
+            "Lemerült telefon, hálózati kiesés vagy hibás zár esetére előre meghatározott eljárás szükséges. Legyen jól látható segítő elérhetőség és mód az érvényes bérlet ellenőrzésére. Ne erőltesd az ajtót és ne kerüld meg a zárat. Veszély esetén a helyi vészhelyzeti eljárást kövesd."
+          ]
+        },
+        {
+          "heading": "Hogyan kapcsolódik ehhez a Fitliner?",
+          "paragraphs": [
+            "A Fitliner ellenőrzött fiókot és érvényes jogosultságot kapcsolhat támogatott okoszáras belépéshez. A technikai események segíthetnek megérteni a sikertelen próbálkozásokat. Az elérhetőség a terem konfigurációjától függ.",
+            "A belépési eseményekből becsült látogatottság kihagyhat embereket vagy késő adatokat tartalmazhat. Nyugodtabb edzésidő választására hasznos, biztonsági létszámellenőrzésre nem alkalmas. Rendszeres használat előtt teszteljétek a normál és a tartalék eljárást is."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Teremtagoknak szóló funkciók",
+        "href": "/hu/features#feature-gyms"
+      }
+    },
+    "gym-management-software-checklist": {
+      "slug": "gym-management-software-checklist",
+      "title": "Edzőtermi szoftver választása: gyakorlati ellenőrzőlista",
+      "description": "Hasonlítsd össze a bérleteket, fizetést, beléptetést, adatexportot, támogatást és teljes költséget az edzőtermi szoftver kiválasztása előtt.",
+      "eyebrow": "Útmutató edzőterem-üzemeltetőknek",
+      "intro": "Az edzőtermi rendszer a bejáratra, a bevételre és a napi munkára is hat. A valós folyamatokból indulj ki, és a hibás helyzeteket is teszteld. Ez a lista a bemutatón túlmutató összehasonlításhoz ad szempontokat.",
+      "readingTime": "4 perc olvasás",
+      "publishedAt": "2026-12-10",
+      "modifiedAt": "2026-12-10",
+      "takeaways": [
+        "Valós munkafolyamatokat hasonlíts össze, ne csak funkciólistákat.",
+        "Teszteld a sikertelen fizetést és ajtónyitást.",
+        "Váltás előtt tisztázd a költségeket, felelősségeket és az adatexportot."
+      ],
+      "sections": [
+        {
+          "heading": "1. Írd le a fontos folyamatokat",
+          "paragraphs": [
+            "Vedd sorra a regisztrációt, az első látogatást, a megújítást, a sikertelen fizetést, a telefoncserét és a lemondást. Add hozzá a munkatársak kézi javításait. Kérd a szolgáltatótól ezek bemutatását, és jelöld, hol kell újra beírni vagy rendszerek között másolni adatokat."
+          ]
+        },
+        {
+          "heading": "2. Együtt vizsgáld a beléptetést és a bérleteket",
+          "paragraphs": [
+            "Kérdezz rá a támogatott zárakra, a telepítésre, a tulajdonjogra és a karbantartásra. Ellenőrizd a jogosultság visszavonásának idejét és a hibás belépés után elérhető adatokat.",
+            "A tartalék eljárásnak a személyzet nélküli időszakokra is ki kell térnie. Ne feltételezd a vendégbelépés vagy az ismételt belépés korlátozásának támogatását; minden konkrét igényt igazoltass vissza."
+          ]
+        },
+        {
+          "heading": "3. Tisztázd a fizetéseket és az adatkezelést",
+          "paragraphs": [
+            "Derüljön ki, ki az eladó, ki kapja a kifizetéseket és ki intézi a visszatérítést. Nézd meg az ismétlődő árakat, díjakat, valamint a sikertelen fizetés és lemondás következményeit. A fióktörlés nem feltétlenül szüntet meg egy külön kezelt előfizetést.",
+            "Tisztázd a tag- és belépési adatok felelőseit, az exportot, a megőrzést és a törlési kérelmeket. Kérd el az üzletedhez szükséges szerződéses és adatvédelmi dokumentumokat; ezekre ne a funkciólistából következtess."
+          ]
+        },
+        {
+          "heading": "4. Számolj teljes költséget, és kezdj próbaüzemmel",
+          "paragraphs": [
+            "Vedd figyelembe a beállítást, hardvert, fizetési és platformdíjakat, támogatást, szerződéses időt és munkaidőt. Rögzítsétek, mi történik az adatokkal és eszközökkel a szerződés végén.",
+            "Először egy helyszínen vagy bejáraton tesztelj. Előre határozd meg a mércéket: sikeres belépések, munkaidő, befejezett vásárlások és támogatási esetek. A rendszernek igazolnia kell a szükséges folyamatokat és az egyértelmű felelősségeket. A Fitlinernél ellenőrizd a termed számára elérhető funkciókat és integrációkat."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Üzemeltetői funkciók megtekintése",
+        "href": "/hu/features#feature-owners"
       }
     }
   }

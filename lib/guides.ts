@@ -4,7 +4,7 @@ import {absoluteUrl} from './seo';
 
 export const GUIDE_LOCALES = ['en', 'sk', 'de', 'es', 'fr', 'zh-Hans', 'pl', 'hu'] as const;
 export type GuideLocale = (typeof GUIDE_LOCALES)[number];
-export const GUIDE_SLUGS = ['phone-gym-access', 'gym-management-software-checklist', 'health-report-timeline', 'workout-diary', 'food-diary', 'shared-training-diary'] as const;
+export const GUIDE_SLUGS = ['phone-gym-access', 'gym-management-software-checklist', 'health-report-timeline', 'workout-diary', 'food-diary', 'shared-training-diary', 'personal-trainer-profile'] as const;
 export type GuideSlug = (typeof GUIDE_SLUGS)[number];
 
 export type GuideSection = {
