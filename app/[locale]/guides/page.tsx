@@ -120,9 +120,9 @@ export default async function GuidesPage({ params }: PageProps) {
                 <span className="text-white/60">{guide.readingTime}</span>
                 <Link
                   className="font-semibold text-[#B9A1FF] hover:text-white"
-                  href={`/${locale}/guides/${guide.slug}`}
+                  href={`/${locale}/guides/${guide.slug}${guide.example ? '#worked-example' : ''}`}
                 >
-                  {t.read} →
+                  {guide.example?.heading ?? t.read} →
                 </Link>
               </div>
             </article>

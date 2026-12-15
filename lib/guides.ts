@@ -24,6 +24,14 @@ export type Guide = {
   modifiedAt?: string;
   takeaways: string[];
   sections: GuideSection[];
+  example?: {
+    heading: string;
+    intro: string;
+    caption: string;
+    columns: string[];
+    rows: string[][];
+    conclusion: string;
+  };
   relatedProduct: {label: string; href: string};
 };
 
