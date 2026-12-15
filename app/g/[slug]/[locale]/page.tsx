@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import JsonLd from '@/components/seo/json-ld';
-import {gymAlternates, gymOrigin} from '@/lib/gym-discovery';
+import {gymAlternates, gymOrigin, slovakGymAddress} from '@/lib/gym-discovery';
 import {LOCALES, OPEN_GRAPH_LOCALES, SITE_URL} from '@/lib/seo';
 import { supabase } from '@/lib/supabase';
 
@@ -76,6 +76,7 @@ type Copy = {
   rulesDescription: string;
   rulesCta: string;
   powered: string;
+  operatorLink: string;
 };
 
 const COPY: Record<Locale, Copy> = {
@@ -111,6 +112,7 @@ const COPY: Record<Locale, Copy> = {
     rulesDescription: 'Read the rules before entering the gym.',
     rulesCta: 'Open rules',
     powered: 'Powered by Fitliner',
+    operatorLink: 'Mobile access for gym owners',
   },
   sk: {
     badge: 'Smart fitnesscentrum',
@@ -144,6 +146,7 @@ const COPY: Record<Locale, Copy> = {
     rulesDescription: 'Prečítaj si pravidlá pred vstupom do fitka.',
     rulesCta: 'Otvoriť pravidlá',
     powered: 'Vytvorené cez Fitliner',
+    operatorLink: 'Vstupný systém pre majiteľov fitiek',
   },
   de: {
     badge: 'Smartes Fitnessstudio',
@@ -177,6 +180,7 @@ const COPY: Record<Locale, Copy> = {
     rulesDescription: 'Lies die Regeln, bevor du das Gym betrittst.',
     rulesCta: 'Regeln öffnen',
     powered: 'Bereitgestellt von Fitliner',
+    operatorLink: 'Mobiles Zutrittssystem für Studiobetreiber',
   },
   es: {
     badge: 'Gimnasio inteligente',
@@ -210,6 +214,7 @@ const COPY: Record<Locale, Copy> = {
     rulesDescription: 'Lee las reglas antes de entrar al gimnasio.',
     rulesCta: 'Abrir reglas',
     powered: 'Desarrollado por Fitliner',
+    operatorLink: 'Control de acceso para gimnasios',
   },
   fr: {
     badge: 'Salle de sport intelligente',
@@ -243,6 +248,7 @@ const COPY: Record<Locale, Copy> = {
     rulesDescription: 'Lisez les règles avant d’entrer dans la salle.',
     rulesCta: 'Ouvrir les règles',
     powered: 'Propulsé par Fitliner',
+    operatorLink: 'Contrôle d’accès pour les gérants de salle',
   },
   'zh-Hans': {
     badge: '智能健身房',
@@ -276,6 +282,7 @@ const COPY: Record<Locale, Copy> = {
     rulesDescription: '进入健身房前请阅读规则。',
     rulesCta: '打开规则',
     powered: '由 Fitliner 提供支持',
+    operatorLink: '健身房经营者的手机门禁系统',
   },
 };
 
@@ -342,7 +349,7 @@ function youtubeEmbedUrl(value: string | null) {
 
 function gymPageMetaTitle(gymName: string, locale: string) {
   if (locale === 'sk') {
-    return `${gymName} – otvor fitko cez Fitliner`;
+    return `${gymName} – vstup cez mobil | Fitliner`;
   }
 
   if (locale === 'de') {
@@ -387,7 +394,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const title = gymPageMetaTitle(gym.name, locale);
+  const city = slovakGymAddress(gym.address)?.addressLocality;
+  const title = gymPageMetaTitle(city ? `${gym.name}, ${city}` : gym.name, locale);
   const location = [gym.name, gym.address?.trim()].filter(Boolean).join(' · ');
   const description = `${location}. ${copy.titleBody}`;
   const url = `${gymOrigin(gym.slug)}/${locale}`;
@@ -481,10 +489,11 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
   const gymSchema: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'HealthClub',
-    '@id': `${gymUrl}#gym`,
+    '@id': `${gymOrigin(gym.slug)}/#gym`,
     name: gym.name,
     url: gymUrl,
-    address: gym.address ? {'@type': 'PostalAddress', streetAddress: gym.address} : undefined,
+    address: slovakGymAddress(gym.address) ?? (gym.address?.trim() || undefined),
+    hasMap: addressMapUrl ?? undefined,
     email: gym.contact_email ?? undefined,
     telephone: gym.contact_phone ?? undefined,
     sameAs: sameAs.length > 0 ? sameAs : undefined,
@@ -793,6 +802,11 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
 
         <footer className="mt-auto pt-10 text-center text-xs text-white/35">
           {copy.powered} · {gym.currency} · {gym.timezone}
+          <p className="mt-2">
+            <Link href={`${SITE_URL}/${locale}/gyms`} className="text-white/70 underline underline-offset-4 hover:text-white">
+              {copy.operatorLink}
+            </Link>
+          </p>
         </footer>
       </section>
     </main>

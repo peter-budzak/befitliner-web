@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import {notFound} from 'next/navigation';
 import JsonLd from '@/components/seo/json-ld';
+import {gymOrigin} from '@/lib/gym-discovery';
 import {
   GymFaq,
   GymFloatingVideo,
@@ -18,6 +19,7 @@ import {
 import {
   isGymLocale,
   GYM_LOCALES,
+  GYMS_SEO,
   pageMetadata,
   SITE_URL,
   SUPPORT_EMAIL,
@@ -25,16 +27,30 @@ import {
 import './gyms.css';
 
 type PageProps = {params: Promise<{locale: string}>};
+const operatorResources = {
+  sk: {
+    heading: 'Ako vyzerá vstup mobilom v praxi?',
+    gym: 'ŠK FITKO v Spišskej Belej',
+    example: 'Na stránke fitka nájdete pokyny na vstup, aktuálnu obsadenosť a pravidlá pre členov.',
+    access: 'Ako funguje vstup cez telefón aj pri výpadku',
+    checklist: 'Čo si overiť pri výbere systému pre fitko',
+  },
+  en: {
+    heading: 'How does mobile gym entry work in practice?',
+    gym: 'ŠK FITKO in Spišská Belá',
+    example: 'The gym’s member page shows how to enter, how busy the gym is and which rules apply.',
+    access: 'How phone entry works and what happens during an outage',
+    checklist: 'What to check when choosing gym management software',
+  },
+};
+
 export async function generateMetadata({params}: PageProps): Promise<Metadata> {
   const {locale} = await params;
   if (!isGymLocale(locale)) return {};
-  const copy = GYMS_COPY[locale];
-  const description = `${copy.introLead} ${copy.intro} ${copy.introEmphasis}`;
   return pageMetadata({
     locale,
     path: 'gyms',
-    title: `${copy.title} ${copy.titleAccent}`,
-    description,
+    ...GYMS_SEO[locale],
     image: '/og/fitliner-gym-access-v3.jpg',
   });
 }
@@ -72,6 +88,7 @@ export default async function GymsPage({params}: PageProps) {
   const {locale} = await params;
   if (!isGymLocale(locale)) notFound();
   const t = GYMS_COPY[locale];
+  const resources = locale === 'sk' || locale === 'en' ? operatorResources[locale] : null;
   const generalLocale = locale === 'pl' ? 'en' : locale;
   const video = getGymVideo(locale);
   const description = `${t.introLead} ${t.intro} ${t.introEmphasis}`;
@@ -182,6 +199,19 @@ export default async function GymsPage({params}: PageProps) {
             </li>
           ))}
         </ol>
+        {resources && (
+          <div className="gym-install-note">
+            <h3>{resources.heading}</h3>
+            <p>
+              <a className="underline underline-offset-4" href={`${gymOrigin('skfitko')}/${locale}`}>{resources.gym}</a>
+              {' · '}{resources.example}
+            </p>
+            <ul>
+              <li><Link className="gym-text-link" href={`/${locale}/guides/phone-gym-access`}>{resources.access}</Link></li>
+              <li><Link className="gym-text-link" href={`/${locale}/guides/gym-management-software-checklist`}>{resources.checklist}</Link></li>
+            </ul>
+          </div>
+        )}
       </section>
 
       <section className="gym-offline">

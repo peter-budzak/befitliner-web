@@ -91,30 +91,34 @@ export const HEALTH_SEO: Record<SiteLocale, {title: string; description: string}
   }
 };
 
-export const GYMS_SEO: Record<SiteLocale, {title: string; description: string}> = {
+export const GYMS_SEO: Record<GymLocale, {title: string; description: string}> = {
   en: {
-    title: 'Fitliner for Gyms: Smart Access, Memberships and Payments',
-    description: 'Run gym access, memberships, online payments, member communication and traffic insights in one system built for independent gyms.'
+    title: 'Gym Access Control with Mobile Entry and Memberships | Fitliner',
+    description: 'Let members pay online and unlock the gym with their phone. See how Fitliner connects mobile entry and membership status to your existing door or turnstile.'
   },
   sk: {
-    title: 'Fitliner pre fitnesscentrá: vstup, členstvá a platby',
-    description: 'Automatizujte vstup do fitka, členstvá, online platby, komunikáciu a prehľad návštevnosti v jednom systéme pre fitnesscentrá.'
+    title: 'Vstupný systém pre fitnesscentrá – vstup mobilom | Fitliner',
+    description: 'Člen si kúpi permanentku online a otvorí dvere mobilom. Pozrite sa, ako Fitliner prepojí platby, platnosť členstva a vstup cez vaše dvere alebo turniket.'
   },
   de: {
-    title: 'Fitliner für Fitnessstudios: Zutritt, Mitgliedschaften und Zahlungen',
+    title: 'Zutrittskontrolle per Smartphone für Fitnessstudios | Fitliner',
     description: 'Verwalte Studiozugang, Mitgliedschaften, Online-Zahlungen, Kommunikation und Auslastung in einem System für moderne Fitnessstudios.'
   },
   es: {
-    title: 'Fitliner para gimnasios: acceso, membresías y pagos',
+    title: 'Control de acceso móvil para gimnasios | Fitliner',
     description: 'Gestiona acceso, membresías, pagos online, comunicación y datos de afluencia en un sistema pensado para gimnasios modernos.'
   },
   fr: {
-    title: 'Fitliner pour salles de sport : accès, abonnements et paiements',
+    title: 'Contrôle d’accès par téléphone pour salles de sport | Fitliner',
     description: 'Gérez accès, abonnements, paiements en ligne, communication et fréquentation dans un système conçu pour les salles modernes.'
   },
   'zh-Hans': {
     title: 'Fitliner 健身房系统：智能门禁、会员与在线付款',
     description: '在一个系统中管理健身房门禁、会员、在线付款、会员沟通和客流数据，适合现代独立健身房。'
+  },
+  pl: {
+    title: 'System kontroli dostępu do siłowni przez telefon | Fitliner',
+    description: 'Klubowicz kupuje karnet online i otwiera drzwi telefonem. Zobacz, jak połączyć płatności i ważność karnetu z dostępem przez drzwi lub bramkę w Twojej siłowni.'
   }
 };
 

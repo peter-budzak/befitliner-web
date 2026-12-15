@@ -172,7 +172,6 @@ export default async function Features({ params }: Props) {
                           <li key={text}>{text}</li>
                         ))}
                       </ul>
-                      {guide && <Link className="features-text-link feature-related" href={`/${locale}/guides/${guide.slug}`}>{guide.title} ↗</Link>}
                       {related && (
                         <Link
                           className="features-text-link feature-related"
@@ -184,6 +183,11 @@ export default async function Features({ params }: Props) {
                         </Link>
                       )}
                     </details>
+                    {guide && (
+                      <Link className="features-text-link feature-related" href={`/${locale}/guides/${guide.slug}${guide.example ? '#worked-example' : ''}`}>
+                        {guide.example?.heading ?? guide.title} <span aria-hidden="true">↗</span>
+                      </Link>
+                    )}
                   </article>
                 );
               })}

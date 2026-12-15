@@ -151,6 +151,31 @@ export default async function GuidePage({ params }: PageProps) {
               <span>Fitliner Product Team</span>
             </div>
           </header>
+          {guide.example && (
+            <section id="worked-example" aria-labelledby="example-heading" className="mt-9 scroll-mt-6">
+              <h2 id="example-heading" className="text-2xl font-bold">{guide.example.heading}</h2>
+              <p className="mt-3 leading-7 text-white/80">{guide.example.intro}</p>
+              <div className="mt-4 overflow-x-auto">
+                <table className="w-full text-left text-sm">
+                  <caption className="pb-3 text-left text-white/70">{guide.example.caption}</caption>
+                  <thead>
+                    <tr>{guide.example.columns.map(column => (
+                      <th key={column} scope="col" className="border-b border-white/25 p-2">{column}</th>
+                    ))}</tr>
+                  </thead>
+                  <tbody>
+                    {guide.example.rows.map(([label, ...values]) => (
+                      <tr key={label} className="border-b border-white/10">
+                        <th scope="row" className="p-2 font-medium">{label}</th>
+                        {values.map((value, index) => <td key={index} className="p-2">{value}</td>)}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="mt-4 leading-7 text-white/80">{guide.example.conclusion}</p>
+            </section>
+          )}
           <aside
             className="mt-8 rounded-3xl border border-[#8B5CF6]/25 bg-[#7C3AED]/10 p-6"
             aria-label={t.takeaways}

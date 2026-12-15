@@ -72,10 +72,23 @@ for (const locale of locales) {
       path + " product link",
     );
     assert.ok(hub.body.includes(`href="${path}"`), path + " hub inbound link");
+    const example = copy[locale][slug].example;
+    const featureTarget = example ? `${path}#worked-example` : path;
     assert.ok(
-      features.body.includes(`href="${path}"`),
+      features.body.includes(`href="${featureTarget}"`),
       path + " feature inbound link",
     );
+    if (example) {
+      const rendered = page.body.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "");
+      assert.ok(rendered.includes('id="worked-example"'), path + " example anchor");
+      assert.ok(rendered.includes("<table") && rendered.includes(example.caption), path + " rendered table");
+      for (const row of example.rows) {
+        assert.equal(row.length, example.columns.length, path + " table dimensions");
+        for (const cell of row) assert.ok(rendered.includes(cell), path + " rendered cell");
+      }
+      assert.ok(hub.body.includes(`href="${featureTarget}"`), path + " hub example link");
+      assert.ok(page.body.includes(`"dateModified":"${copy[locale][slug].modifiedAt}"`), path + " updated Article");
+    }
     assert.ok(
       page.body.includes("2026-12-08"),
       path + " actual publication date",

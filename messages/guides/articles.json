@@ -48,13 +48,39 @@
     },
     "food-diary": {
       "slug": "food-diary",
-      "title": "Food diary app: checking AI calorie and macro estimates",
-      "description": "Learn a practical way to log meals, check portions and review AI estimates in a food diary. Understand what Fitliner records and what an estimate cannot prove.",
+      "title": "How to use a food diary to check calories and protein",
+      "description": "Log a yogurt and oat bowl step by step. Use the label and the amount on your scale to check calories and protein before saving an AI estimate in Fitliner.",
       "eyebrow": "Fitliner practical guide",
-      "intro": "An AI food diary can make a first entry faster. Its usefulness depends on whether you can recognise and correct the assumptions behind the numbers. Start with what you actually ate, then review the proposed entry.",
+      "intro": "To check a food diary entry, multiply each label value per 100 g by the grams you ate and divide by 100. Then add the ingredients. Here’s how that works for breakfast and how to correct a portion in Fitliner.",
       "readingTime": "3 min read",
       "publishedAt": "2026-12-08",
-      "modifiedAt": "2026-12-08",
+      "modifiedAt": "2026-12-15",
+      "example": {
+        "heading": "How many calories are in this yogurt and oat bowl?",
+        "intro": "Put the bowl on the scale, reset it to zero and weigh each ingredient separately. In this example, 150 g of plain yogurt and 40 g of oats add up to 242 kcal and 10.8 g of protein. Use the values on your own packages when you log your bowl.",
+        "caption": "Illustrative package labels and weighed portions",
+        "columns": [
+          "Ingredient",
+          "Per 100 g",
+          "Portion",
+          "In the bowl"
+        ],
+        "rows": [
+          [
+            "Plain yogurt",
+            "60 kcal, 4 g protein",
+            "150 g",
+            "90 kcal, 6 g protein"
+          ],
+          [
+            "Oats",
+            "380 kcal, 12 g protein",
+            "40 g",
+            "152 kcal, 4.8 g protein"
+          ]
+        ],
+        "conclusion": "For the oats, 380 × 40 ÷ 100 gives 152 kcal. If a suggested entry assumes 50 g, it counts 190 kcal. Change the portion to 40 g before saving. If you also added honey, weigh it and log it as a third ingredient."
+      },
       "takeaways": [
         "Describe ingredients and portions rather than only a dish name.",
         "Check whether weights refer to raw or cooked food.",
@@ -468,13 +494,39 @@
     },
     "food-diary": {
       "slug": "food-diary",
-      "title": "Diario de comidas: cómo revisar calorías y macros estimados con IA",
-      "description": "Aprende a registrar comidas, comprobar porciones y revisar estimaciones de IA. Descubre qué registra Fitliner y qué no puede demostrar una estimación.",
+      "title": "Cómo calcular las calorías de una ración en tu diario de comidas",
+      "description": "Registra un bol de yogur y avena en Fitliner. Calcula las calorías y las proteínas con la etiqueta y el peso de la ración, y comprueba la estimación de la IA.",
       "eyebrow": "Guía práctica de Fitliner",
-      "intro": "Un diario alimentario con IA puede agilizar el primer registro. Su utilidad depende de reconocer y corregir las suposiciones que hay detrás de las cifras. Empieza por lo que realmente comiste y revisa la propuesta.",
+      "intro": "Para usar un diario de comidas como contador de calorías, multiplica el valor de la etiqueta por los gramos que has comido y divide entre 100 si la etiqueta indica los valores por 100 g. Hazlo con cada ingrediente y suma el resultado.",
       "readingTime": "3 min de lectura",
       "publishedAt": "2026-12-08",
-      "modifiedAt": "2026-12-08",
+      "modifiedAt": "2026-12-15",
+      "example": {
+        "heading": "¿Cuántas calorías tiene este bol de yogur y avena?",
+        "intro": "Coloca el bol en la báscula y ponla a cero antes de añadir cada ingrediente. Con las etiquetas de este ejemplo, 150 g de yogur natural y 40 g de avena aportan 242 kcal y 10,8 g de proteínas. Para tu propio registro, usa los datos de tus envases.",
+        "caption": "Ejemplo de etiquetas y cantidades pesadas",
+        "columns": [
+          "Ingrediente",
+          "Por 100 g",
+          "Ración",
+          "Aporte al bol"
+        ],
+        "rows": [
+          [
+            "Yogur natural",
+            "60 kcal, 4 g de proteínas",
+            "150 g",
+            "90 kcal, 6 g de proteínas"
+          ],
+          [
+            "Avena",
+            "380 kcal, 12 g de proteínas",
+            "40 g",
+            "152 kcal, 4,8 g de proteínas"
+          ]
+        ],
+        "conclusion": "Para la avena, 380 × 40 ÷ 100 da 152 kcal. Si la IA ha supuesto una ración de 50 g, verás 190 kcal. Corrige el peso a 40 g antes de guardar la comida. Si añadiste miel, pésala y regístrala como tercer ingrediente."
+      },
       "takeaways": [
         "Describe ingredientes y porciones, no solo el nombre del plato.",
         "Distingue el peso en crudo del peso cocinado.",
@@ -982,13 +1034,39 @@
   "hu": {
     "workout-diary": {
       "slug": "workout-diary",
-      "title": "Edzésnapló: mit rögzíts, és hogyan hasonlítsd össze az edzéseket?",
-      "description": "Rögzítsd a sorozatokat, súlyokat, ismétléseket és körülményeket. Ismerd meg a Fitliner előzményeit, az offline edzésmentést és az edzői megosztást.",
+      "title": "Edzésnapló minta két edzés összehasonlításához",
+      "description": "Nézd meg két kitöltött edzésbejegyzésen, hogyan rögzítheted a súlyt, a sorozatokat és az ismétléseket, majd hasonlítsd össze a saját edzéseidet a Fitlinerben.",
       "eyebrow": "Gyakorlati Fitliner útmutató",
-      "intro": "Egy hasznos edzésnapló két kérdésre válaszol: mit végeztél el ténylegesen, és mit ismételnél vagy beszélnél meg legközelebb? A következetes feljegyzések többet érnek minden lehetséges szám összegyűjtésénél.",
+      "intro": "Az edzésnaplóba írd be a gyakorlat nevét, a használt súlyt és az egyes sorozatokban elvégzett ismétléseket. Jegyezd fel a gép beállítását is, hogy a következő alkalommal össze tudd hasonlítani a két edzést.",
       "readingTime": "3 perc olvasás",
       "publishedAt": "2026-12-08",
-      "modifiedAt": "2026-12-08",
+      "modifiedAt": "2026-12-15",
+      "example": {
+        "heading": "Így néz ki két kitöltött edzésbejegyzés",
+        "intro": "A példában mindkét alkalommal ugyanazon a gépen, azonos ülésmagassággal végzett evezés szerepel. Az ismétléseket sorozatonként jegyeztük fel, így látszik, pontosan hol változott a teljesítmény.",
+        "caption": "Példa gépi evezés naplózására két hétfőn",
+        "columns": [
+          "Alkalom",
+          "Súly",
+          "Ismétlések sorozatonként",
+          "Megjegyzés"
+        ],
+        "rows": [
+          [
+            "Első hétfő",
+            "25 kg",
+            "10, 9, 8",
+            "Ülés a 3. fokozaton"
+          ],
+          [
+            "Második hétfő",
+            "25 kg",
+            "10, 10, 8",
+            "Azonos gép és ülésmagasság"
+          ]
+        ],
+        "conclusion": "Az első alkalommal összesen 27, a másodikon 28 ismétlés volt. A plusz egy ismétlés a második sorozatban látszik. Saját naplódhoz másold ki a négy oszlop nevét, és a saját adataiddal töltsd ki őket."
+      },
       "takeaways": [
         "Az elvégzett sorozatokat rögzítsd, ne csak a tervet.",
         "Azonos gyakorlatot, eszközt és mértékegységet hasonlíts össze.",

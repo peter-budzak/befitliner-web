@@ -8,6 +8,7 @@ import Link from 'next/link';
 import {notFound} from 'next/navigation';
 import JsonLd from '@/components/seo/json-ld';
 import {HOME_SEO, isSiteLocale, pageMetadata, SITE_URL} from '@/lib/seo';
+import {GUIDES} from '@/lib/guides';
 
 const LOCALES = ['en', 'sk', 'de', 'es', 'fr', 'zh-Hans'] as const;
 type Locale = (typeof LOCALES)[number];
@@ -488,6 +489,7 @@ export default async function Page({
   const t = await loadMessages(locale);
   const supportLabel = getSupportLabel(locale);
   const hero = getHeroCopy(locale);
+  const foodGuide = GUIDES[locale]?.['food-diary'];
   const iosUrl =
     process.env.NEXT_PUBLIC_APPSTORE_URL ||
     'https://apps.apple.com/app/id6760855966';
@@ -525,6 +527,13 @@ export default async function Page({
         </div>
 
         <RoleGateway locale={locale} />
+        {foodGuide?.example && (
+          <p className="mt-4 text-sm">
+            <Link href={`/${locale}/guides/${foodGuide.slug}`} className="text-[#C4B5FD] underline underline-offset-4 hover:text-white">
+              {foodGuide.title}
+            </Link>
+          </p>
+        )}
 
         <AcquisitionFooter locale={locale} labels={t.footer} supportLabel={supportLabel} iosUrl={iosUrl} androidUrl={androidUrl} />
       </div>
