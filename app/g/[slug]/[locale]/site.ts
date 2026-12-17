@@ -139,3 +139,9 @@ export function model(
     logo: media(gym, c.logo),
   };
 }
+
+export function shareImage(cover: string | undefined, fallback: string, alt: string) {
+  // The uploaded photo has its own dimensions. Only the generated card is 1200×630.
+  if (cover) return { url: cover, alt };
+  return { url: fallback, alt, type: "image/png", width: 1200, height: 630 };
+}

@@ -74,7 +74,15 @@ async function render(locale) {
   assert.ok(meta.title.absolute.includes(gym.name))
   assert.equal(meta.alternates.canonical,'https://test.befitliner.com/'+locale)
   assert.equal(Object.keys(meta.alternates.languages).length,7)
-  assert.ok(meta.openGraph.images[0].url.includes('/gym-card/test/'+locale+'?v='))
+  const image = meta.openGraph.images[0];
+  if (site?.content.cover) {
+    assert.equal(image.url, 'https://example.invalid/storage/v1/object/public/gym-site/abc/' + site.content.cover);
+    assert.equal(image.width, undefined);
+  } else {
+    assert.ok(image.url.includes('/gym-card/test/'+locale+'?v='));
+    assert.equal(image.width, 1200);
+  }
+  assert.equal(meta.twitter.images[0].url, image.url);
   assert.equal(meta.twitter.card,'summary_large_image')
   return renderToStaticMarkup(await Page(props));
 }
@@ -94,6 +102,14 @@ async function main() {
   assert.ok(promo.openGraph.images[0].url.startsWith("https://example.sk/gym-card/test/sk?"))
   assert.equal(promo.title.absolute,"Promotion | Test Gym")
   custom=false
+  site = {content: {cover: '1234567890123.png', photos: ['1234567890124.jpg']}};
+  const props = {params: Promise.resolve({slug:'test',locale:'sk'})};
+  const offer = await load(base+"/akcia/page").generateMetadata(props);
+  assert.equal(offer.openGraph.images[0].url, 'https://example.invalid/storage/v1/object/public/gym-site/abc/1234567890123.png');
+  assert.equal(offer.twitter.images[0], offer.openGraph.images[0].url);
+  site.content.cover = '../other.jpg';
+  assert.ok((await generateMetadata(props)).openGraph.images[0].url.includes('/gym-card/'));
+  site = undefined;
   const empty = await render("sk");
   assert.ok(
     empty.includes('href="#gym-top"') &&
