@@ -5,7 +5,8 @@ import { supabase } from '@/lib/supabase';
 
 export const dynamic = 'force-dynamic';
 export async function generateMetadata({params}: {params: Promise<{locale: string; slug: string}>}) {
-  return {title: checkout((await params).locale).buy + ' | Fitliner'};
+  const copy = checkout((await params).locale);
+  return {title: copy.buy, description: copy.instructions};
 }
 
 export default async function MembershipsPage({ params }: {
