@@ -208,6 +208,18 @@ async function main() {
     "/g/test/sk/traffic",
   ])
     assert.equal((await go("example.sk", p)).status, 200);
+  process.env.FITLINER_DOMAIN_PILOT = "example.sk";
+  delete process.env.FITLINER_CUSTOM_DOMAINS;
+  const pilot = await go("example.sk", "/sk");
+  assert.equal(pilot.headers.get("x-robots-tag"), "noindex, nofollow");
+  assert.equal(
+    pilot.headers.get("x-middleware-rewrite"),
+    "https://example.sk/g/test/sk",
+  );
+  assert.equal((await go("www.example.sk", "/")).status, 307);
+  assert.equal((await go("test.befitliner.com", "/sk")).status, 200);
+  delete process.env.FITLINER_DOMAIN_PILOT;
+  process.env.FITLINER_CUSTOM_DOMAINS = "true";
   assert.equal((await call("remove")).state, "empty");
   assert.equal(attached.size, 0);
   assert.equal((await go("example.sk", "/sk")).status, 404);

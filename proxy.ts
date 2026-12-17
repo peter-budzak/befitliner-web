@@ -18,6 +18,17 @@ function localeRequestHeaders(headers: Headers, locale: string | null) {
 }
 
 export async function proxy(request: NextRequest) {
+  const host = request.headers.get("host")?.toLowerCase().split(":")[0] ?? "";
+  const pilot = process.env.FITLINER_DOMAIN_PILOT;
+  const trial = Boolean(pilot && (host === pilot || host === "www." + pilot));
+  const response = await routeRequest(request, trial);
+  if (trial) {
+    response.headers.set("X-Robots-Tag", "noindex, nofollow");
+    response.headers.set("Cache-Control", "private, no-store");
+  }
+  return response;
+}
+async function routeRequest(request: NextRequest, trial: boolean) {
   const requestHeaders = new Headers(request.headers);
   requestHeaders.delete("x-fitliner-domain-slug");
   const rawHost = request.headers.get("host")?.toLowerCase() ?? "";
@@ -36,8 +47,9 @@ export async function proxy(request: NextRequest) {
       headers: { "Cache-Control": "no-store" },
     });
   if (
-    process.env.FITLINER_CUSTOM_DOMAINS === "true" &&
-    (external || (native && gymPath(pathName, native, LOCALES)))
+    trial ||
+    (process.env.FITLINER_CUSTOM_DOMAINS === "true" &&
+      (external || (native && gymPath(pathName, native, LOCALES))))
   ) {
     const key = native || domainName(host);
     if (!key || (external && host !== key && host !== "www." + key))
@@ -45,7 +57,10 @@ export async function proxy(request: NextRequest) {
     try {
       const row = await routeFor(key);
       if (external && !row) return deny();
-      if (row) {
+      if (
+        row &&
+        !(native && row.hostname === process.env.FITLINER_DOMAIN_PILOT)
+      ) {
         if (
           !["GET", "HEAD"].includes(request.method) ||
           !gymPath(pathName, row.slug, LOCALES)
@@ -56,7 +71,7 @@ export async function proxy(request: NextRequest) {
           dest.pathname = pathName === "/" ? "/sk" : pathName;
           dest.search = request.nextUrl.search;
           return NextResponse.redirect(dest, {
-            status: 301,
+            status: trial ? 307 : 301,
             headers: { "Cache-Control": "no-store" },
           });
         }
@@ -246,7 +261,7 @@ export async function proxy(request: NextRequest) {
         external ? "https://" + host : gymOrigin(slug),
       );
       target.search = url.search;
-      return NextResponse.redirect(target, 308);
+      return NextResponse.redirect(target, trial ? 307 : 308);
     }
   }
 
