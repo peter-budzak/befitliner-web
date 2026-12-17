@@ -28,7 +28,7 @@ const deps = {
         return {
           maybeSingle: () => ({ data: key.includes("stats") ? stats : gym }),
           data:
-            key === "get_gym_site"
+            key === "get_public_gym_by_slug" ? [gym] : key === "get_gym_site"
               ? site
               : [{ title: "Promotion", description: "Hello" }],
         };
@@ -89,6 +89,10 @@ async function main() {
   assert.equal(meta.alternates.canonical,'https://example.sk/sk')
   assert.equal(meta.alternates.languages.de,'https://example.sk/de')
   assert.ok(meta.openGraph.images[0].url.startsWith('https://example.sk/gym-card/test/sk'))
+  const promo=await load(base+"/akcia/page").generateMetadata({params:Promise.resolve({slug:"test",locale:"sk"})})
+  assert.equal(promo.alternates.canonical,"https://example.sk/akcia")
+  assert.ok(promo.openGraph.images[0].url.startsWith("https://example.sk/gym-card/test/sk?"))
+  assert.equal(promo.title.absolute,"Promotion | Test Gym")
   custom=false
   const empty = await render("sk");
   assert.ok(

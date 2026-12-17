@@ -43,6 +43,11 @@ global.fetch = async (raw, opt) => {
   assert.equal(url.origin, "https://api.vercel.com");
   assert.equal(opt.headers.Authorization, "Bearer mock");
   if (url.pathname.endsWith("/config"))
+    assert.equal(
+      url.searchParams.get("projectIdOrName"),
+      "prj_bQev52tVHLR5vBRiLrTPjcWEefzK",
+    );
+  if (url.pathname.endsWith("/config"))
     return Response.json({
       misconfigured: false,
       recommendedIPv4: [{ rank: 1, value: ["192.0.2.10"] }],
