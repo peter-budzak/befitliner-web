@@ -7,7 +7,7 @@ import { unstable_cache } from "next/cache";
 const previewCache: typeof unstable_cache =
   process.env.NODE_ENV === "development" ? (fn) => fn : unstable_cache;
 import Gallery from "./gallery";
-import { model, media, https, list, obj, str, sections } from "./site";
+import { model, shareImage, media, https, list, obj, str, sections } from "./site";
 import "./site.css";
 
 import { notFound } from "next/navigation";
@@ -477,6 +477,7 @@ export async function generateMetadata({
     locale +
     "?v=" +
     version.toString(36);
+  const image = shareImage(m.cover, imageUrl, title);
   const languages = gymAlternates(gym.slug,origin);
 
   return {
@@ -507,21 +508,13 @@ export async function generateMetadata({
       alternateLocale: LOCALES.filter((item) => item !== locale).map(
         (item) => OPEN_GRAPH_LOCALES[item],
       ),
-      images: [
-        {
-          url: imageUrl,
-          type: "image/png",
-          width: 1200,
-          height: 630,
-          alt: `${gym.name} – Fitliner`,
-        },
-      ],
+      images: [image],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [{ url: imageUrl, alt: title }],
+      images: [{ url: image.url, alt: title }],
     },
   };
 }

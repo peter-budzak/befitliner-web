@@ -1,3 +1,4 @@
+import { media, obj, shareImage } from "../site";
 import { checkout, translator } from "../translations";
 import { cache } from "react";
 import { createHash } from "node:crypto";
@@ -24,7 +25,11 @@ const load = cache(async (slug: string, locale: string) => {
 });
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug, locale } = await params;
-  const { gym, promotion } = await load(slug, locale);
+  const [{ gym, promotion }, { data: site }] = await Promise.all([
+    load(slug, locale),
+    supabase.rpc("get_gym_site", { input_slug: slug }),
+  ]);
+  const cover = media(gym.id, obj(obj(site).content).cover);
   const { origin } = await gymRequest(gym.slug);
   const {lang, offer} = checkout(locale);
   const title = (promotion?.title || offer) + " | " + gym.name;
@@ -35,7 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const url =
     origin +
     (lang === "sk" ? "/akcia" : "/g/" + gym.slug + "/" + lang + "/akcia");
-  const image =
+  const fallback =
     origin +
     "/gym-card/" +
     gym.slug +
@@ -46,6 +51,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       .update(title + description)
       .digest("hex")
       .slice(0, 12);
+  const image = shareImage(cover, fallback, gym.name);
   return {
     title: { absolute: title },
     description,
@@ -57,13 +63,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title,
       description,
       url,
-      images: [{ url: image, width: 1200, height: 630, alt: gym.name }],
+      images: [image],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [image],
+      images: [image.url],
     },
   };
 }
