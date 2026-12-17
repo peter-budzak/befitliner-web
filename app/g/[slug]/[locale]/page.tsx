@@ -1,3 +1,4 @@
+import { translator } from "./translations";
 import {gymRequest} from '@/lib/gym-request';
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -555,7 +556,12 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
   const facebookUrl = cleanUrl(gym.facebook);
   const instagramUrl = cleanUrl(gym.instagram);
   const tiktokUrl = cleanUrl(gym.tiktok);
-  const promotion = promotions?.[0];
+  const tr = translator(gym.id, locale);
+  const rawOffer = promotions?.[0];
+  const promotion = rawOffer && {
+    title: tr.offer(rawOffer.title),
+    description: tr.offer(rawOffer.description),
+  };
   const videoEmbedUrl = youtubeEmbedUrl(gym.public_video_url);
   const {origin}=await gymRequest(gym.slug);
   const gymUrl = `${origin}/${locale}`;
@@ -604,10 +610,11 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
     email = str(gym.contact_email);
   const hours = list(c.hours, 7).map(str);
   const capacity = Number(c.capacity);
-  const features = list(c.features).map(str).filter(Boolean);
+  const features = list(c.features).map(str).map(tr.site).filter(Boolean);
   const faq = list(c.faq)
     .map(obj)
-    .filter((f) => str(f.question) && str(f.answer));
+    .filter((f) => str(f.question) && str(f.answer))
+    .map((f) => ({question: tr.site(str(f.question)), answer: tr.site(str(f.answer))}));
   const coaches = list(obj(site).trainers, 48)
     .map(obj)
     .filter((f) => str(f.name) && /^[a-z][a-z0-9-]{2,63}$/.test(str(f.slug)));
@@ -628,20 +635,21 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
   const directory = [
     ...coaches.map((v) => ({
       name: str(v.name),
-      bio: str(v.bio),
+      bio: tr.bio(str(v.bio)),
       photo: https(v.photo),
       url: SITE_URL + "/trainers/" + str(v.slug) + "/" + locale,
     })),
     ...manualCoaches.map((v) => ({
       name: str(v.name),
-      bio: str(v.bio),
+      bio: tr.bio(str(v.bio)),
       photo: media(gym.id, v.photo),
       url: https(v.url),
     })),
   ];
   const reviews = list(obj(site).reviews, 3)
     .map(obj)
-    .filter((r) => str(r.body));
+    .filter((r) => str(r.body))
+    .map((r) => ({rating: r.rating, ...tr.review(str(r.title), str(r.body))}));
   const hasPrices = order.includes("prices") && plans.length > 0;
   const min = plans.slice().sort((a, b) => a.amount - b.amount)[0];
   const buy = https(c.buy);
@@ -954,6 +962,7 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
               </em>
               <h3>{str(r.title)}</h3>
               <p>{str(r.body).slice(0, 600)}</p>
+              {r.note && <small>{r.note}</small>}
             </article>
           ))}
         </div>
