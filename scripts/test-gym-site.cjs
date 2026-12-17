@@ -15,7 +15,9 @@ const gym = {
   public_video_url: "https://youtu.be/12345678901",
   contact_phone: "+421000000000",
 };
+let custom=false;
 const deps = {
+  "next/headers": {headers: async () => new Headers(custom?{host:"example.sk","x-fitliner-domain-slug":"test"}:{})},
   "next/cache": { unstable_cache: (fn) => fn },
   "next/image": {
     default: ({ src, alt }) => React.createElement("img", { src, alt }),
@@ -82,6 +84,12 @@ async function main() {
   const buf=Buffer.from(await card.arrayBuffer())
   assert.equal(buf.readUInt32BE(16),1200)
   assert.equal(buf.readUInt32BE(20),630)
+  custom=true
+  const meta=await generateMetadata({params:Promise.resolve({slug:'test',locale:'sk'})})
+  assert.equal(meta.alternates.canonical,'https://example.sk/sk')
+  assert.equal(meta.alternates.languages.de,'https://example.sk/de')
+  assert.ok(meta.openGraph.images[0].url.startsWith('https://example.sk/gym-card/test/sk'))
+  custom=false
   const empty = await render("sk");
   assert.ok(
     empty.includes('href="#gym-top"') &&

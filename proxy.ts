@@ -1,14 +1,15 @@
-import {isTrainerLocale} from './app/trainers/trainer-locale';
-import {reserved,validSlug} from './lib/public-profiles/model';
+import { domainName, gymPath, routeFor } from "./lib/gym-domain";
+import { isTrainerLocale } from "./app/trainers/trainer-locale";
+import { reserved, validSlug } from "./lib/public-profiles/model";
 import { NextRequest, NextResponse } from "next/server";
 
-import {getGymSlugFromHost, gymOrigin} from './lib/gym-discovery';
-import {LOCALES as SITE_LOCALES} from './lib/seo';
+import { getGymSlugFromHost, gymOrigin } from "./lib/gym-discovery";
+import { LOCALES as SITE_LOCALES } from "./lib/seo";
 
 const LOCALES = new Set<string>(SITE_LOCALES);
 
-function localeRequestHeaders(request: NextRequest, locale: string | null) {
-  const requestHeaders = new Headers(request.headers);
+function localeRequestHeaders(headers: Headers, locale: string | null) {
+  const requestHeaders = new Headers(headers);
   requestHeaders.set(
     "x-fitliner-locale",
     locale && isTrainerLocale(locale) ? locale : "en",
@@ -17,8 +18,65 @@ function localeRequestHeaders(request: NextRequest, locale: string | null) {
 }
 
 export async function proxy(request: NextRequest) {
+  const requestHeaders = new Headers(request.headers);
+  requestHeaders.delete("x-fitliner-domain-slug");
   const rawHost = request.headers.get("host")?.toLowerCase() ?? "";
 
+  const host = rawHost.split(":")[0];
+  const native = getGymSlugFromHost(rawHost);
+  const external =
+    !/(^|\.)(befitliner\.com|vercel\.app|localhost)$/.test(host) &&
+    host !== "127.0.0.1" &&
+    !rawHost.startsWith("[::1]");
+  const pathName = request.nextUrl.pathname;
+  let slug = native;
+  const deny = (status = 404) =>
+    new NextResponse(null, {
+      status,
+      headers: { "Cache-Control": "no-store" },
+    });
+  if (
+    process.env.FITLINER_CUSTOM_DOMAINS === "true" &&
+    (external || (native && gymPath(pathName, native, LOCALES)))
+  ) {
+    const key = native || domainName(host);
+    if (!key || (external && host !== key && host !== "www." + key))
+      return deny();
+    try {
+      const row = await routeFor(key);
+      if (external && !row) return deny();
+      if (row) {
+        if (
+          !["GET", "HEAD"].includes(request.method) ||
+          !gymPath(pathName, row.slug, LOCALES)
+        )
+          return deny();
+        if (host !== row.hostname) {
+          const dest = new URL("https://" + row.hostname);
+          dest.pathname = pathName === "/" ? "/sk" : pathName;
+          dest.search = request.nextUrl.search;
+          return NextResponse.redirect(dest, {
+            status: 301,
+            headers: { "Cache-Control": "no-store" },
+          });
+        }
+        slug = row.slug;
+        requestHeaders.set("x-fitliner-domain-slug", slug);
+      }
+    } catch {
+      if (external) return deny(503);
+      // Failure of the optional registry must never disable a Fitliner address.
+    }
+  }
+  if (
+    external &&
+    !slug &&
+    (process.env.VERCEL === "1" ||
+      process.env.FITLINER_CUSTOM_DOMAINS === "true")
+  )
+    return deny();
+  if (pathName.startsWith("/api/"))
+    return NextResponse.next({ request: { headers: requestHeaders } });
   if (rawHost === "befitliner.com") {
     const canonicalUrl = request.nextUrl.clone();
     canonicalUrl.hostname = "www.befitliner.com";
@@ -26,7 +84,10 @@ export async function proxy(request: NextRequest) {
     return NextResponse.redirect(canonicalUrl, 308);
   }
 
-  if (request.nextUrl.pathname === "/app" || request.nextUrl.pathname.startsWith("/app/")) {
+  if (
+    request.nextUrl.pathname === "/app" ||
+    request.nextUrl.pathname.startsWith("/app/")
+  ) {
     const securityHeaders = {
       "Cache-Control": "private, no-store",
       "X-Robots-Tag": "noindex, nofollow, noarchive",
@@ -35,13 +96,21 @@ export async function proxy(request: NextRequest) {
       "Content-Security-Policy": "frame-ancestors 'self'",
     };
     if (process.env.FITLINER_WEB_APP_ENABLED !== "true") {
-      return new NextResponse(null, {status: 404, headers: securityHeaders});
+      return new NextResponse(null, { status: 404, headers: securityHeaders });
     }
-    if (request.nextUrl.pathname === "/app" || request.nextUrl.pathname === "/app/") {
-      return NextResponse.redirect(new URL("/app/index.html", request.url), {status: 307, headers: securityHeaders});
+    if (
+      request.nextUrl.pathname === "/app" ||
+      request.nextUrl.pathname === "/app/"
+    ) {
+      return NextResponse.redirect(new URL("/app/index.html", request.url), {
+        status: 307,
+        headers: securityHeaders,
+      });
     }
     const response = NextResponse.next();
-    Object.entries(securityHeaders).forEach(([key, value]) => response.headers.set(key, value));
+    Object.entries(securityHeaders).forEach(([key, value]) =>
+      response.headers.set(key, value),
+    );
     return response;
   }
 
@@ -54,7 +123,7 @@ export async function proxy(request: NextRequest) {
     const url = request.nextUrl.clone();
     if (adminHost && url.pathname === "/") url.pathname = "/admin";
     const options = {
-      request: { headers: localeRequestHeaders(request, "sk") },
+      request: { headers: localeRequestHeaders(requestHeaders, "sk") },
     };
     const response =
       adminHost && url.pathname !== request.nextUrl.pathname
@@ -67,74 +136,136 @@ export async function proxy(request: NextRequest) {
     return response;
   }
 
-  const slug = getGymSlugFromHost(request.headers.get("host"));
   const pathLocale =
     request.nextUrl.pathname.split("/").filter(Boolean)[0] ?? null;
 
-  const trainerRoute = request.nextUrl.pathname.match(/^\/trainers\/[a-z][a-z0-9-]{2,63}(?:\/([^/]+))?\/?$/);
+  const trainerRoute = request.nextUrl.pathname.match(
+    /^\/trainers\/[a-z][a-z0-9-]{2,63}(?:\/([^/]+))?\/?$/,
+  );
   if (!slug && trainerRoute) {
-    return NextResponse.next({request:{headers:localeRequestHeaders(request, trainerRoute[1] || 'sk')}});
+    return NextResponse.next({
+      request: {
+        headers: localeRequestHeaders(requestHeaders, trainerRoute[1] || "sk"),
+      },
+    });
   }
   // Preserve published legacy trainer storefronts at their existing short URLs.
-  const shortSlug=request.nextUrl.pathname.match(/^\/([a-z0-9]+(?:-[a-z0-9]+)*)\/?$/)?.[1];
-  if (!slug && shortSlug && !reserved.has(shortSlug) && process.env.TRAINER_STOREFRONT_ENABLED==='true') {
-    if (process.env.FITLINER_PUBLIC_PROFILES_ENABLED!=='true') {
-      const url=request.nextUrl.clone();url.pathname=`/trainers/${shortSlug}`;
-      return NextResponse.rewrite(url,{request:{headers:localeRequestHeaders(request,'sk')}});
+  const shortSlug = request.nextUrl.pathname.match(
+    /^\/([a-z0-9]+(?:-[a-z0-9]+)*)\/?$/,
+  )?.[1];
+  if (
+    !slug &&
+    shortSlug &&
+    !reserved.has(shortSlug) &&
+    process.env.TRAINER_STOREFRONT_ENABLED === "true"
+  ) {
+    if (process.env.FITLINER_PUBLIC_PROFILES_ENABLED !== "true") {
+      const url = request.nextUrl.clone();
+      url.pathname = `/trainers/${shortSlug}`;
+      return NextResponse.rewrite(url, {
+        request: { headers: localeRequestHeaders(requestHeaders, "sk") },
+      });
     }
     try {
-      const result=await fetch(`${process.env.NEXT_PUBLIC_SUPABASE_URL}/rest/v1/rpc/web_public_entity_v1`,{
-        method:'POST',headers:{'Content-Type':'application/json',apikey:process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY??''},
-        body:JSON.stringify({p_kind:'trainer',p_slug:shortSlug}),cache:'no-store',signal:AbortSignal.timeout(4000)
-      });
-      if(!result.ok)throw new Error('Directory unavailable');
-      if(await result.json()) {
-        const url=request.nextUrl.clone();url.pathname=`/trainers/${shortSlug}`;
-        return NextResponse.rewrite(url,{request:{headers:localeRequestHeaders(request,'sk')}});
+      const result = await fetch(
+        `${process.env.NEXT_PUBLIC_SUPABASE_URL}/rest/v1/rpc/web_public_entity_v1`,
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            apikey: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "",
+          },
+          body: JSON.stringify({ p_kind: "trainer", p_slug: shortSlug }),
+          cache: "no-store",
+          signal: AbortSignal.timeout(4000),
+        },
+      );
+      if (!result.ok) throw new Error("Directory unavailable");
+      if (await result.json()) {
+        const url = request.nextUrl.clone();
+        url.pathname = `/trainers/${shortSlug}`;
+        return NextResponse.rewrite(url, {
+          request: { headers: localeRequestHeaders(requestHeaders, "sk") },
+        });
       }
-    } catch {return new NextResponse('Temporarily unavailable',{status:503,headers:{'Cache-Control':'no-store'}});}
+    } catch {
+      return new NextResponse("Temporarily unavailable", {
+        status: 503,
+        headers: { "Cache-Control": "no-store" },
+      });
+    }
   }
 
-  if (!slug && process.env.FITLINER_PUBLIC_PROFILES_ENABLED === 'true') {
-    const parts=request.nextUrl.pathname.split('/').filter(Boolean);
-    if ((parts.length===1 || (parts.length===2 && (LOCALES.has(parts[1]) || parts[1]==='pl'))) &&
-        validSlug(parts[0]??'') && !reserved.has(parts[0])) {
-      const language=parts[1]??'sk';
-      const url=request.nextUrl.clone();url.pathname=`/u/${parts[0]}/${language}`;
-      const response=NextResponse.rewrite(url,{request:{headers:localeRequestHeaders(request,language)}});
-      response.headers.set('Cache-Control','private, no-store');
+  if (!slug && process.env.FITLINER_PUBLIC_PROFILES_ENABLED === "true") {
+    const parts = request.nextUrl.pathname.split("/").filter(Boolean);
+    if (
+      (parts.length === 1 ||
+        (parts.length === 2 && (LOCALES.has(parts[1]) || parts[1] === "pl"))) &&
+      validSlug(parts[0] ?? "") &&
+      !reserved.has(parts[0])
+    ) {
+      const language = parts[1] ?? "sk";
+      const url = request.nextUrl.clone();
+      url.pathname = `/u/${parts[0]}/${language}`;
+      const response = NextResponse.rewrite(url, {
+        request: { headers: localeRequestHeaders(requestHeaders, language) },
+      });
+      response.headers.set("Cache-Control", "private, no-store");
       return response;
     }
   }
 
   if (!slug) {
     return NextResponse.next({
-      request: { headers: localeRequestHeaders(request, /^\/(u|t|g|gym)\//.test(request.nextUrl.pathname) ? (request.nextUrl.pathname.split('/')[3] || 'sk') : pathLocale) },
+      request: {
+        headers: localeRequestHeaders(
+          requestHeaders,
+          /^\/(u|t|g|gym)\//.test(request.nextUrl.pathname)
+            ? request.nextUrl.pathname.split("/")[3] || "sk"
+            : pathLocale,
+        ),
+      },
     });
   }
 
   const url = request.nextUrl.clone();
   const path = url.pathname;
 
-  if (request.method === 'GET' || request.method === 'HEAD') {
+  if (request.method === "GET" || request.method === "HEAD") {
     // Old language switchers linked to the internal Next.js route on the gym host.
-    const [, section, oldSlug, language, ...rest] = path.split('/');
-    if (path === '/' || (section === 'g' && oldSlug === slug && LOCALES.has(language) && !rest.length)) {
-      const target = new URL(path === '/' ? '/sk' : `/${language}`, gymOrigin(slug));
+    const [, section, oldSlug, language, ...rest] = path.split("/");
+    if (
+      path === "/" ||
+      (section === "g" &&
+        oldSlug === slug &&
+        LOCALES.has(language) &&
+        !rest.length)
+    ) {
+      const target = new URL(
+        path === "/" ? "/sk" : `/${language}`,
+        external ? "https://" + host : gymOrigin(slug),
+      );
       target.search = url.search;
       return NextResponse.redirect(target, 308);
     }
   }
 
-  if (path === '/permanentky' || path === '/permanentky/' || path === '/akcia' || path === '/akcia/') {
-    url.pathname=`/g/${slug}/sk/${path.split('/')[1]}`;
-    return NextResponse.rewrite(url,{request:{headers:localeRequestHeaders(request,'sk')}});
+  if (
+    path === "/permanentky" ||
+    path === "/permanentky/" ||
+    path === "/akcia" ||
+    path === "/akcia/"
+  ) {
+    url.pathname = `/g/${slug}/sk/${path.split("/")[1]}`;
+    return NextResponse.rewrite(url, {
+      request: { headers: localeRequestHeaders(requestHeaders, "sk") },
+    });
   }
 
   if (path === "/") {
     url.pathname = `/g/${slug}/sk`;
     return NextResponse.rewrite(url, {
-      request: { headers: localeRequestHeaders(request, "sk") },
+      request: { headers: localeRequestHeaders(requestHeaders, "sk") },
     });
   }
 
@@ -143,15 +274,22 @@ export async function proxy(request: NextRequest) {
   if (LOCALES.has(maybeLocale)) {
     url.pathname = `/g/${slug}/${maybeLocale}`;
     return NextResponse.rewrite(url, {
-      request: { headers: localeRequestHeaders(request, maybeLocale) },
+      request: { headers: localeRequestHeaders(requestHeaders, maybeLocale) },
     });
   }
 
   return NextResponse.next({
-    request: { headers: localeRequestHeaders(request, /^\/(u|t|g|gym)\//.test(request.nextUrl.pathname) ? (request.nextUrl.pathname.split('/')[3] || 'sk') : pathLocale) },
+    request: {
+      headers: localeRequestHeaders(
+        requestHeaders,
+        /^\/(u|t|g|gym)\//.test(request.nextUrl.pathname)
+          ? request.nextUrl.pathname.split("/")[3] || "sk"
+          : pathLocale,
+      ),
+    },
   });
 }
 
 export const config = {
-  matcher: ["/((?!api|_next/static|_next/image|favicon.ico).*)"],
+  matcher: ["/((?!_next/static|_next/image|favicon.ico).*)"],
 };

@@ -1,3 +1,4 @@
+import {gymRequest} from '@/lib/gym-request';
 import { notFound } from 'next/navigation';
 import { supabase } from '@/lib/supabase';
 
@@ -14,7 +15,7 @@ export default async function MembershipsPage({ params }: {
   const gym = data?.[0];
   if (!gym) notFound();
   return <main style={{ maxWidth: 760, margin: '0 auto', padding: '64px 24px', minHeight: '80vh' }}>
-    <a href={`https://${gym.slug}.befitliner.com`}>← {gym.name}</a>
+    <a href={(await gymRequest(gym.slug)).origin}>← {gym.name}</a>
     <h1 style={{ fontSize: 40, marginTop: 40 }}>{sk ? 'Kúpiť permanentku' : 'Buy membership'}</h1>
     <p>{sk ? 'Otvor Fitliner a vyber si permanentku tohto gymu. Cenu a nákup potvrdíš v aplikácii.' : 'Open Fitliner and choose a membership for this gym. Confirm the price and purchase in the app.'}</p>
     <a href={`befitliner://memberships/${encodeURIComponent(gym.slug)}`} style={{ display: 'inline-block', padding: '16px 24px', margin: '24px 0', background: '#00e5ff', color: '#111', borderRadius: 12, fontWeight: 700 }}>{sk ? 'Otvoriť permanentky v aplikácii' : 'Open memberships in the app'}</a>

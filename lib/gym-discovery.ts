@@ -22,8 +22,7 @@ export function slovakGymAddress(address: string | null) {
   return {'@type': 'PostalAddress', streetAddress, addressLocality, postalCode, addressCountry: 'SK'};
 }
 
-export function gymAlternates(slug: string) {
-  const origin = gymOrigin(slug);
+export function gymAlternates(slug: string, origin = gymOrigin(slug)) {
   return Object.fromEntries([
     ...LOCALES.map(locale => [locale, `${origin}/${locale}`]),
     ['x-default', `${origin}/sk`],
