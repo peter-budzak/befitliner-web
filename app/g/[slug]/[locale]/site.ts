@@ -1,3 +1,4 @@
+import { translator } from "./translations";
 export const sections = [
   "stats",
   "promotion",
@@ -56,7 +57,8 @@ export function model(
   const data = obj(raw),
     c = obj(data.content),
     t = messages[locale].split("|");
-  const field = (key: string) => str(obj(c[locale])[key]) || str(c[key]);
+  const translate = translator(gym, locale).site;
+  const field = (key: string) => str(obj(c[locale])[key]) || translate(str(c[key]));
   const hidden = list(c.hidden);
   const order = Array.from(new Set([...list(c.order), ...sections])).filter(
     (id): id is (typeof sections)[number] =>
@@ -99,9 +101,9 @@ export function model(
       {
         manual: p.manual === true,
         link: https(p.url),
-        badge: str(p.badge),
-        name: str(p.name),
-        description: str(p.description),
+        badge: translate(str(p.badge)),
+        name: translate(str(p.name)),
+        description: translate(str(p.description)),
         price: fmt.format(p.price_minor / 100),
         amount: p.price_minor,
         currency,

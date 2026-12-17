@@ -1,3 +1,4 @@
+import { translator } from '../translations';
 import {gymRequest} from '@/lib/gym-request';
 import type {Metadata} from 'next';
 import Link from 'next/link';
@@ -139,7 +140,10 @@ export default async function PublicGymReviewsPage({ params }: PageProps) {
     console.error('Failed to load public gym reviews:', reviewsError);
   }
 
-  const safeReviews = (reviews ?? []) as PublicGymReview[];
+  const tr = translator(gym.id, locale);
+  const safeReviews = ((reviews ?? []) as PublicGymReview[]).map(original => ({
+    ...original, ...tr.review(original.title, original.body), original,
+  }));
 
   return (
     <main className="min-h-screen bg-[#0B0B12] text-white">
@@ -204,6 +208,12 @@ export default async function PublicGymReviewsPage({ params }: PageProps) {
                 <p className="mt-4 whitespace-pre-line text-sm leading-6 text-white/70">
                   {review.body}
                 </p>
+                {review.note && (
+                  <details className="mt-3 text-sm text-white/70">
+                    <summary className="cursor-pointer">{review.note} · SK</summary>
+                    <p lang="sk" className="mt-2 whitespace-pre-line"><b>{review.original.title}</b><br/>{review.original.body}</p>
+                  </details>
+                )}
               </article>
             ))
           )}
