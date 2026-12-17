@@ -26,7 +26,11 @@ async function api<T>(
 ): Promise<T | null> {
   const token = process.env.FITLINER_DOMAINS_TOKEN;
   if (!token) throw new DomainError("disabled");
-  const r = await fetch("https://api.vercel.com/" + path + "?teamId=" + team, {
+  const target = new URL("https://api.vercel.com/" + path);
+  target.searchParams.set("teamId", team);
+  if (path.endsWith("/config"))
+    target.searchParams.set("projectIdOrName", project);
+  const r = await fetch(target, {
     method,
     redirect: "error",
     cache: "no-store",
