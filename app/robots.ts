@@ -1,13 +1,13 @@
 import type { MetadataRoute } from "next";
-import {headers} from 'next/headers';
-import {getGymSlugFromHost, gymOrigin} from '@/lib/gym-discovery';
+import {gymRequest} from '@/lib/gym-request';
+
 import { SITE_URL } from "@/lib/seo";
 
 export const dynamic = 'force-dynamic';
 
 export default async function robots(): Promise<MetadataRoute.Robots> {
-  const slug = getGymSlugFromHost((await headers()).get('host'));
-  const origin = slug ? gymOrigin(slug) : SITE_URL;
+  const {slug,origin:base} = await gymRequest();
+  const origin = base || SITE_URL;
   return {
     rules: {
       userAgent: "*",

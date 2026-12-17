@@ -1,6 +1,7 @@
+import {gymRequest} from '@/lib/gym-request';
 import type {Metadata} from 'next';
 import Link from 'next/link';
-import {gymOrigin} from '@/lib/gym-discovery';
+
 import { notFound } from 'next/navigation';
 import { supabase } from '@/lib/supabase';
 
@@ -145,7 +146,7 @@ export default async function PublicGymReviewsPage({ params }: PageProps) {
       <section className="mx-auto flex min-h-screen w-full max-w-3xl flex-col px-6 py-8 sm:px-8">
         <div className="mb-8">
           <Link
-            href={`${gymOrigin(gym.slug)}/${locale}`}
+            href={`${(await gymRequest(gym.slug)).origin}/${locale}`}
             className="inline-flex rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-white/70 hover:bg-white/10 hover:text-white"
           >
             ← {copy.back}

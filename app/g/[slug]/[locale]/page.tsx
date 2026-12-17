@@ -1,3 +1,4 @@
+import {gymRequest} from '@/lib/gym-request';
 import type { Metadata } from "next";
 import Image from "next/image";
 import { cache, type CSSProperties, type ReactNode } from "react";
@@ -12,7 +13,7 @@ import { notFound } from "next/navigation";
 import JsonLd from "@/components/seo/json-ld";
 import {
   gymAlternates,
-  gymOrigin,
+
   slovakGymAddress,
 } from "@/lib/gym-discovery";
 import { LOCALES, OPEN_GRAPH_LOCALES, SITE_URL } from "@/lib/seo";
@@ -462,19 +463,20 @@ export async function generateMetadata({
       .join(" · "),
     160,
   );
-  const url = gymOrigin(gym.slug) + "/" + locale;
+  const {origin}=await gymRequest(gym.slug);
+  const url = origin + "/" + locale;
   const version = Array.from(
     JSON.stringify([title, description, m.cover, m.photos[0], m.accent]),
   ).reduce((n, ch) => (Math.imul(n, 31) + ch.charCodeAt(0)) >>> 0, 0);
   const imageUrl =
-    gymOrigin(gym.slug) +
+    origin +
     "/gym-card/" +
     gym.slug +
     "/" +
     locale +
     "?v=" +
     version.toString(36);
-  const languages = gymAlternates(gym.slug);
+  const languages = gymAlternates(gym.slug,origin);
 
   return {
     title: { absolute: title },
@@ -555,14 +557,15 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
   const tiktokUrl = cleanUrl(gym.tiktok);
   const promotion = promotions?.[0];
   const videoEmbedUrl = youtubeEmbedUrl(gym.public_video_url);
-  const gymUrl = `${gymOrigin(gym.slug)}/${locale}`;
+  const {origin}=await gymRequest(gym.slug);
+  const gymUrl = `${origin}/${locale}`;
   const sameAs = [websiteUrl, facebookUrl, instagramUrl, tiktokUrl].filter(
     (value): value is string => Boolean(value),
   );
   const gymSchema: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "HealthClub",
-    "@id": `${gymOrigin(gym.slug)}/#gym`,
+    "@id": `${origin}/#gym`,
     name: gym.name,
     url: gymUrl,
     address:

@@ -1,6 +1,6 @@
-import {headers} from 'next/headers';
+import {gymRequest} from '@/lib/gym-request';
 import {notFound} from 'next/navigation';
-import {getGymSlugFromHost, gymAlternates} from '@/lib/gym-discovery';
+import {gymAlternates} from '@/lib/gym-discovery';
 import {supabase} from '@/lib/supabase';
 import {socialImage} from '@/lib/page-discovery';
 import {FEATURE_LOCALES,featureAlternates} from '@/lib/features';
@@ -14,13 +14,13 @@ const LAST_PRODUCT_UPDATE = new Date('2026-07-28T00:00:00Z');
 export const dynamic = 'force-dynamic';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const slug = getGymSlugFromHost((await headers()).get('host'));
+  const {slug,origin:base} = await gymRequest();
   if (slug) {
     const {data, error} = await supabase.rpc('get_public_gym_by_slug', {input_slug: slug})
       .select('slug').maybeSingle<{slug: string}>();
     if (error) throw new Error('Gym sitemap unavailable');
     if (!data) notFound();
-    const languages = gymAlternates(data.slug);
+    const languages = gymAlternates(data.slug,base);
     return LOCALES.map(locale => ({
       url: languages[locale],
       alternates: {languages},
