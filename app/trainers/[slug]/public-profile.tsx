@@ -1,3 +1,4 @@
+import { ContactButton, ContactDialog } from "./contact";
 import { design, sections } from "./design";
 import { https } from "../../g/[slug]/[locale]/site";
 import Gallery from "../../g/[slug]/[locale]/gallery";
@@ -271,7 +272,7 @@ export async function PublicProfile({
         {calendar_slots && (
           <aside className="booking-status">
             <p>{t.preview}</p>
-            <a href={appProfile}>{t.contact} ↗</a>
+            <ContactButton label={t.contact} />
           </aside>
         )}
         <div className="pt-cards">
@@ -282,7 +283,6 @@ export async function PublicProfile({
                 site.host ? origin + trainerPath(slug, locale) : undefined
               }
               arrange={arrange}
-              appProfile={appProfile}
               offer={o}
               showEmpty={!noneAvailable}
               slots={slots[o.id] ?? null}
@@ -295,7 +295,7 @@ export async function PublicProfile({
         {(!offers.length || noneAvailable) && (
           <div className="pt-note">
             <p>{t.empty}</p>
-            <a href={appProfile}>{t.contact} ↗</a>
+            <ContactButton label={t.contact} />
           </div>
         )}
       </>
@@ -426,7 +426,7 @@ export async function PublicProfile({
                 {view} ↓
               </a>
             )}
-            <a href={appProfile}>{write} ↗</a>
+            <ContactButton label={write} />
           </div>
         </div>
       </header>
@@ -436,6 +436,12 @@ export async function PublicProfile({
           {content[k]}
         </section>
       ))}
+      <ContactDialog
+        profile={appProfile}
+        name={profile.display_name}
+        locale={locale}
+        close={close}
+      />
       <footer>
         <a className="wordmark" href={origin}>
           FITLINER

@@ -139,6 +139,7 @@
   .pt-links {
     justify-content: flex-start;
   }
+  .pt-actions .pt-contact-link,
   .pt-actions a,
   .pt-primary,
   .service-card button.book-action,
@@ -282,7 +283,7 @@
   .service-card .book-action {
     margin-top: auto;
   }
-  .service-status a {
+  .service-status .pt-primary {
     width: 100%;
   }
   .service-status p {
@@ -356,6 +357,7 @@
     .pt-actions {
       gap: 8px;
     }
+    .pt-actions .pt-contact-link,
     .pt-actions a {
       flex: auto;
       font-size: 14px;
@@ -370,5 +372,82 @@
       flex: 0 0 84%;
       scroll-snap-align: start;
     }
+  }
+}
+.trainer-public.pt-site {
+  @media (min-width: 761px) {
+    .pt-cover:not(.banner) img {
+      object-position: 50% 5%;
+    }
+  }
+  .pt-contact-link {
+    color: var(--accent);
+    font-weight: 650;
+    background: transparent;
+    border: 0;
+    padding: 0;
+  }
+  .pt-actions .pt-contact-link {
+    background: #10101566;
+    color: white;
+  }
+  #trainer-contact {
+    width: min(440px, 94vw);
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    box-shadow: 0 24px 72px #0007;
+  }
+  #trainer-contact > div {
+    padding: 42px clamp(14px, 4vw, 28px) 28px;
+  }
+  #trainer-contact button {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    padding: 0;
+    width: 40px;
+    margin: 0;
+    border: none;
+    background: transparent;
+    color: inherit;
+    font-size: 26px;
+  }
+  #trainer-contact small {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+  }
+  #trainer-contact h2 {
+    font-size: 28px;
+    font-weight: 750;
+    margin: 10px 0 22px;
+  }
+  #trainer-contact .pt-primary {
+    width: 100%;
+  }
+  .pt-download {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(122px, 1fr));
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .pt-download a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    color: white;
+    background: black;
+    border: 1px solid #fff4;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 650;
+    min-height: 50px;
+  }
+  .pt-download img {
+    width: 22px;
+    height: 24px;
+    object-fit: contain;
   }
 }
