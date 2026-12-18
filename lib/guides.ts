@@ -13,7 +13,24 @@ export type GuideSection = {
   bullets?: string[];
 };
 
+export type PortionCalculatorCopy = {
+  heading: string;
+  formula: string;
+  example: string;
+  ingredient: string;
+  energy: string;
+  weight: string;
+  yogurt: string;
+  oats: string;
+  add: string;
+  remove: string;
+  total: string;
+  incomplete: string;
+  noScript: string;
+};
+
 export type Guide = {
+  portionCalculator?: PortionCalculatorCopy;
   slug: GuideSlug;
   title: string;
   description: string;

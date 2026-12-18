@@ -73,6 +73,14 @@ for (const locale of locales) {
     );
     assert.ok(hub.body.includes(`href="${path}"`), path + " hub inbound link");
     const example = copy[locale][slug].example;
+    const calculator = copy[locale][slug].portionCalculator;
+    if (calculator) {
+      const rendered = page.body.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "");
+      assert.ok(rendered.includes('id="portion-calculator"'), path + " calculator anchor");
+      assert.ok(rendered.includes(calculator.heading) && rendered.includes(calculator.formula), path + " visible formula");
+      assert.ok(rendered.includes("242 kcal"), path + " initial portion calculation");
+      assert.ok(hub.body.includes(`href="${path}#portion-calculator"`), path + " inbound calculator link");
+    }
     const featureTarget = example ? `${path}#worked-example` : path;
     assert.ok(
       features.body.includes(`href="${featureTarget}"`),

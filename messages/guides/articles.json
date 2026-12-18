@@ -54,7 +54,7 @@
       "intro": "To check a food diary entry, multiply each label value per 100 g by the grams you ate and divide by 100. Then add the ingredients. Here’s how that works for breakfast and how to correct a portion in Fitliner.",
       "readingTime": "3 min read",
       "publishedAt": "2026-12-08",
-      "modifiedAt": "2026-12-15",
+      "modifiedAt": "2026-12-18",
       "example": {
         "heading": "How many calories are in this yogurt and oat bowl?",
         "intro": "Put the bowl on the scale, reset it to zero and weigh each ingredient separately. In this example, 150 g of plain yogurt and 40 g of oats add up to 242 kcal and 10.8 g of protein. Use the values on your own packages when you log your bowl.",
@@ -116,6 +116,21 @@
       "relatedProduct": {
         "label": "See the documented Fitliner features",
         "href": "/en/features#feature-nutrition"
+      },
+      "portionCalculator": {
+        "heading": "Meal calorie calculator",
+        "formula": "For each ingredient, multiply the kcal per 100 g on its label by the grams you used, then divide by 100. Add the results to get the total for the meal.",
+        "example": "The starting values are the yogurt and oats in the example above. For a batch split into four equal portions, enter one quarter of each ingredient’s weight to calculate one portion.",
+        "ingredient": "Ingredient",
+        "energy": "kcal per 100 g",
+        "weight": "Amount (g)",
+        "yogurt": "Plain yogurt",
+        "oats": "Oats",
+        "add": "Add ingredient",
+        "remove": "Remove",
+        "total": "Meal total",
+        "incomplete": "Enter a number of zero or more for each weight and energy value to see the total.",
+        "noScript": "Enable JavaScript to calculate your own portions, or use the formula above."
       }
     },
     "shared-training-diary": {
@@ -220,7 +235,7 @@
       "intro": "AI stravovací denník môže urýchliť prvý zápis. Užitočný je najmä vtedy, keď dokážeš rozpoznať a opraviť predpoklady za zobrazenými číslami. Začni tým, čo si naozaj zjedol, a navrhnutý záznam skontroluj.",
       "readingTime": "3 min čítania",
       "publishedAt": "2026-12-08",
-      "modifiedAt": "2026-12-08",
+      "modifiedAt": "2026-12-18",
       "takeaways": [
         "Opíš suroviny a porciu, nielen názov jedla.",
         "Rozlišuj hmotnosť surového a uvareného jedla.",
@@ -256,6 +271,21 @@
       "relatedProduct": {
         "label": "Pozrieť funkcie Fitlineru",
         "href": "/sk/features#feature-nutrition"
+      },
+      "portionCalculator": {
+        "heading": "Kalkulačka kalórií jedla",
+        "formula": "Pre každú surovinu vypočítaj energiu podľa etikety. Vzorec je kcal na 100 g z etikety × použitá hmotnosť v gramoch ÷ 100. Potom sčítaj výsledky všetkých surovín.",
+        "example": "Podľa vzorových etikiet má 150 g jogurtu pri 60 kcal na 100 g spolu 90 kcal. Ak pridáš 40 g vločiek pri 380 kcal na 100 g (152 kcal), celé jedlo má 242 kcal. Hodnoty môžeš prepísať podľa vlastných surovín.",
+        "ingredient": "Surovina",
+        "energy": "kcal na 100 g",
+        "weight": "Hmotnosť (g)",
+        "yogurt": "Biely jogurt",
+        "oats": "Ovsené vločky",
+        "add": "Pridať surovinu",
+        "remove": "Odstrániť",
+        "total": "Energia celého jedla",
+        "incomplete": "Pre výpočet vyplň pri každej surovine hmotnosť aj energiu. Môžeš zadať nulu alebo kladné číslo.",
+        "noScript": "Ak chceš prepočítať vlastné porcie, zapni JavaScript alebo použi vzorec uvedený vyššie."
       }
     },
     "shared-training-diary": {
@@ -500,7 +530,7 @@
       "intro": "Para usar un diario de comidas como contador de calorías, multiplica el valor de la etiqueta por los gramos que has comido y divide entre 100 si la etiqueta indica los valores por 100 g. Hazlo con cada ingrediente y suma el resultado.",
       "readingTime": "3 min de lectura",
       "publishedAt": "2026-12-08",
-      "modifiedAt": "2026-12-15",
+      "modifiedAt": "2026-12-18",
       "example": {
         "heading": "¿Cuántas calorías tiene este bol de yogur y avena?",
         "intro": "Coloca el bol en la báscula y ponla a cero antes de añadir cada ingrediente. Con las etiquetas de este ejemplo, 150 g de yogur natural y 40 g de avena aportan 242 kcal y 10,8 g de proteínas. Para tu propio registro, usa los datos de tus envases.",
@@ -562,6 +592,21 @@
       "relatedProduct": {
         "label": "Ver las funciones de Fitliner",
         "href": "/es/features#feature-nutrition"
+      },
+      "portionCalculator": {
+        "heading": "Calculadora de calorías de una comida",
+        "formula": "Para cada ingrediente, multiplica las kcal por 100 g de la etiqueta por los gramos que has usado y divide entre 100. Suma los resultados para obtener las calorías de la comida.",
+        "example": "Los valores iniciales corresponden al bol de yogur y avena del ejemplo anterior. Si has repartido una receta en cuatro raciones iguales, introduce la cuarta parte del peso de cada ingrediente para calcular una ración.",
+        "ingredient": "Ingrediente",
+        "energy": "kcal por 100 g",
+        "weight": "Cantidad (g)",
+        "yogurt": "Yogur natural",
+        "oats": "Avena",
+        "add": "Añadir ingrediente",
+        "remove": "Quitar",
+        "total": "Total de la comida",
+        "incomplete": "Introduce un número igual o superior a cero en cada campo de peso y energía para ver el total.",
+        "noScript": "Activa JavaScript para calcular tus propias raciones o utiliza la fórmula anterior."
       }
     },
     "shared-training-diary": {

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/seo/json-ld";
+import PortionCalculator from "@/components/portion-calculator";
 import {
   GUIDES,
   GUIDE_LOCALES,
@@ -139,6 +140,11 @@ export default async function GuidePage({ params }: PageProps) {
             <p className="mt-6 text-lg leading-8 text-white/75">
               {guide.intro}
             </p>
+            {guide.portionCalculator && (
+              <a href="#portion-calculator" className="mt-4 inline-block text-[#C4B5FD] underline underline-offset-4">
+                {guide.portionCalculator.heading}
+              </a>
+            )}
             <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm text-white/60">
               <span>{guide.readingTime}</span>
               <time dateTime={modified}>
@@ -176,6 +182,7 @@ export default async function GuidePage({ params }: PageProps) {
               <p className="mt-4 leading-7 text-white/80">{guide.example.conclusion}</p>
             </section>
           )}
+          {guide.portionCalculator && <PortionCalculator copy={guide.portionCalculator} locale={locale} />}
           <aside
             className="mt-8 rounded-3xl border border-[#8B5CF6]/25 bg-[#7C3AED]/10 p-6"
             aria-label={t.takeaways}
