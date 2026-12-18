@@ -1,3 +1,4 @@
+import { loadTrainerSite } from "./lib/trainer-site";
 import { domainName, gymPath, routeFor } from "./lib/gym-domain";
 import { isTrainerLocale } from "./app/trainers/trainer-locale";
 import { reserved, validSlug } from "./lib/public-profiles/model";
@@ -31,6 +32,7 @@ export async function proxy(request: NextRequest) {
 async function routeRequest(request: NextRequest, trial: boolean) {
   const requestHeaders = new Headers(request.headers);
   requestHeaders.delete("x-fitliner-domain-slug");
+  requestHeaders.delete("x-fitliner-trainer-host");
   const rawHost = request.headers.get("host")?.toLowerCase() ?? "";
 
   const host = rawHost.split(":")[0];
@@ -49,13 +51,53 @@ async function routeRequest(request: NextRequest, trial: boolean) {
   if (
     trial ||
     (process.env.FITLINER_CUSTOM_DOMAINS === "true" &&
-      (external || (native && gymPath(pathName, native, LOCALES))))
+      (external ||
+        (native &&
+          (gymPath(pathName, native, LOCALES) ||
+            isTrainerLocale(pathName.slice(1))))))
   ) {
     const key = native || domainName(host);
     if (!key || (external && host !== key && host !== "www." + key))
       return deny();
     try {
       const row = await routeFor(key);
+      if (!row && !trial && process.env.TRAINER_STOREFRONT_ENABLED === "true") {
+        const site = await loadTrainerSite(key);
+        if (site && (external || site.native)) {
+          const locale =
+            pathName === "/" ? "sk" : pathName.slice(1).replace(/\/$/, "");
+          if (!["GET", "HEAD"].includes(request.method)) return deny();
+          const origin = "https://" + (site.hostname || host);
+          if (pathName === "/robots.txt")
+            return new NextResponse(
+              "User-agent: *\nAllow: /\nSitemap: " + origin + "/sitemap.xml\n",
+              { headers: { "Content-Type": "text/plain" } },
+            );
+          if (pathName === "/sitemap.xml")
+            return new NextResponse(
+              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>' +
+                origin +
+                "/sk</loc></url></urlset>",
+              { headers: { "Content-Type": "application/xml" } },
+            );
+          if (!isTrainerLocale(locale)) return deny();
+          if (site.hostname && site.hostname !== host) {
+            const dest = new URL(origin + "/" + locale);
+            dest.search = request.nextUrl.search;
+            return NextResponse.redirect(dest, {
+              status: 307,
+              headers: { "Cache-Control": "no-store" },
+            });
+          }
+          const url = request.nextUrl.clone();
+          url.pathname =
+            "/trainers/" + site.slug + (locale === "sk" ? "" : "/" + locale);
+          requestHeaders.set("x-fitliner-trainer-host", host);
+          return NextResponse.rewrite(url, {
+            request: { headers: localeRequestHeaders(requestHeaders, locale) },
+          });
+        }
+      }
       if (external && !row) return deny();
       if (
         row &&

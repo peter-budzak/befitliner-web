@@ -1,4 +1,5 @@
 'use client';
+import SiteEditor from '../account/site-editor';
 import {parseBookingIntent,bookingDestination} from '../booking-intent';
 import Link from 'next/link';
 import {isTrainerLocale,trainerPath} from '../trainer-locale';
@@ -51,7 +52,7 @@ export default function TrainerStorefront({ profile, offers, accountOnly=false, 
     return () => { active = false; data.subscription.unsubscribe(); };
   }, []);
   useEffect(()=>{
-    if(!accountOnly || !userId || new URLSearchParams(location.search).has('payment'))return;
+    if(!accountOnly || !userId || new URLSearchParams(location.search).has('payment') || new URLSearchParams(location.search).get('site')==='1')return;
     let active=true;
     void supabase.auth.getSession().then(({data})=>{
       if(!active || data.session?.user.id!==userId)return;
@@ -150,6 +151,7 @@ export default function TrainerStorefront({ profile, offers, accountOnly=false, 
       {(accountOnly || !profile.owner_id) && <h1 style={{ fontSize: 'clamp(36px, 7vw, 68px)', lineHeight: 1.05 }}>{profile.display_name}</h1>}
       <p className="bio">{profile.bio}</p>
     </header>
+    {accountOnly && userId && <SiteEditor key={userId} user={userId} requested={profile.slug.includes("?site=1")}/> }
     {accountOnly && returnTrainer && <p><Link href={`/${returnTrainer}`}>Späť k trénerovi a výberu termínu</Link></p>}
     {!accountOnly && <><Link href="/trainers/account">Moje rezervácie a platby</Link><h2 style={{ marginTop: 40 }}>Vyber si službu a termín</h2></>}
     {!accountOnly && !checkoutAvailable && <p className="notice">Ponuku a termíny si už môžete pozrieť. Tréner zatiaľ neprijíma online platby ani rezervácie.</p>}
@@ -187,12 +189,12 @@ export default function TrainerStorefront({ profile, offers, accountOnly=false, 
     {!calendarSlots && <section className="account-panel">
       {!signedIn ? <form onSubmit={event => { event.preventDefault(); void run(async () => {
         if(!accountOnly && /^[a-z][a-z0-9-]{2,63}$/.test(profile.slug)) { try { window.localStorage.setItem('fitliner.trainer.return',profile.slug); } catch { /* Login still works without local storage. */ } }
-        const { error } = await supabase.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}/trainers/account` } });
+        const { error } = await supabase.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}/trainers/account`+(profile.slug.includes("?site=1")?"?site=1":"") } });
         if (error) throw new Error('Prihlasovací e-mail sa nepodarilo odoslať. Skúste to neskôr.');
         setMessage('Poslali sme vám prihlasovací odkaz. Otvorte ho a vyberte službu.');
       }); }}>
-        <h2>Vaše platby na jednom mieste</h2>
-        <label htmlFor="trainer-email">E-mail pre platby a faktúry</label><br />
+        <h2>{profile.slug.includes('?site=1')?'Prihlás sa ako tréner':'Vaše platby na jednom mieste'}</h2>
+        <label htmlFor="trainer-email">{profile.slug.includes('?site=1')?'E-mail trénerského účtu':'E-mail pre platby a faktúry'}</label><br />
         <input id="trainer-email" type="email" autoComplete="email" required value={email} onChange={event => setEmail(event.target.value)} style={{ padding: 12, border: '1px solid #9ba6b8', borderRadius: 8, margin: '12px 12px 12px 0', maxWidth: '100%' }} />
         <button disabled={busy} type="submit">Poslať prihlasovací odkaz</button>
       </form> : <>

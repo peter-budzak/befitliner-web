@@ -1,0 +1,83 @@
+.trainer-store .siteEditor {
+  margin: 24px 0;
+  max-width: 760px;
+  overflow-wrap: anywhere;
+  details {
+    padding: 16px;
+    margin: 12px 0;
+    background: #1b1921;
+    border: 1px solid #ffffff26;
+    border-radius: 14px;
+  }
+  summary {
+    font-size: 17px;
+    font-weight: 650;
+    cursor: pointer;
+    padding: 6px 0;
+  }
+  details[open] > summary {
+    margin-bottom: 15px;
+  }
+  label,
+  code {
+    display: block;
+    margin: 14px 0;
+  }
+  input:not([type="checkbox"]),
+  textarea,
+  select,
+  code {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ffffff30;
+    background: #101013;
+    color: white;
+    border-radius: 8px;
+    margin-top: 6px;
+    font-size: 16px;
+  }
+  input[type="color"] {
+    height: 52px;
+  }
+  input[type="checkbox"] {
+    accent-color: #8b5cf6;
+    width: 18px;
+    height: 18px;
+    vertical-align: middle;
+  }
+  button {
+    padding: 10px 14px;
+    min-height: 44px;
+    font-weight: 650;
+    background: #34303f;
+    color: white;
+    border-radius: 10px;
+    margin: 4px;
+    cursor: pointer;
+  }
+  button:disabled {
+    opacity: 0.45;
+  }
+  .editRow {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .editRow > :first-child {
+    margin-right: auto;
+  }
+  .saveBar {
+    position: sticky;
+    bottom: 0;
+    padding: 10px 0;
+    background: #1b1921;
+  }
+  .saveBar button {
+    background: #8b5cf6;
+    padding-inline: 26px;
+  }
+  fieldset {
+    min-width: 0;
+  }
+}

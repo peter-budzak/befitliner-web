@@ -9,7 +9,7 @@ function dayLabel(item:PublicSlot,locale:TrainerLocale){
   return new Intl.DateTimeFormat(locale,{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:item.timezone}).format(new Date(item.starts_at));
 }
 
-export default function ServiceCard({offer,slots,locale,checkout,slug,showEmpty,appProfile}:{appProfile:string;showEmpty:boolean;offer:PublicOffer;slots:PublicSlot[]|null;locale:TrainerLocale;checkout:boolean;slug:string}) {
+export default function ServiceCard({central,arrange,offer,slots,locale,checkout,slug,showEmpty,appProfile}:{central?:string;arrange:string;appProfile:string;showEmpty:boolean;offer:PublicOffer;slots:PublicSlot[]|null;locale:TrainerLocale;checkout:boolean;slug:string}) {
   const t=trainerCopy(locale);
   const [selected,setSelected]=useState('');
   const [day,setDay]=useState('');
@@ -52,6 +52,10 @@ export default function ServiceCard({offer,slots,locale,checkout,slug,showEmpty,
   }
   async function pay(){
     if(!checkout || (scheduled && !slot))return;
+    if(central){
+      window.location.assign(central+'#'+new URLSearchParams({offer:offer.id,slot:slot?.id??''}));
+      return;
+    }
     setPaying(true);
     const {data:{session}}=await supabase.auth.getSession();
     if(!session){setLogin(true);return;}
@@ -98,7 +102,7 @@ export default function ServiceCard({offer,slots,locale,checkout,slug,showEmpty,
     <div className="service-line"><h3>{serviceText(offer.name,locale)}</h3><strong>{price}{offer.interval==='month' && <small> / {t.month}</small>}</strong></div>
     {offer.description && <p>{serviceText(offer.description,locale)}</p>}
     {offer.interval==='month' && <p>{t.renewal}</p>}
-    {scheduled && (!slots ? <p>{t.unavailable}</p> : !free?.length ? (showEmpty && <div className="service-status"><p>{t.empty}</p><a className="open-profile" href={appProfile}>{t.contact} ↗</a></div>) :
+    {scheduled && (!slots ? <p>{t.unavailable}</p> : !free?.length ? <div className="service-status">{showEmpty&&<p>{t.empty}</p>}<a className="pt-primary" href={appProfile}>{arrange} ↗</a></div> :
       <section className="schedule-panel" aria-label={t.dates}>
         {schedule.size>1 && <label>{t.dates}<select value={activeDay} disabled={busy} onChange={e=>selectDay(e.target.value)}>
           {Array.from(schedule.keys(),key=><option key={key} value={key}>{key}</option>)}
