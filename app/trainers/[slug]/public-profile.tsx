@@ -2,7 +2,6 @@ import { design, sections } from "./design";
 import { https } from "../../g/[slug]/[locale]/site";
 import Gallery from "../../g/[slug]/[locale]/gallery";
 import type { CSSProperties, ReactNode } from "react";
-import "./design.css";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -20,6 +19,7 @@ import {
   type PublicSlot,
 } from "../trainer-locale";
 import "./profile.css";
+import "./design.css";
 
 const trainer = cache(async (slug: string) => {
   if (
