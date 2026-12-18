@@ -672,3 +672,153 @@
     }
   }
 }
+
+html:has(.buyGuide[open]) {
+  overflow: hidden;
+}
+.gymSite {
+  .buyPass {
+    margin-top: auto;
+  }
+  .buyGuide {
+    --pad: clamp(16px, 5vw, 28px);
+    width: min(470px, 94vw);
+    max-height: 92dvh;
+    overscroll-behavior: contain;
+    background: var(--card);
+    color: inherit;
+    text-align: left;
+    box-shadow: 0 24px 90px #0007;
+    border: 1px solid var(--line);
+    padding: 0;
+    font-size: 16px;
+    line-height: 1.4;
+  }
+  .buyGuide::backdrop {
+    background: #080812b8;
+    backdrop-filter: blur(6px);
+  }
+  .passCover {
+    position: relative;
+    isolation: isolate;
+    background: #101019;
+    padding: 48px var(--pad) 22px;
+    color: white;
+  }
+  .passCover img,
+  .passCover::after {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+    z-index: -2;
+  }
+  .passCover::after {
+    content: "";
+    z-index: -1;
+    background: linear-gradient(0deg, #090911f5, #090911a8 65%, #09091144);
+  }
+  .passCover small {
+    display: block;
+    letter-spacing: .1em;
+    font-weight: 650;
+    margin-bottom: 6px;
+  }
+  .passCover button {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    background: #080812b8;
+    border: 1px solid #fff4;
+    border-radius: 50%;
+    font-size: 26px;
+    line-height: 1;
+  }
+  .buyGuide ol {
+    counter-reset: step;
+    padding: var(--pad);
+    display: grid;
+    gap: 22px;
+  }
+  .buyGuide li {
+    position: relative;
+    padding: 4px 0 0 42px;
+    min-height: 30px;
+    counter-increment: step;
+  }
+  .buyGuide li::before,
+  .passAccess span {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    font-weight: 750;
+    font-size: 14px;
+    background: var(--accent);
+    color: var(--ink);
+  }
+  .buyGuide li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+  .buyGuide li p {
+    font-size: 14px;
+    margin-top: 6px;
+  }
+  .buyGuide li p a {
+    display: inline-block;
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .passStores {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(124px, 1fr));
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .passStores a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    color: white;
+    background: black;
+    border: 1px solid #ffffff55;
+    border-radius: 10px;
+    min-height: 50px;
+    font-size: clamp(14px, 3.7vw, 16px);
+    font-weight: 600;
+    letter-spacing: -.025em;
+  }
+  .passStores img {
+    width: 22px;
+    height: 24px;
+    object-fit: contain;
+    border-radius: 0;
+  }
+  .passAccess {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font-size: 15px;
+    padding: 18px var(--pad);
+    background: color-mix(in srgb, var(--accent) 13%, var(--card));
+  }
+  .passAccess span {
+    flex-shrink: 0;
+  }
+  @media (max-width: 400px) {
+    .passStores {
+      margin-left: -42px;
+    }
+  }
+}

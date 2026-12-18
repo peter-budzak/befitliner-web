@@ -6,6 +6,7 @@ import { cache, type CSSProperties, type ReactNode } from "react";
 import { unstable_cache } from "next/cache";
 const previewCache: typeof unstable_cache =
   process.env.NODE_ENV === "development" ? (fn) => fn : unstable_cache;
+import BuyGuide from "./buy-guide";
 import Gallery from "./gallery";
 import { model, shareImage, media, https, list, obj, str, sections } from "./site";
 import "./site.css";
@@ -836,11 +837,16 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
             <strong>{p.price}</strong>
             <p>{p.description}</p>
             {p.manual && !p.link && !buy ? (
-              order.includes("contact") && (phone || email || gym.address) ? (
-                <a className="outline" href="#contact">
-                  {copy.contact} →
-                </a>
-              ) : null
+              <BuyGuide
+                label={buyLabel}
+                close={t[20]}
+                locale={locale as Locale}
+                gym={gym.name}
+                photo={cover || photos[0] || "/images/audiences/gym.webp"}
+                plan={p.name}
+                price={p.price}
+                approvalPhone={gym.slug === "skfitko" ? phone : undefined}
+              />
             ) : (
               <a
                 className="primary"

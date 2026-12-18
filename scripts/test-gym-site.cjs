@@ -186,7 +186,11 @@ async function main() {
     manual.includes("315") &&
       manual.includes("https://example.org/buy") &&
       !manual.includes("/permanentky") &&
-      manual.includes("#contact"),
+      manual.includes('aria-haspopup="dialog"') &&
+      manual.includes("Stiahni si aplikáciu Fitliner") &&
+      manual.includes("V aplikácii vyhľadaj") &&
+      manual.includes("Zaplať vstup") &&
+      !manual.includes('class="outline" href="#contact"'),
   );
   site.content.cover = "1234567890123.jpg";
   site.trainers = [
