@@ -180,6 +180,14 @@ export default async function GuidePage({ params }: PageProps) {
                 </table>
               </div>
               <p className="mt-4 leading-7 text-white/80">{guide.example.conclusion}</p>
+              {guide.example.download && (
+                <div className="mt-5">
+                  <a href={`/${locale}/guides/${slug}/template.csv`} download className="inline-block rounded-lg border border-[#B9A1FF] px-4 py-2 font-semibold text-[#D4C6FF] hover:text-white">
+                    {guide.example.download.label}
+                  </a>
+                  <p className="mt-2 text-sm leading-6 text-white/70">{guide.example.download.instructions}</p>
+                </div>
+              )}
             </section>
           )}
           {guide.portionCalculator && <PortionCalculator copy={guide.portionCalculator} locale={locale} />}

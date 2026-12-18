@@ -183,13 +183,13 @@
   "sk": {
     "workout-diary": {
       "slug": "workout-diary",
-      "title": "Tréningový denník: čo zapisovať a ako porovnávať tréningy",
-      "description": "Zapisuj série, váhy, opakovania a súvislosti. Zisti, ako Fitliner pracuje s históriou, offline uložením vlastného tréningu a zdieľaním s trénerom.",
+      "title": "Tréningový denník na stiahnutie so vzorom dvoch tréningov",
+      "description": "Stiahni si tréningový denník pre Excel alebo Tabuľky Google. Na dvoch zápisoch príťahov uvidíš, ako porovnať záťaž a opakovania v jednotlivých sériách.",
       "eyebrow": "Praktický návod Fitliner",
       "intro": "Užitočný tréningový denník odpovedá na dve otázky: čo si skutočne odcvičil a čo potrebuješ nabudúce zopakovať alebo prebrať s trénerom? Dôsledné záznamy sú užitočnejšie než zbieranie každého možného čísla.",
       "readingTime": "3 min čítania",
       "publishedAt": "2026-12-08",
-      "modifiedAt": "2026-12-08",
+      "modifiedAt": "2026-12-18",
       "takeaways": [
         "Zapisuj dokončené série, nielen plán tréningu.",
         "Porovnávaj rovnaký cvik, vybavenie a jednotky.",
@@ -225,6 +225,45 @@
       "relatedProduct": {
         "label": "Pozrieť funkcie Fitlineru",
         "href": "/sk/features#feature-training"
+      },
+      "example": {
+        "heading": "Ako si zapísať dva silové tréningy do tabuľky?",
+        "intro": "Pre každý cvik vyplň jeden riadok. Uveď dátum, použitú záťaž a počet opakovaní v každej dokončenej sérii. Do poznámky si zapíš nastavenie stroja, aby si nabudúce vedel zopakovať rovnaké podmienky.",
+        "caption": "Vzorové zápisy príťahov na rovnakom stroji počas dvoch pondelkov",
+        "columns": [
+          "Dátum",
+          "Cvik",
+          "Záťaž (kg)",
+          "1. séria (op.)",
+          "2. séria (op.)",
+          "3. séria (op.)",
+          "Poznámka"
+        ],
+        "conclusion": "Pri rovnakej záťaži 25 kg sa počet opakovaní zvýšil z 27 na 28. Zápis po sériách ukazuje, že jedno opakovanie pribudlo v druhej sérii. Ak zmeníš stroj alebo jeho nastavenie, poznač si to skôr, než výsledky porovnáš.",
+        "rows": [
+          [
+            "2026-12-07",
+            "Príťahy na stroji",
+            "25",
+            "10",
+            "9",
+            "8",
+            "Sedadlo v polohe 3"
+          ],
+          [
+            "2026-12-14",
+            "Príťahy na stroji",
+            "25",
+            "10",
+            "10",
+            "8",
+            "Sedadlo v polohe 3"
+          ]
+        ],
+        "download": {
+          "label": "Stiahnuť tréningový denník (CSV)",
+          "instructions": "Otvor súbor v Exceli alebo v Tabuľkách Google. Ak sa zobrazí jediný stĺpec, pri importe vyber ako oddeľovač bodkočiarku. Vzorové riadky prepíš vlastnými údajmi. Podľa potreby pridaj ďalší stĺpec pre sériu."
+        }
       }
     },
     "food-diary": {
@@ -939,13 +978,13 @@
   "pl": {
     "workout-diary": {
       "slug": "workout-diary",
-      "title": "Dziennik treningowy: co zapisywać i jak porównywać treningi",
-      "description": "Zapisuj serie, ciężary, powtórzenia i kontekst. Poznaj historię, zapis własnego treningu offline i udostępnianie dziennika trenerowi w Fitliner.",
+      "title": "Dziennik treningowy do pobrania z przykładem dwóch treningów",
+      "description": "Pobierz dziennik treningowy do Excela lub Arkuszy Google. Dwa przykładowe wpisy pokazują, jak porównać ciężar i liczbę powtórzeń w każdej serii.",
       "eyebrow": "Praktyczny poradnik Fitliner",
       "intro": "Przydatny dziennik odpowiada na dwa pytania: co naprawdę wykonano i co warto powtórzyć lub omówić następnym razem? Spójne wpisy pomagają bardziej niż zbieranie wszystkich możliwych liczb.",
       "readingTime": "3 min czytania",
       "publishedAt": "2026-12-08",
-      "modifiedAt": "2026-12-08",
+      "modifiedAt": "2026-12-18",
       "takeaways": [
         "Zapisuj wykonane serie, nie tylko plan.",
         "Porównuj to samo ćwiczenie, sprzęt i jednostki.",
@@ -981,6 +1020,45 @@
       "relatedProduct": {
         "label": "Zobacz funkcje Fitliner",
         "href": "/pl/features#feature-training"
+      },
+      "example": {
+        "heading": "Jak zapisać dwa treningi siłowe w arkuszu?",
+        "intro": "Na każde ćwiczenie przeznacz jeden wiersz. Wpisz datę, ciężar i liczbę powtórzeń w każdej wykonanej serii. W uwagach zapisz ustawienie maszyny, żeby przy następnym treningu móc odtworzyć te same warunki.",
+        "caption": "Przykład wiosłowania na tej samej maszynie w dwa kolejne poniedziałki",
+        "columns": [
+          "Data",
+          "Ćwiczenie",
+          "Ciężar (kg)",
+          "Seria 1 (powt.)",
+          "Seria 2 (powt.)",
+          "Seria 3 (powt.)",
+          "Uwagi"
+        ],
+        "conclusion": "Przy tym samym ciężarze 25 kg łączna liczba powtórzeń wzrosła z 27 do 28. Dodatkowe powtórzenie widać w drugiej serii. Jeśli zmienisz maszynę lub ustawienie siedziska, zapisz to przed porównaniem wyników.",
+        "rows": [
+          [
+            "2026-12-07",
+            "Wiosłowanie na maszynie",
+            "25",
+            "10",
+            "9",
+            "8",
+            "Siedzisko na poziomie 3"
+          ],
+          [
+            "2026-12-14",
+            "Wiosłowanie na maszynie",
+            "25",
+            "10",
+            "10",
+            "8",
+            "Siedzisko na poziomie 3"
+          ]
+        ],
+        "download": {
+          "label": "Pobierz dziennik treningowy (CSV)",
+          "instructions": "Otwórz plik w Excelu lub Arkuszach Google. Jeśli dane trafią do jednej kolumny, podczas importu wybierz średnik jako separator. Zastąp przykładowe wiersze własnymi wpisami. Kolejną serię możesz dodać w nowej kolumnie."
+        }
       }
     },
     "food-diary": {
@@ -1080,37 +1158,50 @@
     "workout-diary": {
       "slug": "workout-diary",
       "title": "Edzésnapló minta két edzés összehasonlításához",
-      "description": "Nézd meg két kitöltött edzésbejegyzésen, hogyan rögzítheted a súlyt, a sorozatokat és az ismétléseket, majd hasonlítsd össze a saját edzéseidet a Fitlinerben.",
+      "description": "Töltsd le az edzésnaplót Excelhez vagy Google Táblázatokhoz. Két kitöltött bejegyzés mutatja, hogyan hasonlíthatod össze a súlyt és az ismétléseket sorozatonként.",
       "eyebrow": "Gyakorlati Fitliner útmutató",
       "intro": "Az edzésnaplóba írd be a gyakorlat nevét, a használt súlyt és az egyes sorozatokban elvégzett ismétléseket. Jegyezd fel a gép beállítását is, hogy a következő alkalommal össze tudd hasonlítani a két edzést.",
       "readingTime": "3 perc olvasás",
       "publishedAt": "2026-12-08",
-      "modifiedAt": "2026-12-15",
+      "modifiedAt": "2026-12-18",
       "example": {
         "heading": "Így néz ki két kitöltött edzésbejegyzés",
         "intro": "A példában mindkét alkalommal ugyanazon a gépen, azonos ülésmagassággal végzett evezés szerepel. Az ismétléseket sorozatonként jegyeztük fel, így látszik, pontosan hol változott a teljesítmény.",
         "caption": "Példa gépi evezés naplózására két hétfőn",
         "columns": [
-          "Alkalom",
-          "Súly",
-          "Ismétlések sorozatonként",
+          "Dátum",
+          "Gyakorlat",
+          "Súly (kg)",
+          "1. sorozat (ism.)",
+          "2. sorozat (ism.)",
+          "3. sorozat (ism.)",
           "Megjegyzés"
         ],
         "rows": [
           [
-            "Első hétfő",
-            "25 kg",
-            "10, 9, 8",
+            "2026-12-07",
+            "Gépi evezés",
+            "25",
+            "10",
+            "9",
+            "8",
             "Ülés a 3. fokozaton"
           ],
           [
-            "Második hétfő",
-            "25 kg",
-            "10, 10, 8",
-            "Azonos gép és ülésmagasság"
+            "2026-12-14",
+            "Gépi evezés",
+            "25",
+            "10",
+            "10",
+            "8",
+            "Ülés a 3. fokozaton"
           ]
         ],
-        "conclusion": "Az első alkalommal összesen 27, a másodikon 28 ismétlés volt. A plusz egy ismétlés a második sorozatban látszik. Saját naplódhoz másold ki a négy oszlop nevét, és a saját adataiddal töltsd ki őket."
+        "conclusion": "Az első alkalommal összesen 27, a másodikon 28 ismétlés volt. Ugyanazzal a 25 kg-os súllyal a második sorozatban sikerült eggyel több ismétlés. Ha másik gépet használsz, írd be a megjegyzésbe, mielőtt összeveted az eredményeket.",
+        "download": {
+          "label": "Edzésnapló letöltése (CSV)",
+          "instructions": "Nyisd meg a fájlt Excelben vagy a Google Táblázatokban. Ha minden adat egy oszlopba kerül, importáláskor állítsd az elválasztójelet pontosvesszőre. Írd át a két mintasort a saját adataiddal. Ha több sorozatot végzel, adj hozzá új oszlopot."
+        }
       },
       "takeaways": [
         "Az elvégzett sorozatokat rögzítsd, ne csak a tervet.",
