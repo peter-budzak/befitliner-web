@@ -124,6 +124,11 @@ export default async function GuidesPage({ params }: PageProps) {
                 >
                   {guide.example?.heading ?? t.read} →
                 </Link>
+                {guide.portionCalculator && (
+                  <Link className="text-[#B9A1FF] underline underline-offset-4" href={`/${locale}/guides/${guide.slug}#portion-calculator`}>
+                    {guide.portionCalculator.heading}
+                  </Link>
+                )}
               </div>
             </article>
           ))}
