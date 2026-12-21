@@ -3,6 +3,8 @@ import Image from "next/image";
 import { featureCopy } from "@/lib/features";
 import { isPartnerLocale, PARTNER_FOOTER_LABELS } from "@/lib/partners/locales";
 import { joinCopy } from "@/lib/trainer-join-copy";
+import { wiringCopy, wiringGuidePath } from "@/lib/wiring-copy";
+import { isGuideLocale } from "@/lib/guides";
 
 type Props = {
   locale: string;
@@ -98,6 +100,9 @@ export default function AcquisitionFooter({
             <Link className={linkStyle} href={`/${locale}/gyms`}>
               {labels.for_gyms}
             </Link>
+            {isGuideLocale(locale) && <Link className={linkStyle} href={wiringGuidePath(locale)}>
+              {wiringCopy[locale].footer}
+            </Link>}
             <Link className={linkStyle} href={`/${locale}/health`}>
               {health}
             </Link>
@@ -107,7 +112,7 @@ export default function AcquisitionFooter({
             >
               {PARTNER_FOOTER_LABELS[isPartnerLocale(locale) ? locale : "en"]}
             </Link>
-            {(locale === "sk" || locale === "en") && (
+            {isGuideLocale(locale) && (
               <Link className={linkStyle} href={`/${locale}/guides`}>
                 {guides}
               </Link>

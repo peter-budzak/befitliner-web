@@ -43,6 +43,7 @@ export type Guide = {
   takeaways: string[];
   sections: GuideSection[];
   keywords?: string[];
+  wiringDiagrams?: [{title: string; caption: string}, {title: string; caption: string}];
   images?: Array<{
     src: string;
     alt: string;

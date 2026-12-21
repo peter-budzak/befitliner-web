@@ -4,6 +4,7 @@ import Link from 'next/link';
 import {notFound} from 'next/navigation';
 import JsonLd from '@/components/seo/json-ld';
 import {gymOrigin} from '@/lib/gym-discovery';
+import {wiringCopy, wiringGuidePath} from '@/lib/wiring-copy';
 import {
   GymFaq,
   GymFloatingVideo,
@@ -523,6 +524,7 @@ export default async function GymsPage({params}: PageProps) {
         </Link>
         <div>
           <Link href={`/${generalLocale}`}>{t.back}</Link>
+          <Link href={wiringGuidePath(locale)}>{wiringCopy[locale].footer}</Link>
           <Link href={`/${generalLocale}/privacy`}>{t.privacy}</Link>
           <Link href={`/${generalLocale}/terms`}>{t.terms}</Link>
         </div>

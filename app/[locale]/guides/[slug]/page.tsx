@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/seo/json-ld";
 import PortionCalculator from "@/components/portion-calculator";
+import WiringDiagrams from "@/components/wiring-diagrams";
 import {
   GUIDES,
   GUIDE_LOCALES,
@@ -35,7 +36,7 @@ export async function generateMetadata({
         path: `guides/${slug}`,
         title: guide.title,
         description: guide.description,
-        image: guide.images ? '/og/fitliner-gym-access-v3.jpg' : undefined,
+        image: guide.images || guide.wiringDiagrams ? '/og/fitliner-gym-access-v3.jpg' : undefined,
         languages: guideLanguages(slug),
       });
   return {...metadata, keywords: guide.keywords};
@@ -54,7 +55,7 @@ export default async function GuidePage({ params }: PageProps) {
     (other) => other.slug !== slug,
   );
   return (
-    <main className="min-h-screen bg-[#0B0B0D] text-white">
+    <main className={`min-h-screen bg-[#0B0B0D] text-white${guide.wiringDiagrams ? ' wiring-guide-page' : ''}`}>
       <JsonLd
         data={[
           {
@@ -74,7 +75,7 @@ export default async function GuidePage({ params }: PageProps) {
               name: "Fitliner Product Team",
             },
             publisher: { "@id": `${SITE_URL}/#organization` },
-            image: guide.images?.map((image) => `${SITE_URL}${image.src}`) ?? [`${SITE_URL}/og/gym-default.png`],
+            image: guide.images?.map((image) => `${SITE_URL}${image.src}`) ?? [`${SITE_URL}/og/${guide.wiringDiagrams ? 'fitliner-gym-access-v3.jpg' : 'gym-default.png'}`],
             keywords: guide.keywords?.join(", "),
           },
           {
@@ -129,7 +130,7 @@ export default async function GuidePage({ params }: PageProps) {
           }] : []),
         ]}
       />
-      <div className="mx-auto max-w-4xl px-6 py-12 sm:px-8 sm:py-18">
+      <div className={`mx-auto max-w-4xl px-6 py-12 sm:px-8 sm:py-18${guide.wiringDiagrams ? ' wiring-guide-content' : ''}`}>
         <nav aria-label={t.guides} className="text-sm text-white/65">
           <Link href={guideHome(locale)}>Fitliner</Link>
           <span aria-hidden className="mx-2">
@@ -186,6 +187,7 @@ export default async function GuidePage({ params }: PageProps) {
               <span>Fitliner Product Team</span>
             </div>
           </header>
+          {guide.wiringDiagrams && <WiringDiagrams guide={guide} locale={locale}/>}
           {guide.images && (
             <section className="mt-9 grid gap-6 sm:grid-cols-2" aria-label={guide.eyebrow}>
               {guide.images.map((image) => (
