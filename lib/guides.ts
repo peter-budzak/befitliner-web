@@ -1,10 +1,11 @@
 import newArticles from '@/messages/guides/articles.json';
+import installationGuides from '@/messages/guides/installation.json';
 import guideUi from '@/messages/guides/ui.json';
 import {absoluteUrl} from './seo';
 
 export const GUIDE_LOCALES = ['en', 'sk', 'de', 'es', 'fr', 'zh-Hans', 'pl', 'hu'] as const;
 export type GuideLocale = (typeof GUIDE_LOCALES)[number];
-export const GUIDE_SLUGS = ['phone-gym-access', 'gym-management-software-checklist', 'health-report-timeline', 'workout-diary', 'food-diary', 'shared-training-diary'] as const;
+export const GUIDE_SLUGS = ['phone-gym-access', 'gym-management-software-checklist', 'health-report-timeline', 'workout-diary', 'food-diary', 'shared-training-diary', 'gym-door-access-wiring'] as const;
 export type GuideSlug = (typeof GUIDE_SLUGS)[number];
 
 export type GuideSection = {
@@ -41,6 +42,22 @@ export type Guide = {
   modifiedAt?: string;
   takeaways: string[];
   sections: GuideSection[];
+  keywords?: string[];
+  images?: Array<{
+    src: string;
+    alt: string;
+    title: string;
+    caption: string;
+    download: string;
+  }>;
+  connectionTables?: Array<{
+    heading: string;
+    intro: string;
+    columns: [string, string, string];
+    rows: Array<[string, string, string]>;
+  }>;
+  faq?: Array<{question: string; answer: string}>;
+  sources?: Array<{label: string; url: string; publisher: string}>;
   example?: {
     heading: string;
     intro: string;
@@ -253,6 +270,7 @@ export function isGuideSlug(value: string): value is GuideSlug {
 export const GUIDES = Object.fromEntries(GUIDE_LOCALES.map(locale => [locale, {
   ...(locale === 'en' || locale === 'sk' ? LEGACY_GUIDES[locale] : {}),
   ...newArticles[locale],
+  [(installationGuides as Record<GuideLocale, Guide>)[locale].slug]: (installationGuides as Record<GuideLocale, Guide>)[locale],
 }])) as Record<GuideLocale, Partial<Record<GuideSlug, Guide>>>;
 export const guideLabels = (locale: GuideLocale) => guideUi[locale];
 export const guidesForLocale = (locale: GuideLocale): Guide[] => Object.values(GUIDES[locale]).filter((guide): guide is Guide => Boolean(guide));

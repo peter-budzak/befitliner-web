@@ -34,6 +34,7 @@ const operatorResources = {
     example: 'Na stránke fitka nájdete pokyny na vstup, aktuálnu obsadenosť a pravidlá pre členov.',
     access: 'Ako funguje vstup cez telefón aj pri výpadku',
     checklist: 'Čo si overiť pri výbere systému pre fitko',
+    wiring: 'Presné zapojenie Fitlineru k zámku alebo kartovému systému',
   },
   en: {
     heading: 'How does mobile gym entry work in practice?',
@@ -41,8 +42,49 @@ const operatorResources = {
     example: 'The gym’s member page shows how to enter, how busy the gym is and which rules apply.',
     access: 'How phone entry works and what happens during an outage',
     checklist: 'What to check when choosing gym management software',
+    wiring: 'Exact Fitliner wiring for a lock or existing card system',
   },
-};
+  de: {
+    heading: 'Wie funktioniert der Smartphone-Zutritt in der Praxis?',
+    gym: 'ŠK FITKO in Spišská Belá',
+    example: 'Die Studioseite zeigt Zutrittshinweise, aktuelle Auslastung und Regeln für Mitglieder.',
+    access: 'So funktioniert Smartphone-Zutritt auch bei einem Ausfall',
+    checklist: 'Prüfliste für die Wahl einer Studioverwaltung',
+    wiring: 'Fitliner exakt an Türschloss oder bestehendes Kartensystem anschließen',
+  },
+  es: {
+    heading: '¿Cómo funciona el acceso móvil en la práctica?',
+    gym: 'ŠK FITKO en Spišská Belá',
+    example: 'La página del gimnasio muestra instrucciones de acceso, afluencia actual y normas para socios.',
+    access: 'Cómo funciona el acceso por teléfono y qué ocurre en una avería',
+    checklist: 'Qué revisar al elegir software de gestión para el gimnasio',
+    wiring: 'Conexión exacta de Fitliner a una cerradura o sistema de tarjetas existente',
+  },
+  fr: {
+    heading: 'Comment fonctionne l’accès mobile en pratique ?',
+    gym: 'ŠK FITKO à Spišská Belá',
+    example: 'La page de la salle présente les consignes d’accès, l’affluence et les règles pour les membres.',
+    access: 'Fonctionnement de l’accès par téléphone et conduite à tenir en cas de panne',
+    checklist: 'Points à vérifier avant de choisir un logiciel de salle',
+    wiring: 'Câblage précis de Fitliner vers une serrure ou un système de cartes existant',
+  },
+  'zh-Hans': {
+    heading: '手机门禁在实际场景中如何工作？',
+    gym: '斯洛伐克 Spišská Belá 的 ŠK FITKO',
+    example: '健身房页面会显示入场说明、当前客流和会员规则。',
+    access: '手机门禁的工作方式以及故障时的处理',
+    checklist: '选择健身房管理系统时应核对的项目',
+    wiring: 'Fitliner 连接门锁或现有刷卡系统的准确接线',
+  },
+  pl: {
+    heading: 'Jak wejście telefonem działa w praktyce?',
+    gym: 'ŠK FITKO w Spišskiej Belej',
+    example: 'Strona siłowni pokazuje instrukcję wejścia, bieżące obłożenie i zasady dla klubowiczów.',
+    access: 'Jak działa wejście telefonem i co zrobić podczas awarii',
+    checklist: 'Co sprawdzić przed wyborem systemu dla siłowni',
+    wiring: 'Dokładne podłączenie Fitliner do zamka lub istniejącego systemu kart',
+  },
+} as const;
 
 export async function generateMetadata({params}: PageProps): Promise<Metadata> {
   const {locale} = await params;
@@ -88,7 +130,7 @@ export default async function GymsPage({params}: PageProps) {
   const {locale} = await params;
   if (!isGymLocale(locale)) notFound();
   const t = GYMS_COPY[locale];
-  const resources = locale === 'sk' || locale === 'en' ? operatorResources[locale] : null;
+  const resources = operatorResources[locale];
   const generalLocale = locale === 'pl' ? 'en' : locale;
   const video = getGymVideo(locale);
   const description = `${t.introLead} ${t.intro} ${t.introEmphasis}`;
@@ -209,6 +251,7 @@ export default async function GymsPage({params}: PageProps) {
             <ul>
               <li><Link className="gym-text-link" href={`/${locale}/guides/phone-gym-access`}>{resources.access}</Link></li>
               <li><Link className="gym-text-link" href={`/${locale}/guides/gym-management-software-checklist`}>{resources.checklist}</Link></li>
+              <li><Link className="gym-text-link" href={`/${locale}/guides/gym-door-access-wiring`}>{resources.wiring}</Link></li>
             </ul>
           </div>
         )}

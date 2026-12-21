@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/seo/json-ld";
@@ -28,15 +29,16 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   if (!isGuideLocale(locale) || !isGuideSlug(slug)) return {};
   const guide = GUIDES[locale][slug];
-  return guide
-    ? pageMetadata({
+  if (!guide) return {};
+  const metadata = pageMetadata({
         locale,
         path: `guides/${slug}`,
         title: guide.title,
         description: guide.description,
+        image: guide.images?.[0]?.src,
         languages: guideLanguages(slug),
-      })
-    : {};
+      });
+  return {...metadata, keywords: guide.keywords};
 }
 export default async function GuidePage({ params }: PageProps) {
   const { locale, slug } = await params;
@@ -72,7 +74,8 @@ export default async function GuidePage({ params }: PageProps) {
               name: "Fitliner Product Team",
             },
             publisher: { "@id": `${SITE_URL}/#organization` },
-            image: `${SITE_URL}/og/gym-default.png`,
+            image: guide.images?.map((image) => `${SITE_URL}${image.src}`) ?? [`${SITE_URL}/og/gym-default.png`],
+            keywords: guide.keywords?.join(", "),
           },
           {
             "@context": "https://schema.org",
@@ -98,6 +101,32 @@ export default async function GuidePage({ params }: PageProps) {
               },
             ],
           },
+          ...(guide.connectionTables ? [{
+            "@context": "https://schema.org",
+            "@type": "HowTo",
+            "@id": `${url}#howto`,
+            name: guide.title,
+            description: guide.description,
+            image: guide.images?.map((image) => `${SITE_URL}${image.src}`),
+            inLanguage: locale,
+            step: guide.sections.map((section, index) => ({
+              "@type": "HowToStep",
+              position: index + 1,
+              name: section.heading,
+              text: [...section.paragraphs, ...(section.bullets ?? [])].join(" "),
+            })),
+          }] : []),
+          ...(guide.faq ? [{
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "@id": `${url}#faq`,
+            inLanguage: locale,
+            mainEntity: guide.faq.map((item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {"@type": "Answer", text: item.answer},
+            })),
+          }] : []),
         ]}
       />
       <div className="mx-auto max-w-4xl px-6 py-12 sm:px-8 sm:py-18">
@@ -157,6 +186,31 @@ export default async function GuidePage({ params }: PageProps) {
               <span>Fitliner Product Team</span>
             </div>
           </header>
+          {guide.images && (
+            <section className="mt-9 grid gap-6 sm:grid-cols-2" aria-label={guide.eyebrow}>
+              {guide.images.map((image) => (
+                <figure key={image.src} className="overflow-hidden rounded-3xl border border-white/10 bg-white/5">
+                  <a href={image.src} target="_blank" rel="noreferrer">
+                    <Image
+                      src={image.src}
+                      alt={image.alt}
+                      width={2480}
+                      height={3508}
+                      sizes="(max-width: 640px) 92vw, 430px"
+                      className="h-auto w-full"
+                    />
+                  </a>
+                  <figcaption className="p-5">
+                    <h2 className="text-lg font-bold">{image.title}</h2>
+                    <p className="mt-2 text-sm leading-6 text-white/65">{image.caption}</p>
+                    <a className="mt-3 inline-flex text-sm font-semibold text-[#C4B5FD] underline underline-offset-4" href={image.src} download>
+                      {image.download}
+                    </a>
+                  </figcaption>
+                </figure>
+              ))}
+            </section>
+          )}
           {guide.example && (
             <section id="worked-example" aria-labelledby="example-heading" className="mt-9 scroll-mt-6">
               <h2 id="example-heading" className="text-2xl font-bold">{guide.example.heading}</h2>
@@ -194,6 +248,34 @@ export default async function GuidePage({ params }: PageProps) {
               ))}
             </ul>
           </aside>
+          {guide.connectionTables && (
+            <section className="mt-10 space-y-8" aria-label={guide.eyebrow}>
+              {guide.connectionTables.map((table) => (
+                <div key={table.heading} className="rounded-3xl border border-white/10 bg-white/[0.04] p-5 sm:p-7">
+                  <h2 className="text-2xl font-bold">{table.heading}</h2>
+                  <p className="mt-3 leading-7 text-white/70">{table.intro}</p>
+                  <div className="mt-5 overflow-x-auto">
+                    <table className="w-full min-w-[620px] text-left">
+                      <thead>
+                        <tr className="border-b border-white/25">
+                          {table.columns.map((column) => <th key={column} scope="col" className="p-3 text-sm text-white/65">{column}</th>)}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {table.rows.map((row) => (
+                          <tr key={row.join("-")} className="border-b border-white/10 last:border-0">
+                            {row.map((cell, index) => index === 0
+                              ? <th key={cell} scope="row" className="p-3 font-semibold text-white">{cell}</th>
+                              : <td key={`${cell}-${index}`} className="p-3 leading-6 text-white/75">{cell}</td>)}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ))}
+            </section>
+          )}
           <div className="mt-10 space-y-12">
             {guide.sections.map((section) => (
               <section key={section.heading}>
@@ -215,9 +297,29 @@ export default async function GuidePage({ params }: PageProps) {
               </section>
             ))}
           </div>
+          {guide.faq && (
+            <section className="mt-14 border-t border-white/10 pt-10" aria-labelledby="guide-faq-title">
+              <h2 id="guide-faq-title" className="text-3xl font-bold">FAQ</h2>
+              <div className="mt-6 space-y-4">
+                {guide.faq.map((item) => (
+                  <details key={item.question} className="rounded-2xl border border-white/10 bg-white/[0.04] p-5">
+                    <summary className="cursor-pointer font-semibold">{item.question}</summary>
+                    <p className="mt-3 leading-7 text-white/70">{item.answer}</p>
+                  </details>
+                ))}
+              </div>
+            </section>
+          )}
           <footer className="mt-14 border-t border-white/10 pt-8">
             <h2 className="text-lg font-semibold">{t.sources}</h2>
             <p className="mt-3 leading-7 text-white/65">{t.methodology}</p>
+            {guide.sources && (
+              <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-6 text-white/65">
+                {guide.sources.map((source) => (
+                  <li key={source.url}><a className="text-[#C4B5FD] underline underline-offset-4" href={source.url}>{source.label}</a> — {source.publisher}</li>
+                ))}
+              </ul>
+            )}
             <Link
               className="mt-4 inline-flex text-[#C4B5FD] underline"
               href={`/${locale}/features`}
