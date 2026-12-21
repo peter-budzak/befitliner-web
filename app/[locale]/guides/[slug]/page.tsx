@@ -35,7 +35,7 @@ export async function generateMetadata({
         path: `guides/${slug}`,
         title: guide.title,
         description: guide.description,
-        image: guide.images?.[0]?.src,
+        image: guide.images ? '/og/fitliner-gym-access-v3.jpg' : undefined,
         languages: guideLanguages(slug),
       });
   return {...metadata, keywords: guide.keywords};
