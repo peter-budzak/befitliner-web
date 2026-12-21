@@ -66,6 +66,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'yearly' as const,
       priority: 0.7,
       alternates: {languages: guideLanguages(guide.slug)},
+      images: guide.images?.map(image => absoluteUrl(image.src)) ?? [],
     }));
     return [{
       url: absoluteUrl(`/${locale}/guides`),
