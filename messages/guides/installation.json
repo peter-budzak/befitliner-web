@@ -15,21 +15,9 @@
       "Test the card, Fitliner app, exit button and automatic relocking while the door is open."
     ],
     "keywords": ["gym access control system", "24/7 gym access", "mobile gym access", "Bluetooth door access", "electric strike wiring", "electromagnetic lock wiring", "maglock wiring", "RFID access control integration", "dry contact relay", "request to exit input", "access control retrofit", "smart gym automation"],
-    "images": [
-      {
-        "src": "/images/guides/fitliner-plug-play-wiring-a4.png",
-        "alt": "A4 Fitliner diagram showing the module, Fitliner power supply and two lock output options",
-        "title": "Diagram A: standalone Plug & Play lock",
-        "caption": "Use this when the Fitliner power supply directly controls the door lock. The printable sheet is in Slovak; the translated terminal table below repeats every connection.",
-        "download": "Open or print the A4 diagram"
-      },
-      {
-        "src": "/images/guides/fitliner-parallel-access-wiring-a4.png",
-        "alt": "A4 Fitliner diagram showing a parallel connection to an existing card access controller",
-        "title": "Diagram B: keep the existing card system",
-        "caption": "Use this only when the controller has a low-voltage BUTTON, EXIT, REX or PUSH input intended for a voltage-free contact.",
-        "download": "Open or print the A4 diagram"
-      }
+    "wiringDiagrams": [
+      {"title":"Diagram A: standalone Plug & Play lock","caption":"Use this when the Fitliner power supply directly controls the door lock."},
+      {"title":"Diagram B: keep the existing card system","caption":"Use this only when the controller has a low-voltage BUTTON, EXIT, REX or PUSH input intended for a voltage-free contact."}
     ],
     "connectionTables": [
       {
@@ -125,8 +113,6 @@
       {"question": "Can the gym owner wire the 230 V side?", "answer": "Only a person qualified under local electrical rules should connect, alter or expose mains wiring. The low-voltage module and terminals must also be enclosed and installed so emergency escape remains safe."}
     ],
     "sources": [
-      {"label": "Fitliner standalone wiring sheet (A4)", "url": "/images/guides/fitliner-plug-play-wiring-a4.png", "publisher": "Fitliner Product Team"},
-      {"label": "Fitliner parallel retrofit wiring sheet (A4)", "url": "/images/guides/fitliner-parallel-access-wiring-a4.png", "publisher": "Fitliner Product Team"},
       {"label": "Security Expert Controller Installation Guide — lock and REX wiring examples", "url": "https://iportal2.schneider-electric.com/Contents/docs/SP-C-IP%20SECURITY%20EXPERT%20SECURITY%20PURPOSE%20CONTROLLER%20%28IP_ONLY%29%20INSTALLATION%20GUIDE.PDF", "publisher": "Schneider Electric"}
     ],
     "relatedProduct": {"label": "See Fitliner for gyms", "href": "/en/gyms"}
@@ -147,9 +133,9 @@
       "S otvorenými dverami otestujte kartu, aplikáciu Fitliner, odchodové tlačidlo aj opätovné zamknutie."
     ],
     "keywords": ["vstupný systém pre fitnesscentrum", "24/7 vstup do fitka", "otváranie dverí mobilom", "Bluetooth prístupový systém", "zapojenie elektrického zámku", "zapojenie elektromagnetického zámku", "kartový systém RFID", "beznapäťový kontakt", "odchodové tlačidlo", "paralelné zapojenie prístupového systému", "automatizácia fitnesscentra"],
-    "images": [
-      {"src": "/images/guides/fitliner-plug-play-wiring-a4.png", "alt": "A4 schéma Fitliner pre modul, zdroj Fitliner a dva typy zámku", "title": "Schéma A: samostatný Plug & Play zámok", "caption": "Použite ju, keď zdroj Fitliner priamo ovláda zámok dverí.", "download": "Otvoriť alebo vytlačiť A4 schému"},
-      {"src": "/images/guides/fitliner-parallel-access-wiring-a4.png", "alt": "A4 schéma paralelného zapojenia Fitlineru k existujúcemu kartovému systému", "title": "Schéma B: ponechanie existujúceho kartového systému", "caption": "Použite ju iba vtedy, keď má kontrolér nízkonapäťový vstup BUTTON, EXIT, REX alebo PUSH určený pre beznapäťový kontakt.", "download": "Otvoriť alebo vytlačiť A4 schému"}
+    "wiringDiagrams": [
+      {"title":"Schéma A: samostatný Plug & Play zámok","caption":"Použite ju, keď zdroj Fitliner priamo ovláda zámok dverí."},
+      {"title":"Schéma B: ponechanie existujúceho kartového systému","caption":"Použite ju iba vtedy, keď má kontrolér nízkonapäťový vstup BUTTON, EXIT, REX alebo PUSH určený pre beznapäťový kontakt."}
     ],
     "connectionTables": [
       {
@@ -187,8 +173,6 @@
       {"question": "Môže majiteľ gymu zapojiť 230 V časť?", "answer": "Sieťové vedenie môže zapájať, meniť alebo odkrývať iba osoba s kvalifikáciou podľa miestnych predpisov. Aj nízkonapäťové svorky musia byť zakrytované a úniková cesta musí zostať bezpečná."}
     ],
     "sources": [
-      {"label": "Samostatná schéma zapojenia Fitliner (A4)", "url": "/images/guides/fitliner-plug-play-wiring-a4.png", "publisher": "Fitliner Product Team"},
-      {"label": "Schéma paralelného zapojenia Fitliner (A4)", "url": "/images/guides/fitliner-parallel-access-wiring-a4.png", "publisher": "Fitliner Product Team"},
       {"label": "Security Expert Controller Installation Guide — príklady zapojenia zámku a REX", "url": "https://iportal2.schneider-electric.com/Contents/docs/SP-C-IP%20SECURITY%20EXPERT%20SECURITY%20PURPOSE%20CONTROLLER%20%28IP_ONLY%29%20INSTALLATION%20GUIDE.PDF", "publisher": "Schneider Electric"}
     ],
     "relatedProduct": {"label": "Pozrieť Fitliner pre fitnesscentrá", "href": "/sk/gyms"}
@@ -204,9 +188,9 @@
     "modifiedAt": "2026-12-21",
     "takeaways": ["Nur das Schema verwenden, das zu Schloss und Controller passt.", "Fitliner arbeitet mit 12 V DC; Netzanschluss und Fluchtwegsicherheit gehören in fachkundige Hände.", "Beim Parallelanschluss wirkt Fitliner wie ein potentialfreier Ausgangstaster; vorhandene Karten funktionieren weiter.", "Karte, App, Ausgangstaster und Wiederverriegelung bei geöffneter Tür testen."],
     "keywords": ["Zutrittskontrolle Fitnessstudio", "24/7 Fitnessstudio Zugang", "mobiler Studiozugang", "Bluetooth Türöffnung", "elektrischer Türöffner Schaltplan", "Magnetschloss anschließen", "RFID Zutrittskontrolle nachrüsten", "potentialfreier Kontakt", "REX Eingang", "Smart Gym Automatisierung"],
-    "images": [
-      {"src": "/images/guides/fitliner-plug-play-wiring-a4.png", "alt": "A4-Fitliner-Schaltbild für Modul, Netzteil und zwei Schlossarten", "title": "Schema A: eigenständiges Plug-&-Play-Schloss", "caption": "Wenn das Fitliner-Netzteil das Türschloss direkt steuert. Das Druckblatt ist Slowakisch; die Tabelle unten wiederholt jeden Anschluss auf Deutsch.", "download": "A4-Schema öffnen oder drucken"},
-      {"src": "/images/guides/fitliner-parallel-access-wiring-a4.png", "alt": "A4-Fitliner-Schaltbild zum parallelen Anschluss an ein Kartensystem", "title": "Schema B: bestehendes Kartensystem behalten", "caption": "Nur verwenden, wenn der Controller einen BUTTON-, EXIT-, REX- oder PUSH-Eingang für einen potentialfreien Kontakt besitzt.", "download": "A4-Schema öffnen oder drucken"}
+    "wiringDiagrams": [
+      {"title":"Schema A: eigenständiges Plug-&-Play-Schloss","caption":"Wenn das Fitliner-Netzteil das Türschloss direkt steuert."},
+      {"title":"Schema B: bestehendes Kartensystem behalten","caption":"Nur verwenden, wenn der Controller einen BUTTON-, EXIT-, REX- oder PUSH-Eingang für einen potentialfreien Kontakt besitzt."}
     ],
     "connectionTables": [
       {"heading": "Schema A — Fitliner-Modul mit Fitliner-Netzteil", "intro": "Zuerst diese fünf Modulleitungen anschließen. Gelb einzeln isolieren. Bei diesem geprüften Fitliner-Netzteil keine Brücke zwischen COM und GND setzen.", "columns": ["Modulleitung", "Netzteilklemme", "Funktion"], "rows": [["Schwarz", "GND", "Minus der Modulversorgung"], ["Rot", "+12V", "12-V-DC-Versorgung"], ["Blau", "GND", "Gemeinsamer Rückleiter für PUSH1"], ["Weiß", "PUSH1", "Öffnungsbefehl"], ["Gelb", "Nicht anschließen", "Ende einzeln isolieren"]]},
@@ -228,8 +212,6 @@
       {"question": "Darf der Studiobetreiber die Netzseite anschließen?", "answer": "Nur eine nach örtlichen Regeln qualifizierte Person darf Netzleitungen anschließen oder freilegen. Auch die Niederspannungsseite muss geschlossen montiert sein."}
     ],
     "sources": [
-      {"label": "Fitliner Standalone-Schaltbild (A4)", "url": "/images/guides/fitliner-plug-play-wiring-a4.png", "publisher": "Fitliner Product Team"},
-      {"label": "Fitliner Parallel-Schaltbild (A4)", "url": "/images/guides/fitliner-parallel-access-wiring-a4.png", "publisher": "Fitliner Product Team"},
       {"label": "Security Expert Controller Installation Guide — Schloss- und REX-Beispiele", "url": "https://iportal2.schneider-electric.com/Contents/docs/SP-C-IP%20SECURITY%20EXPERT%20SECURITY%20PURPOSE%20CONTROLLER%20%28IP_ONLY%29%20INSTALLATION%20GUIDE.PDF", "publisher": "Schneider Electric"}
     ],
     "relatedProduct": {"label": "Fitliner für Fitnessstudios ansehen", "href": "/de/gyms"}
@@ -245,9 +227,9 @@
     "modifiedAt": "2026-12-21",
     "takeaways": ["Utiliza solo el esquema correspondiente a la cerradura y al controlador reales.", "Fitliner utiliza 12 V CC; la red eléctrica y la seguridad de evacuación corresponden a un profesional cualificado.", "En paralelo, Fitliner imita un pulsador de salida sin tensión y las tarjetas siguen funcionando.", "Prueba la tarjeta, la app, el pulsador y el cierre automático con la puerta abierta."],
     "keywords": ["control de acceso gimnasio", "acceso gimnasio 24/7", "acceso móvil gimnasio", "apertura de puerta Bluetooth", "conexión cerradero eléctrico", "cableado electroimán puerta", "integración control de acceso RFID", "contacto seco", "entrada REX", "automatización gimnasio"],
-    "images": [
-      {"src": "/images/guides/fitliner-plug-play-wiring-a4.png", "alt": "Esquema A4 de Fitliner con módulo, fuente y dos tipos de cerradura", "title": "Esquema A: cerradura Plug & Play independiente", "caption": "Para una cerradura controlada directamente por la fuente Fitliner. La hoja está en eslovaco; la tabla inferior repite cada conexión en español.", "download": "Abrir o imprimir el esquema A4"},
-      {"src": "/images/guides/fitliner-parallel-access-wiring-a4.png", "alt": "Esquema A4 de Fitliner conectado en paralelo a un sistema de tarjetas", "title": "Esquema B: conservar el sistema de tarjetas", "caption": "Solo si el controlador dispone de una entrada BUTTON, EXIT, REX o PUSH para contacto seco.", "download": "Abrir o imprimir el esquema A4"}
+    "wiringDiagrams": [
+      {"title":"Esquema A: cerradura Plug & Play independiente","caption":"Para una cerradura controlada directamente por la fuente Fitliner."},
+      {"title":"Esquema B: conservar el sistema de tarjetas","caption":"Solo si el controlador dispone de una entrada BUTTON, EXIT, REX o PUSH para contacto seco."}
     ],
     "connectionTables": [
       {"heading": "Esquema A — módulo y fuente Fitliner", "intro": "Conecta primero estos cinco cables. Aísla el amarillo por separado. En esta fuente Fitliner comprobada no añadas un puente entre COM y GND.", "columns": ["Cable del módulo", "Borne de la fuente", "Función"], "rows": [["Negro", "GND", "Negativo de alimentación"], ["Rojo", "+12V", "Alimentación de 12 V CC"], ["Azul", "GND", "Retorno común de PUSH1"], ["Blanco", "PUSH1", "Orden de apertura"], ["Amarillo", "Sin conectar", "Aislar el extremo"]]},
@@ -269,8 +251,6 @@
       {"question": "¿Puede el propietario conectar 230 V?", "answer": "Solo una persona cualificada conforme a la normativa local debe conectar o exponer la red. La parte de baja tensión también debe quedar protegida."}
     ],
     "sources": [
-      {"label": "Esquema independiente Fitliner (A4)", "url": "/images/guides/fitliner-plug-play-wiring-a4.png", "publisher": "Fitliner Product Team"},
-      {"label": "Esquema paralelo Fitliner (A4)", "url": "/images/guides/fitliner-parallel-access-wiring-a4.png", "publisher": "Fitliner Product Team"},
       {"label": "Security Expert Controller Installation Guide — ejemplos de cerradura y REX", "url": "https://iportal2.schneider-electric.com/Contents/docs/SP-C-IP%20SECURITY%20EXPERT%20SECURITY%20PURPOSE%20CONTROLLER%20%28IP_ONLY%29%20INSTALLATION%20GUIDE.PDF", "publisher": "Schneider Electric"}
     ],
     "relatedProduct": {"label": "Ver Fitliner para gimnasios", "href": "/es/gyms"}
@@ -286,9 +266,9 @@
     "modifiedAt": "2026-12-21",
     "takeaways": ["Utiliser uniquement le schéma correspondant à la serrure et au contrôleur réels.", "Fitliner fonctionne en 12 V CC ; le secteur et la conformité de l’évacuation relèvent d’un professionnel qualifié.", "En parallèle, Fitliner simule un bouton de sortie à contact sec et les badges restent actifs.", "Tester le badge, l’app, le bouton et le reverrouillage avec la porte ouverte."],
     "keywords": ["contrôle accès salle de sport", "accès salle 24/7", "accès mobile fitness", "ouverture porte Bluetooth", "branchement gâche électrique", "câblage ventouse électromagnétique", "intégration contrôle accès RFID", "contact sec", "entrée REX", "automatisation salle de sport"],
-    "images": [
-      {"src": "/images/guides/fitliner-plug-play-wiring-a4.png", "alt": "Schéma A4 Fitliner avec module, alimentation et deux types de serrure", "title": "Schéma A : serrure Plug & Play autonome", "caption": "Quand l’alimentation Fitliner commande directement la serrure. La fiche est en slovaque ; le tableau ci-dessous reprend chaque raccordement en français.", "download": "Ouvrir ou imprimer le schéma A4"},
-      {"src": "/images/guides/fitliner-parallel-access-wiring-a4.png", "alt": "Schéma A4 Fitliner raccordé en parallèle à un système de cartes", "title": "Schéma B : conserver le système de badges", "caption": "Uniquement si le contrôleur propose une entrée BUTTON, EXIT, REX ou PUSH prévue pour un contact sec.", "download": "Ouvrir ou imprimer le schéma A4"}
+    "wiringDiagrams": [
+      {"title":"Schéma A : serrure Plug & Play autonome","caption":"Quand l’alimentation Fitliner commande directement la serrure."},
+      {"title":"Schéma B : conserver le système de badges","caption":"Uniquement si le contrôleur propose une entrée BUTTON, EXIT, REX ou PUSH prévue pour un contact sec."}
     ],
     "connectionTables": [
       {"heading": "Schéma A — module vers alimentation Fitliner", "intro": "Raccordez d’abord ces cinq fils. Isolez le jaune séparément. Sur cette alimentation Fitliner vérifiée, n’ajoutez pas de pont COM–GND.", "columns": ["Fil du module", "Borne", "Fonction"], "rows": [["Noir", "GND", "Retour d’alimentation"], ["Rouge", "+12V", "Alimentation 12 V CC"], ["Bleu", "GND", "Retour commun de PUSH1"], ["Blanc", "PUSH1", "Commande d’ouverture"], ["Jaune", "Non raccordé", "Isoler l’extrémité"]]},
@@ -310,8 +290,6 @@
       {"question": "Le propriétaire peut-il raccorder le 230 V ?", "answer": "Seule une personne qualifiée selon les règles locales doit intervenir sur le secteur. La basse tension doit également rester protégée dans un coffret."}
     ],
     "sources": [
-      {"label": "Schéma Fitliner autonome (A4)", "url": "/images/guides/fitliner-plug-play-wiring-a4.png", "publisher": "Fitliner Product Team"},
-      {"label": "Schéma Fitliner en parallèle (A4)", "url": "/images/guides/fitliner-parallel-access-wiring-a4.png", "publisher": "Fitliner Product Team"},
       {"label": "Security Expert Controller Installation Guide — exemples serrure et REX", "url": "https://iportal2.schneider-electric.com/Contents/docs/SP-C-IP%20SECURITY%20EXPERT%20SECURITY%20PURPOSE%20CONTROLLER%20%28IP_ONLY%29%20INSTALLATION%20GUIDE.PDF", "publisher": "Schneider Electric"}
     ],
     "relatedProduct": {"label": "Découvrir Fitliner pour les salles", "href": "/fr/gyms"}
@@ -327,9 +305,9 @@
     "modifiedAt": "2026-12-21",
     "takeaways": ["只使用与实际门锁和控制器匹配的接线图。", "Fitliner 使用 12V 直流；市电和逃生合规应由合格技术人员负责。", "并联改造时，Fitliner 相当于无源出门按钮，原刷卡系统继续工作。", "在门保持打开时测试刷卡、Fitliner 应用、出门按钮和自动复锁。"],
     "keywords": ["健身房门禁系统", "24小时健身房门禁", "手机开门", "蓝牙门禁", "电锁接线", "磁力锁接线", "RFID门禁集成", "干接点继电器", "出门按钮输入", "门禁系统改造", "智能健身房自动化"],
-    "images": [
-      {"src": "/images/guides/fitliner-plug-play-wiring-a4.png", "alt": "Fitliner 模块、电源及两种门锁接法的 A4 图", "title": "图 A：独立 Plug & Play 门锁", "caption": "适用于 Fitliner 电源直接控制门锁。打印图为斯洛伐克语；下方中文表格完整重复每个连接。", "download": "打开或打印 A4 接线图"},
-      {"src": "/images/guides/fitliner-parallel-access-wiring-a4.png", "alt": "Fitliner 与现有刷卡控制器并联的 A4 图", "title": "图 B：保留现有刷卡系统", "caption": "仅当控制器具有用于无源触点的 BUTTON、EXIT、REX 或 PUSH 输入时使用。", "download": "打开或打印 A4 接线图"}
+    "wiringDiagrams": [
+      {"title":"图 A：独立 Plug & Play 门锁","caption":"适用于 Fitliner 电源直接控制门锁。"},
+      {"title":"图 B：保留现有刷卡系统","caption":"仅当控制器具有用于无源触点的 BUTTON、EXIT、REX 或 PUSH 输入时使用。"}
     ],
     "connectionTables": [
       {"heading": "图 A — Fitliner 模块接 Fitliner 电源", "intro": "先连接以下五根线。黄色线单独绝缘。对于该已验证的 Fitliner 电源，不要在 COM 与 GND 之间加跳线。", "columns": ["模块线", "电源端子", "作用"], "rows": [["黑色", "GND", "模块电源负极"], ["红色", "+12V", "12V 直流供电"], ["蓝色", "GND", "PUSH1 公共回路"], ["白色", "PUSH1", "开门指令"], ["黄色", "不连接", "端头单独绝缘"]]},
@@ -351,8 +329,6 @@
       {"question": "健身房业主可以接 230V 吗？", "answer": "只有符合当地规定的合格人员才能操作市电。低压端子也必须封闭并确保逃生安全。"}
     ],
     "sources": [
-      {"label": "Fitliner 独立接线图（A4）", "url": "/images/guides/fitliner-plug-play-wiring-a4.png", "publisher": "Fitliner Product Team"},
-      {"label": "Fitliner 并联接线图（A4）", "url": "/images/guides/fitliner-parallel-access-wiring-a4.png", "publisher": "Fitliner Product Team"},
       {"label": "Security Expert Controller Installation Guide — 门锁与 REX 示例", "url": "https://iportal2.schneider-electric.com/Contents/docs/SP-C-IP%20SECURITY%20EXPERT%20SECURITY%20PURPOSE%20CONTROLLER%20%28IP_ONLY%29%20INSTALLATION%20GUIDE.PDF", "publisher": "Schneider Electric"}
     ],
     "relatedProduct": {"label": "了解面向健身房的 Fitliner", "href": "/zh-Hans/gyms"}
@@ -368,9 +344,9 @@
     "modifiedAt": "2026-12-21",
     "takeaways": ["Użyj wyłącznie schematu zgodnego z rzeczywistym zamkiem i kontrolerem.", "Fitliner pracuje na 12 V DC; sieć i bezpieczeństwo ewakuacji należą do wykwalifikowanego instalatora.", "W połączeniu równoległym Fitliner działa jak beznapięciowy przycisk wyjścia, a karty nadal funkcjonują.", "Przy otwartych drzwiach przetestuj kartę, aplikację, przycisk i ponowne zamknięcie."],
     "keywords": ["system kontroli dostępu siłownia", "siłownia 24/7 wejście", "otwieranie siłowni telefonem", "dostęp Bluetooth", "podłączenie elektrozaczepu", "podłączenie zwory elektromagnetycznej", "integracja RFID", "styk beznapięciowy", "wejście REX", "automatyzacja siłowni"],
-    "images": [
-      {"src": "/images/guides/fitliner-plug-play-wiring-a4.png", "alt": "Schemat A4 Fitliner z modułem, zasilaczem i dwoma typami zamka", "title": "Schemat A: samodzielny zamek Plug & Play", "caption": "Gdy zasilacz Fitliner steruje zamkiem bezpośrednio. Arkusz jest po słowacku; tabela poniżej powtarza wszystkie połączenia po polsku.", "download": "Otwórz lub wydrukuj schemat A4"},
-      {"src": "/images/guides/fitliner-parallel-access-wiring-a4.png", "alt": "Schemat A4 równoległego podłączenia Fitliner do systemu kart", "title": "Schemat B: zachowaj system kart", "caption": "Tylko gdy kontroler ma wejście BUTTON, EXIT, REX lub PUSH dla styku beznapięciowego.", "download": "Otwórz lub wydrukuj schemat A4"}
+    "wiringDiagrams": [
+      {"title":"Schemat A: samodzielny zamek Plug & Play","caption":"Gdy zasilacz Fitliner steruje zamkiem bezpośrednio."},
+      {"title":"Schemat B: zachowaj system kart","caption":"Tylko gdy kontroler ma wejście BUTTON, EXIT, REX lub PUSH dla styku beznapięciowego."}
     ],
     "connectionTables": [
       {"heading": "Schemat A — moduł do zasilacza Fitliner", "intro": "Najpierw podłącz pięć przewodów. Żółty zaizoluj osobno. W tym sprawdzonym zasilaczu Fitliner nie dodawaj mostka COM–GND.", "columns": ["Przewód", "Zacisk", "Funkcja"], "rows": [["Czarny", "GND", "Minus zasilania modułu"], ["Czerwony", "+12V", "Zasilanie 12 V DC"], ["Niebieski", "GND", "Wspólny powrót PUSH1"], ["Biały", "PUSH1", "Polecenie otwarcia"], ["Żółty", "Nie podłączać", "Zaizolować końcówkę"]]},
@@ -392,8 +368,6 @@
       {"question": "Czy właściciel może podłączyć 230 V?", "answer": "Tylko osoba z wymaganymi lokalnie kwalifikacjami może pracować przy sieci. Także część niskonapięciowa musi być osłonięta."}
     ],
     "sources": [
-      {"label": "Samodzielny schemat Fitliner (A4)", "url": "/images/guides/fitliner-plug-play-wiring-a4.png", "publisher": "Fitliner Product Team"},
-      {"label": "Równoległy schemat Fitliner (A4)", "url": "/images/guides/fitliner-parallel-access-wiring-a4.png", "publisher": "Fitliner Product Team"},
       {"label": "Security Expert Controller Installation Guide — przykłady zamka i REX", "url": "https://iportal2.schneider-electric.com/Contents/docs/SP-C-IP%20SECURITY%20EXPERT%20SECURITY%20PURPOSE%20CONTROLLER%20%28IP_ONLY%29%20INSTALLATION%20GUIDE.PDF", "publisher": "Schneider Electric"}
     ],
     "relatedProduct": {"label": "Zobacz Fitliner dla siłowni", "href": "/pl/gyms"}
@@ -409,9 +383,9 @@
     "modifiedAt": "2026-12-21",
     "takeaways": ["Csak a valós zárhoz és vezérlőhöz illő rajzot használd.", "A Fitliner 12 V DC-t használ; a hálózati oldal és a menekülési megfelelőség szakember feladata.", "Párhuzamos bekötésnél a Fitliner feszültségmentes kilépőgombként működik, a kártyák megmaradnak.", "Nyitott ajtónál teszteld a kártyát, appot, gombot és visszazárást."],
     "keywords": ["edzőterem beléptető rendszer", "24/7 edzőterem belépés", "mobilos ajtónyitás", "Bluetooth beléptetés", "elektromos zár bekötés", "mágneszár bekötés", "RFID integráció", "száraz kontakt", "REX bemenet", "okos edzőterem automatizálás"],
-    "images": [
-      {"src": "/images/guides/fitliner-plug-play-wiring-a4.png", "alt": "A4 Fitliner rajz modullal, táppal és két zártípussal", "title": "A rajz: önálló Plug & Play zár", "caption": "Ha a Fitliner táp közvetlenül vezérli a zárat. A nyomtatvány szlovák; az alábbi táblázat magyarul megismétel minden csatlakozást.", "download": "A4 rajz megnyitása vagy nyomtatása"},
-      {"src": "/images/guides/fitliner-parallel-access-wiring-a4.png", "alt": "A4 Fitliner rajz meglévő kártyás vezérlővel párhuzamosan", "title": "B rajz: a meglévő kártyás rendszer megtartása", "caption": "Csak BUTTON, EXIT, REX vagy PUSH szárazkontakt-bemenettel rendelkező vezérlőnél.", "download": "A4 rajz megnyitása vagy nyomtatása"}
+    "wiringDiagrams": [
+      {"title":"A rajz: önálló Plug & Play zár","caption":"Ha a Fitliner táp közvetlenül vezérli a zárat."},
+      {"title":"B rajz: a meglévő kártyás rendszer megtartása","caption":"Csak BUTTON, EXIT, REX vagy PUSH szárazkontakt-bemenettel rendelkező vezérlőnél."}
     ],
     "connectionTables": [
       {"heading": "A rajz — Fitliner modul a Fitliner táphoz", "intro": "Először ezt az öt vezetéket kösd be. A sárgát külön szigeteld. Ennél az ellenőrzött Fitliner tápegységnél ne tegyél COM–GND átkötést.", "columns": ["Modulvezeték", "Tápkapocs", "Funkció"], "rows": [["Fekete", "GND", "Modultáp negatív"], ["Piros", "+12V", "12 V DC táp"], ["Kék", "GND", "PUSH1 közös visszatérés"], ["Fehér", "PUSH1", "Nyitási parancs"], ["Sárga", "Nincs bekötve", "Véget külön szigetelni"]]},
@@ -433,8 +407,6 @@
       {"question": "A tulajdonos bekötheti a 230 V-ot?", "answer": "Csak helyi szabályok szerint képzett személy dolgozhat hálózati feszültségen. A kisfeszültségű részt is burkolni kell."}
     ],
     "sources": [
-      {"label": "Fitliner önálló bekötési rajz (A4)", "url": "/images/guides/fitliner-plug-play-wiring-a4.png", "publisher": "Fitliner Product Team"},
-      {"label": "Fitliner párhuzamos bekötési rajz (A4)", "url": "/images/guides/fitliner-parallel-access-wiring-a4.png", "publisher": "Fitliner Product Team"},
       {"label": "Security Expert Controller Installation Guide — zár és REX példák", "url": "https://iportal2.schneider-electric.com/Contents/docs/SP-C-IP%20SECURITY%20EXPERT%20SECURITY%20PURPOSE%20CONTROLLER%20%28IP_ONLY%29%20INSTALLATION%20GUIDE.PDF", "publisher": "Schneider Electric"}
     ],
     "relatedProduct": {"label": "Fitliner edzőtermeknek", "href": "/en/gyms"}

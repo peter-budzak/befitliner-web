@@ -1,0 +1,86 @@
+.wiring-diagrams { margin-top: 2rem; display: grid; gap: 1.5rem; }
+.wiring-toolbar { display: flex; justify-content: flex-end; }
+.wiring-print-button { border: 1px solid #a78bfa; color: #e4d8ff; border-radius: 12px; padding: 10px 16px; font-size: .9rem; font-weight: 650; cursor: pointer; }
+.wiring-print-button:hover { background: #30234a; }
+.wiring-print-button:focus-visible { outline: 2px solid #a78bfa; outline-offset: 4px; }
+.wiring-sheet { background: #f7f6fb; color: #232133; border: 1px solid #d6d3e2; border-radius: 22px; overflow: hidden; padding: clamp(14px, 3vw, 28px); display: grid; gap: 14px; scroll-margin-top: 20px; }
+.wiring-sheet-header { background: #181522; color: #fff; padding: 20px; margin: calc(clamp(14px, 3vw, 28px) * -1); margin-bottom: 0; }
+.wiring-brand { display: block; font-size: 13px; letter-spacing: .36em; font-weight: 800; color: #c4b5fd; }
+.wiring-sheet h2 { font-size: clamp(20px, 3vw, 29px); line-height: 1.2; margin: 8px 0; font-weight: 780; }
+.wiring-sheet h3 { font-size: 17px; font-weight: 750; line-height: 1.35; }
+.wiring-sheet h4 { font-size: 16px; font-weight: 750; line-height: 1.3; }
+.wiring-sheet p { font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+.wiring-sheet-header p { color: #e5dfef; }
+.wiring-safety { border: 1px solid #d99b9e; border-radius: 12px; background: #fff0ef; color: #852d36; padding: 12px; }
+.wiring-safety strong { font-size: 15px; }
+.wiring-safety p { margin-top: 4px; }
+.wiring-group { border: 1px solid #d7d4e3; border-radius: 12px; background: #fff; overflow: hidden; }
+.wiring-group-head { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; background: #e9e5f2; padding: 10px 12px; font-size: 13px; font-weight: 750; }
+.wiring-group-head span:last-child { text-align: right; }
+.wiring-rows { list-style: none; margin: 0; padding: 7px 10px; }
+.wiring-wire-row { display: grid; align-items: center; grid-template-columns: minmax(0, 1fr) minmax(20px, .7fr) minmax(0, 1.3fr); gap: 5px; padding: 6px 0; font-size: 13px; }
+.wiring-lead-label { font-weight: 650; overflow-wrap: anywhere; }
+.wiring-line { height: 7px; width: 100%; border-radius: 4px; border: 1px solid #0003; position: relative; }
+.wiring-line-black { background: #21212b; }
+.wiring-line-red { background: #d82c43; }
+.wiring-line-blue { background: #2868cd; }
+.wiring-line-white { background: #fff; border: 2px solid #8e939f; }
+.wiring-line-yellow { background: #eab42c; }
+.wiring-line-unused { width: 70%; }
+.wiring-line-unused::after { content: ''; position: absolute; right: -3px; top: -4px; width: 12px; height: 13px; border-radius: 3px; background: #33313a; border: 1px solid #17151e; }
+.wiring-terminal { display: inline-flex; min-height: 33px; align-items: center; justify-content: center; background: #286a42; border: 1px solid #1c4d2e; color: #fff; border-radius: 5px; padding: 4px 6px; font-size: 12px; font-weight: 750; text-align: center; overflow-wrap: anywhere; }
+.wiring-insulated { border: 1px solid #dcb650; background: #fff5cd; color: #634710; font-size: 12px; font-weight: 750; text-align: center; padding: 6px; border-radius: 5px; overflow-wrap: anywhere; }
+.wiring-terminal-strip { background: #e4e6eb; border: 1px solid #b5b8c2; border-radius: 10px; padding: 10px; }
+.wiring-terminal-strip p { font-weight: 750; margin-bottom: 6px; }
+.wiring-terminal-list { display: grid; grid-template-columns: repeat(8, minmax(0,1fr)); gap: 4px; }
+.wiring-terminal-list .wiring-terminal { font-size: 10px; min-height: 29px; padding: 3px 1px; }
+.wiring-lock-options { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+.wiring-lock-option { display: grid; align-content: start; border: 1px solid #c9c4d9; border-radius: 12px; background: #fff; padding: 12px; }
+.wiring-lock-option h4 { min-height: 42px; }
+.wiring-lock-terminals, .wiring-lock-leads, .wiring-lock-polarity { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; text-align: center; }
+.wiring-lock-leads { height: 26px; }
+.wiring-lock-leads span { width: 6px; height: 100%; margin: auto; background: #d82c43; }
+.wiring-lock-leads span+span { background: #21212b; }
+.wiring-lock-picture { margin: 0 auto; width: 100%; height: 38px; border: 1px solid #687483; border-radius: 5px; background: #a7b3bf; position: relative; }
+.wiring-strike { border-top: 9px solid #30699d; }
+.wiring-strike span { position: absolute; width: 38%; height: 11px; top: 8px; left: 31%; border-radius: 3px; background: #6b7787; }
+.wiring-magnet { height: 30px; border-bottom: 9px solid #657385; }
+.wiring-magnet i { position: absolute; height: 5px; left: 5%; right: 5%; bottom: -16px; background: #828e9e; border-radius: 2px; }
+.wiring-lock-polarity { font-size: 14px; font-weight: 750; padding-top: 12px; }
+.wiring-lock-polarity span:first-child { color: #a32637; }
+.wiring-lock-option p { margin-top: 10px; }
+.wiring-note { color: #373347; }
+.wiring-test { background: #ebe5fd; border-radius: 9px; padding: 10px; color: #453073; font-weight: 650; }
+@media (max-width: 460px) {
+  .wiring-terminal-list { grid-template-columns: repeat(4, minmax(0,1fr)); }
+  .wiring-lock-options { grid-template-columns: 1fr; }
+  .wiring-lock-option h4 { min-height: 0; margin-bottom: 8px; }
+}
+@media print {
+  body:has(.wiring-diagrams) { background: white !important; color: black !important; }
+  .wiring-guide-page { background: white !important; min-height: 0 !important; }
+  .wiring-guide-content { max-width: none !important; padding: 0 !important; }
+  .wiring-guide-content > :not(article), .wiring-guide-content > article > :not(.wiring-diagrams), .wiring-toolbar { display: none !important; }
+  .wiring-guide-content > article { margin: 0 !important; }
+  .wiring-diagrams { display: block; margin: 0; }
+  .wiring-sheet { page: wiring; print-color-adjust: exact; -webkit-print-color-adjust: exact; border: 0; border-radius: 0; padding: 0; gap: 8px; break-inside: avoid; background: white; }
+  .wiring-sheet + .wiring-sheet { break-before: page; }
+  .wiring-sheet-header { margin: 0; padding: 12px; border-radius: 8px; }
+  .wiring-sheet h2 { font-size: 19px; }
+  .wiring-sheet h3 { font-size: 14px; }
+  .wiring-sheet h4 { font-size: 13px; }
+  .wiring-sheet p, .wiring-wire-row { font-size: 11px; line-height: 1.35; }
+  .wiring-safety { padding: 7px; }
+  .wiring-safety strong { font-size: 12px; }
+  .wiring-group-head { padding: 5px 8px; font-size: 11px; }
+  .wiring-rows { padding: 3px 7px; }
+  .wiring-wire-row { padding: 3px 0; }
+  .wiring-terminal { min-height: 24px; font-size: 10px; }
+  .wiring-terminal-list { grid-template-columns: repeat(8, minmax(0,1fr)); }
+  .wiring-lock-options { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .wiring-lock-option { padding: 7px; }
+  .wiring-lock-option h4 { min-height: 24px; }
+  .wiring-lock-leads { height: 16px; }
+  .wiring-test { padding: 6px; }
+  @page wiring { size: A4 portrait; margin: 10mm; }
+}

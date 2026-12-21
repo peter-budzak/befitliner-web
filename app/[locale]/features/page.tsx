@@ -11,6 +11,7 @@ import { FEATURE_LOCALES, featureCopy, isFeatureLocale } from "@/lib/features";
 import { PARTNER_LANGUAGE_NAMES } from "@/lib/partners/locales";
 import "./features.css";
 import {guideLabels, GUIDES, type GuideSlug} from "@/lib/guides";
+import {wiringCopy, wiringGuidePath} from "@/lib/wiring-copy";
 
 type Props = { params: Promise<{ locale: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -234,6 +235,7 @@ export default async function Features({ params }: Props) {
         </section>
         <footer className="features-footer">
           <span>© {new Date().getFullYear()} Fitliner</span>
+          <Link href={wiringGuidePath(locale)}>{wiringCopy[locale].footer}</Link>
           <Link href={`/${homeLocale}`}>
             {t.home}
             {homeLocale !== locale ? " (EN)" : ""} ↗
