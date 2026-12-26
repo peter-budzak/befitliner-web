@@ -66,6 +66,7 @@ export type Guide = {
     columns: string[];
     rows: string[][];
     conclusion: string;
+    download?: {label: string; instructions: string};
   };
   relatedProduct: {label: string; href: string};
 };

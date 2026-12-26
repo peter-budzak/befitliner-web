@@ -96,6 +96,19 @@ for (const locale of locales) {
       }
       assert.ok(hub.body.includes(`href="${featureTarget}"`), path + " hub example link");
       assert.ok(page.body.includes(`"dateModified":"${copy[locale][slug].modifiedAt}"`), path + " updated Article");
+      if (example.download) {
+        assert.ok(rendered.includes(`href="${path}/template.csv"`), path + " accessible download");
+        const response = await fetch(base + path + "/template.csv");
+        assert.equal(response.status, 200);
+        assert.match(response.headers.get("content-type") ?? "", /^text\/csv/i);
+        assert.equal(response.headers.get("content-disposition"), `attachment; filename="${slug}-${locale}.csv"`);
+        assert.equal(response.headers.get("x-robots-tag"), "noindex");
+        const contents = Buffer.from(await response.arrayBuffer()).toString("utf8");
+        const expected = [example.columns, ...example.rows].map(row =>
+          row.map(cell => '"' + cell.replaceAll('"', '""') + '"').join(";")
+        );
+        assert.equal(contents, "\uFEFF" + expected.join("\r\n"), path + " download matches the visible table");
+      }
     }
     assert.ok(
       page.body.includes("2026-12-08"),
@@ -143,6 +156,9 @@ for (const locale of ["en", "sk"]) {
   );
 }
 const unavailable = await get("/pl/guides/health-report-timeline");
+for (const path of ["/en/guides/workout-diary/template.csv", "/sk/guides/food-diary/template.csv", "/xx/guides/workout-diary/template.csv"]) {
+  assert.equal((await get(path)).response.status, 404, path + " unsupported template");
+}
 assert.equal(
   unavailable.response.status,
   404,
