@@ -7,6 +7,7 @@ const ts = require("typescript"),
   { renderToStaticMarkup } = require("react-dom/server");
 process.env.NEXT_PUBLIC_SUPABASE_URL = "https://example.invalid";
 let site, stats;
+let promotion = { title: "Promotion", description: "Hello" };
 const gym = {
   id: "abc",
   slug: "test",
@@ -30,7 +31,7 @@ const deps = {
           data:
             key === "get_public_gym_by_slug" ? [gym] : key === "get_gym_site"
               ? site
-              : [{ title: "Promotion", description: "Hello" }],
+              : [promotion],
         };
       },
     },
@@ -207,6 +208,47 @@ async function main() {
   );
   site.content.hidden = ["coaches"];
   assert.ok(!(await render("en")).includes("jan-test"));
+  const iphonePage = load(base + "/iphone/page").default;
+  const passesPage = load(base + "/permanentky/page").default;
+  site.content.iphoneEntryNotice = true;
+  const initialProps = { params: Promise.resolve({ slug: gym.slug, locale: "sk" }) };
+  assert.doesNotMatch(await render("sk"), /\/iphone|TTLock/);
+  await assert.rejects(iphonePage(initialProps), /NEXT_HTTP_ERROR_FALLBACK;404/);
+  gym.slug = "skfitko";
+  gym.id = "9e4c8eef-8b12-456d-a9aa-244d3b998690";
+  site.content.manual = [{name: "Ročné členstvo", amount: "350", currency: "EUR",
+    badge: "10 + 2 mesiace zdarma",
+    description: "29,17 € mesačne. Za 12 mesiacov ušetríš 70 € oproti mesačnému členstvu."}];
+  promotion = {title: "9+3mesiace zadarmo", description: "Kup si do konca mesiaca Ročnú permanentku len za 315€"};
+  for (const locale of Object.keys(messages)) {
+    const props = {params: Promise.resolve({slug: gym.slug, locale})};
+    const home = renderToStaticMarkup(await Page(props));
+    const checkout = renderToStaticMarkup(await passesPage(props));
+    const guide = renderToStaticMarkup(await iphonePage(props));
+    const href = `href="/g/skfitko/${locale}/iphone"`;
+    assert.equal(home.split(href).length - 1, 2);
+    for (const page of [home, checkout]) {
+      assert.ok(page.includes(href));
+      assert.match(page, /play\.google\.com\/store\/apps\/details\?id=com\.fitliner\.app/);
+      assert.doesNotMatch(page, /TTLock|id6760855966|gym-download\.svg|315€/);
+    }
+    assert.match(guide, /apps\.apple\.com\/sk\/app\/ttlock\/id1033046018/);
+    assert.match(guide, /href="tel:\+421944629969"/);
+    assert.match(home, /"price":350/);
+    if (locale !== "sk") assert.doesNotMatch(home, /mesiace zdarma|29,17 € mesačne/);
+    await assert.rejects(load(base + "/akcia/page").default(props),
+      error => error.digest?.includes(`/${locale}#prices;`));
+  }
+  const skProps = {params: Promise.resolve({slug: gym.slug, locale: "sk"})};
+  site.content.iphoneEntryNotice = false;
+  const restored = renderToStaticMarkup(await Page(skProps));
+  assert.match(restored, /gym-download\.svg/);
+  assert.match(restored, /"price":350/);
+  for (const page of [restored, renderToStaticMarkup(await passesPage(skProps))]) {
+    assert.match(page, /id6760855966/);
+    assert.doesNotMatch(page, /\/iphone|TTLock/);
+  }
+  await assert.rejects(iphonePage(skProps), error => error.digest?.includes("id6760855966"));
   const start = performance.now();
   for (let i = 0; i < 10000; i++) {
     const m = model(site, String(i), "en");

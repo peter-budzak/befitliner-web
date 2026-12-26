@@ -1,10 +1,11 @@
 import { media, obj, shareImage } from "../site";
+import { isOldAnnualOffer } from "../skfitko";
 import { checkout, translator } from "../translations";
 import { cache } from "react";
 import { createHash } from "node:crypto";
 import type { Metadata } from "next";
 import { gymRequest } from "@/lib/gym-request";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 
 export const dynamic = "force-dynamic";
@@ -19,6 +20,10 @@ const load = cache(async (slug: string, locale: string) => {
   if (!gym) notFound();
   if (error) throw new Error("Promotion unavailable");
   const raw = data?.[0];
+  if (isOldAnnualOffer(gym.slug, raw)) {
+    const { origin } = await gymRequest(gym.slug);
+    redirect(origin + "/" + checkout(locale).lang + "#prices");
+  }
   const tr = translator(gym.id, locale);
   const promotion = raw && {...raw, title: tr.offer(raw.title), description: tr.offer(raw.description), link_label: tr.offer(raw.link_label)};
   return { gym, promotion };
