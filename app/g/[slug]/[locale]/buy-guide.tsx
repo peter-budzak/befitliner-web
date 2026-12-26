@@ -12,7 +12,7 @@ const steps = {
   "zh-Hans": ["下载 Fitliner 应用", "在应用中搜索", "首次付款前，请致电申请会员资格审核。", "支付入场费", "付款后即可进入"],
 };
 
-export default function BuyGuide({ label, close, locale, gym, photo, plan, price, approvalPhone }: {
+export default function BuyGuide({ label, close, locale, gym, photo, plan, price, approvalPhone, iphoneHref }: {
   label: string;
   close: string;
   locale: keyof typeof steps;
@@ -21,6 +21,7 @@ export default function BuyGuide({ label, close, locale, gym, photo, plan, price
   plan: string;
   price: string;
   approvalPhone?: string;
+  iphoneHref?: string;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const heading = useId();
@@ -46,7 +47,7 @@ export default function BuyGuide({ label, close, locale, gym, photo, plan, price
             <li>
               <b>{download}</b>
               <div className="passStores">
-                <a href="https://apps.apple.com/app/id6760855966" target="_blank" rel="noopener noreferrer">
+                <a href={iphoneHref ?? "https://apps.apple.com/app/id6760855966"} target="_blank" rel="noopener noreferrer">
                   <Image unoptimized src="/badge/appstore.png" width={24} height={26} alt="" />
                   App Store
                 </a>

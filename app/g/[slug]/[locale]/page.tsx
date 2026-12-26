@@ -7,6 +7,7 @@ import { unstable_cache } from "next/cache";
 const previewCache: typeof unstable_cache =
   process.env.NODE_ENV === "development" ? (fn) => fn : unstable_cache;
 import BuyGuide from "./buy-guide";
+import { iphoneEntryHref, isOldAnnualOffer } from "./skfitko";
 import Gallery from "./gallery";
 import { model, shareImage, media, https, list, obj, str, sections } from "./site";
 import "./site.css";
@@ -483,6 +484,7 @@ export async function generateMetadata({
 
   return {
     title: { absolute: title },
+    ...(iphoneEntryHref(gym.slug, locale, m.c) ? { itunes: null } : {}),
     description,
     alternates: {
       canonical: url,
@@ -552,7 +554,8 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
   const tiktokUrl = cleanUrl(gym.tiktok);
   const tr = translator(gym.id, locale);
   const rawOffer = promotions?.[0];
-  const promotion = rawOffer && {
+  const iphoneHref = iphoneEntryHref(gym.slug, locale, c);
+  const promotion = rawOffer && !isOldAnnualOffer(gym.slug, rawOffer) && {
     title: tr.offer(rawOffer.title),
     description: tr.offer(rawOffer.description),
   };
@@ -846,6 +849,7 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
                 plan={p.name}
                 price={p.price}
                 approvalPhone={gym.slug === "skfitko" ? phone : undefined}
+                iphoneHref={iphoneHref}
               />
             ) : (
               <a
@@ -894,7 +898,7 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
         />
         <div className="stores">
           {[
-            "https://apps.apple.com/sk/app/fitliner/id6760855966",
+            iphoneHref ?? "https://apps.apple.com/sk/app/fitliner/id6760855966",
             "https://play.google.com/store/apps/details?id=com.fitliner.app",
           ].map((href, i) => (
             <a key={href} href={href} className="outline">
@@ -907,14 +911,14 @@ export default async function PublicGymLocalePage({ params }: PageProps) {
               {i ? "Google Play" : "App Store"}
             </a>
           ))}
-          <Image
+          {!iphoneHref && <Image
             unoptimized
             className="qr"
             src="/gym-download.svg"
             alt={t[14]}
             width={104}
             height={104}
-          />
+          />}
         </div>
       </div>
     ),
