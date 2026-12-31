@@ -10,6 +10,7 @@ import {GUIDE_LOCALES, guideLanguages, guidesForLocale} from '@/lib/guides';
 import {absoluteUrl, LOCALES, localizedAlternates} from '@/lib/seo';
 
 const LAST_PRODUCT_UPDATE = new Date('2026-07-28T00:00:00Z');
+const GYM_GUIDE_LINKS_UPDATED = new Date('2026-12-31T00:00:00Z');
 
 export const dynamic = 'force-dynamic';
 
@@ -52,7 +53,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: absoluteUrl(`/${locale}/gyms`),
-      lastModified: new Date('2026-12-10T00:00:00Z'),
+      lastModified: locale === 'en' || locale === 'sk' ? new Date('2026-12-10') : GYM_GUIDE_LINKS_UPDATED,
       changeFrequency: 'monthly' as const,
       priority: 0.85,
       alternates: {languages: localizedAlternates('gyms')}
@@ -77,9 +78,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }, ...articles];
   });
 
-  return [...FEATURE_LOCALES.map(locale=>({url:absoluteUrl(`/${locale}/features`),lastModified:new Date('2026-12-15T00:00:00Z'),changeFrequency:'monthly' as const,priority:0.85,alternates:{languages:featureAlternates()},images:[socialImage("features",locale)]})), ...PARTNER_LOCALES.map(locale=>({url:absoluteUrl(`/${locale}/partners`),lastModified:new Date('2026-11-01T00:00:00Z'),changeFrequency:'monthly' as const,priority:0.8,alternates:{languages:partnerAlternates()},images:[socialImage("partners",locale)]})), ...productPages, {
+  const features = FEATURE_LOCALES.map(locale => ({
+    url: absoluteUrl(`/${locale}/features`),
+    lastModified: GYM_GUIDE_LINKS_UPDATED,
+    changeFrequency: 'monthly' as const,
+    priority: 0.85,
+    alternates: {languages: featureAlternates()},
+    images: [socialImage("features", locale)],
+  }));
+  return [...features, ...PARTNER_LOCALES.map(locale=>({url:absoluteUrl(`/${locale}/partners`),lastModified:new Date('2026-11-01T00:00:00Z'),changeFrequency:'monthly' as const,priority:0.8,alternates:{languages:partnerAlternates()},images:[socialImage("partners",locale)]})), ...productPages, {
     url: absoluteUrl('/pl/gyms'),
-    lastModified: new Date('2026-12-10T00:00:00Z'),
+    lastModified: GYM_GUIDE_LINKS_UPDATED,
     changeFrequency: 'monthly',
     priority: 0.85,
     alternates: {languages: localizedAlternates('gyms')}

@@ -1,0 +1,1093 @@
+{
+  "en": {
+    "phone-gym-access": {
+      "slug": "phone-gym-access",
+      "eyebrow": "Gym access guide",
+      "title": "How to enter the gym with your phone and fix access problems",
+      "description": "Check your pass, phone permissions and gym entrance. Find out what to do when a mobile key is missing or the door stays locked.",
+      "intro": "To enter a participating gym with Fitliner, sign in with the account linked to your pass, select the gym and check that your pass covers this entrance and time. At the door, follow the gym’s instructions and allow nearby device access if prompted.",
+      "readingTime": "4 min read",
+      "takeaways": [
+        "If your key is missing, check the account and the start date of the pass before buying another one.",
+        "If the key is visible but the door stays locked, check the entrance and Bluetooth permissions where required.",
+        "If entry still fails, tell the gym which door you tried, the time and the exact message. Keep your login link private."
+      ],
+      "publishedAt": "2026-07-28",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "Why is my mobile key missing?",
+          "paragraphs": [
+            "A paid receipt and an active pass can have different dates. A pass bought on Friday may start on Monday. Check the location, start date, expiry and any time restrictions. If they match, ask staff to check which account holds the pass."
+          ]
+        },
+        {
+          "heading": "What if my phone is offline or out of battery?",
+          "paragraphs": [
+            "Offline entry depends on the equipment and the gym’s configuration. Check the backup arrangements before an unstaffed visit. If your phone dies, use the contact posted at the entrance so staff can verify your pass and explain the alternative."
+          ]
+        },
+        {
+          "heading": "The five parts of a mobile gym entry",
+          "paragraphs": [
+            "A reliable entry flow connects the member account, an active membership or pass, the app session, a supported access provider and the physical door. When the member requests entry, the system checks the entitlement and sends the minimum technical instruction needed to the configured lock."
+          ],
+          "bullets": [
+            "Identity: the app must know which verified account is requesting entry.",
+            "Entitlement: the membership, pass, gym and validity period must match.",
+            "Device communication: Bluetooth, nearby-device access or an internet request reaches the supported controller.",
+            "Physical action: the lock or access controller decides whether the door can release.",
+            "Audit event: time, gym, lock, result and relevant error information are recorded for support and security."
+          ]
+        },
+        {
+          "heading": "What the phone permission does",
+          "paragraphs": [
+            "Modern operating systems may describe Bluetooth or nearby-device permission as sensitive. Its purpose in this flow is to communicate with supported door hardware. A well-designed gym-access app does not need continuous precise GPS tracking merely to unlock a nearby door.",
+            "Members should still read the permission prompt and can change permissions in device settings. Turning the permission off may prevent mobile entry from working."
+          ]
+        },
+        {
+          "heading": "Security responsibilities are shared",
+          "paragraphs": [
+            "The platform should protect sessions, limit service credentials and prevent one member from using another member’s entitlement. Members should protect their email, login links and unlocked phone and must not lend a personal e-key. The gym controls the building, lock installation, emergency exits, staff procedures and who should have access.",
+            "No access technology removes the need for physical security. A phone key is one control within a larger system."
+          ]
+        },
+        {
+          "heading": "Plan for the failure before installation",
+          "paragraphs": [
+            "Phones run out of battery, mobile data drops, Bluetooth can be disabled, cloud providers can have an incident and a lock battery or controller can fail. A gym should document who members contact, how staff verify an active membership and which lawful alternative entry method is available.",
+            "Never force a door or bypass a lock. If an exit or another safety system is affected, follow the gym’s emergency procedure and local emergency guidance rather than waiting for an app response."
+          ],
+          "bullets": [
+            "Display a support route at the entrance.",
+            "Test the fallback regularly, including outside staffed hours.",
+            "Keep lock ownership and emergency procedures with the gym.",
+            "Retain technical logs only for a defined support, security and legal period."
+          ]
+        },
+        {
+          "heading": "How Fitliner approaches the flow",
+          "paragraphs": [
+            "Fitliner can connect a verified account and valid gym entitlement to supported smart-lock access. Technical unlock events help diagnose a failed attempt and protect against misuse. The app can also show traffic estimates based on available access activity.",
+            "Traffic estimates can omit people, include delayed events or differ from actual occupancy. They are useful for choosing a quieter training time, not for fire-code or safety-critical capacity decisions."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Explore gym entry in Fitliner",
+        "href": "/en/features#feature-gyms"
+      }
+    },
+    "gym-management-software-checklist": {
+      "slug": "gym-management-software-checklist",
+      "eyebrow": "Guide for gym owners",
+      "title": "How to choose and set up gym management software",
+      "description": "What do you need to start using gym software? Compare two providers, test memberships, payments and door access, and calculate the first year’s cost.",
+      "intro": "To start using gym software, prepare your membership plans, prices, opening hours and staff roles. If you are switching systems, bring a sample member export with expiry dates and remaining visits. For online sales, confirm who handles payments. For automated entry, check your door controller with the installer.",
+      "readingTime": "5 min read",
+      "example": {
+        "heading": "What is needed to start using gym software?",
+        "intro": "Ask each provider to run the same tests with a fictional member. Record the results in the two supplier columns of the downloadable worksheet.",
+        "caption": "Five checks for a gym software demo",
+        "columns": [
+          "Area",
+          "Prepare",
+          "Ask the provider to show"
+        ],
+        "rows": [
+          [
+            "Memberships",
+            "A ten-visit pass with four visits left",
+            "One visit reduces the balance to three. The expiry date stays the same."
+          ],
+          [
+            "Payments",
+            "A failed renewal",
+            "The failed payment is visible and staff can explain the access status."
+          ],
+          [
+            "Access",
+            "One entrance and its opening hours",
+            "An expired pass is declined and the reason is recorded."
+          ],
+          [
+            "Staff",
+            "A reception account",
+            "Reception can verify a pass without changing prices."
+          ],
+          [
+            "Migration",
+            "A sample export with a duplicate",
+            "The duplicate is flagged and the remaining visits can be exported."
+          ]
+        ],
+        "conclusion": "Compare the final records. If both systems show three visits but only one preserves the expiry date, ask how the other will handle existing passes before you switch."
+      },
+      "comparison": {
+        "label": "Download the supplier comparison sheet (CSV)",
+        "columns": [
+          "Provider A",
+          "Provider B"
+        ]
+      },
+      "takeaways": [
+        "Choose one entrance and a small set of test passes for the pilot.",
+        "Agree who handles refunds, data exports and incidents after hours.",
+        "Compare quotes over the same period and with the same payment volume."
+      ],
+      "publishedAt": "2026-07-28",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "1. Map a member’s first visit and renewal",
+          "paragraphs": [
+            "List what happens when a new member buys online, arrives for the first time, renews, misses a payment, changes phone, requests a refund, brings a guest or cancels. Add the staff workflows for granting access, correcting a membership and handling a locked door.",
+            "A system fits when it reduces manual handoffs across those journeys. A long feature list can still leave staff copying data between screens."
+          ]
+        },
+        {
+          "heading": "2. Evaluate access as a physical system",
+          "paragraphs": [
+            "Ask which locks and controllers are supported, who installs and owns them, what happens without internet and what evidence is available after a failed entry. Confirm opening hours, anti-passback or guest rules if you need them and the alternative entry process during an outage."
+          ],
+          "bullets": [
+            "Can an entitlement be revoked promptly?",
+            "Are access events attributable and protected from ordinary staff edits?",
+            "Who replaces lock batteries and supports physical hardware?",
+            "Is the member experience clear on both iOS and Android?"
+          ]
+        },
+        {
+          "heading": "3. Trace the money and membership state",
+          "paragraphs": [
+            "The checkout should identify the seller or merchant of record, recurring price, tax handling, cancellation method and refund support. The membership state should respond predictably to successful payment, cancellation, refund, dispute and failed renewal.",
+            "Ask whether the platform takes a fee, whether payouts go directly to your connected account and which records are available for accounting. Never assume that deleting an app account automatically cancels an externally managed subscription."
+          ]
+        },
+        {
+          "heading": "4. Check data control, privacy and portability",
+          "paragraphs": [
+            "Map which party controls member, access, message and payment data. Request the data-processing agreement, subprocessor list, international-transfer safeguards, retention periods and incident process. Confirm that health-revealing or public profile fields are not exposed by default.",
+            "You should be able to export the operational data you are entitled to keep and fulfil access, correction and deletion requests without relying on an informal support promise."
+          ]
+        },
+        {
+          "heading": "5. Compare total cost and migration risk",
+          "paragraphs": [
+            "Include setup, hardware, payment fees, platform fees, support, contract minimums, replacement devices, staff time and the cost of running two systems during migration. Ask what happens to hardware and data when the agreement ends.",
+            "A small pilot is more informative than another presentation. Define success before the pilot: entry success rate, staff time saved, completed online purchases, member support volume and a tested outage procedure.",
+            "For example, a €300 setup fee plus €50 per month comes to €900 in year one. Add installation, transaction fees and any paid support. Substitute the figures from each provider’s quote."
+          ]
+        },
+        {
+          "heading": "Questions to take into every vendor call",
+          "paragraphs": [],
+          "bullets": [
+            "Show us a failed-payment and failed-door scenario live.",
+            "Who is legally the seller for each product and who handles refunds?",
+            "Which member data can be public, and what are the defaults?",
+            "How do we export data and remove access at contract end?",
+            "Which support response is contractual and which is only a target?",
+            "Which product commitments depend on a third-party provider?"
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Evaluate Fitliner for your gym",
+        "href": "/en/gyms"
+      }
+    }
+  },
+  "sk": {
+    "phone-gym-access": {
+      "slug": "phone-gym-access",
+      "eyebrow": "Návod pre členov fitka",
+      "title": "Ako otvoriť fitko mobilom a čo robiť, keď vstup nefunguje",
+      "description": "Skontrolujte platnosť permanentky, vybraný vchod a povolenia telefónu. Zistite, ako postupovať, ak chýba mobilný kľúč alebo sa dvere neotvoria.",
+      "intro": "Vo Fitlineri sa prihláste do účtu, ku ktorému patrí permanentka. Vyberte fitko a skontrolujte, či v danom čase môžete použiť konkrétny vchod. Pri dverách postupujte podľa pokynov fitka. Ak zámok využíva Bluetooth, povoľte aplikácii prístup k zariadeniam v okolí.",
+      "readingTime": "3 min čítania",
+      "takeaways": [
+        "Ak chýba mobilný kľúč, skontrolujte účet, pobočku a dátum začiatku platnosti.",
+        "Ak kľúč vidíte, ale dvere sa neotvoria, overte vchod a potrebné povolenia telefónu.",
+        "Pri hlásení poruchy uveďte čas, vchod a presné znenie chyby. Prihlasovací odkaz si nechajte pre seba."
+      ],
+      "publishedAt": "2026-07-28",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "Prečo kľúč nevidím, keď som už zaplatil?",
+          "paragraphs": [
+            "Permanentka kúpená v piatok môže platiť až od pondelka. Pred ďalším nákupom pozrite začiatok a koniec platnosti, povolené hodiny aj zostávajúce vstupy. Ak všetko sedí, požiadajte recepciu, aby preverila, ku ktorému účtu je permanentka priradená."
+          ]
+        },
+        {
+          "heading": "Ako spolupracujú telefón a zámok?",
+          "paragraphs": [
+            "Pri pokuse o vstup systém overí účet, permanentku a pravidlá fitka. Pokyn na otvorenie dostane podporovaný zámok alebo riadiaca jednotka. Pri niektorých dverách komunikuje telefón so zariadením cez Bluetooth, inde je potrebné internetové pripojenie.",
+            "Ak ste povolenie na prístup k zariadeniam v okolí zamietli, nájdete ho v nastaveniach aplikácie v telefóne. Svoj kľúč ani prihlasovacie údaje nikomu nepožičiavajte."
+          ]
+        },
+        {
+          "heading": "Čo ak sa mi vybije telefón alebo vypadne internet?",
+          "paragraphs": [
+            "Možnosť vstupu bez internetu závisí od vybavenia a nastavení fitka. Pred prvou návštevou mimo hodín recepcie si zistite, koho kontaktovať. Pri poruche použite kontakt pri dverách. Personál overí členstvo a vysvetlí náhradný postup. Dvere neotvárajte násilím."
+          ]
+        },
+        {
+          "heading": "Čo by mal pripraviť prevádzkovateľ?",
+          "paragraphs": [
+            "Pri každom vchode uveďte kontakt, určte osobu zodpovednú za zámok a vyskúšajte náhradný postup aj mimo hodín recepcie. Pri riešení poruchy pomôže čas pokusu, označenie dverí a výsledok overenia.",
+            "Fitliner môže zo záznamov o vstupoch odhadnúť návštevnosť. Oneskorený alebo chýbajúci záznam môže odhad skresliť. Pri núdzovej situácii sa riaďte pokynmi fitka pre evakuáciu."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Pozrieť možnosti vstupu vo Fitlineri",
+        "href": "/sk/features#feature-gyms"
+      }
+    },
+    "gym-management-software-checklist": {
+      "slug": "gym-management-software-checklist",
+      "eyebrow": "Návod pre prevádzkovateľov",
+      "title": "Ako vybrať a spustiť softvér pre fitko",
+      "description": "Zistite, čo pripraviť pred zavedením softvéru do fitka. Stiahnite si tabuľku na porovnanie dodávateľov a overte permanentky, platby aj vstup cez mobil.",
+      "intro": "Na spustenie systému pre fitko si pripravte cenník, pravidlá permanentiek, otváracie hodiny a oprávnenia personálu. Pri prechode z iného systému budete potrebovať aj dátumy platnosti a zostatky vstupov. Pri online predaji si ujasnite, kto spracuje platby. Pri automatickom vstupe overte s technikom typ riadiacej jednotky dverí.",
+      "readingTime": "3 min čítania",
+      "example": {
+        "heading": "Čo potrebujete na spustenie softvéru vo fitku?",
+        "intro": "Obom dodávateľom dajte rovnaké úlohy s fiktívnym členom. Výsledky si zapíšte vedľa seba do dvoch voľných stĺpcov v tabuľke na stiahnutie.",
+        "caption": "Päť skúšok pri ukážke systému pre fitko",
+        "columns": [
+          "Oblasť",
+          "Čo pripraviť",
+          "Čo má dodávateľ predviesť"
+        ],
+        "rows": [
+          [
+            "Permanentky",
+            "Permanentku so štyrmi zostávajúcimi vstupmi z desiatich",
+            "Po návšteve ostanú tri vstupy. Dátum platnosti sa nezmení."
+          ],
+          [
+            "Platby",
+            "Neúspešnú platbu pri obnove členstva",
+            "Personál nájde neúspešnú platbu a vie vysvetliť, či má člen právo na vstup."
+          ],
+          [
+            "Vstup",
+            "Jeden vchod a jeho otváracie hodiny",
+            "Systém zamietne vstup po skončení platnosti a zaznamená dôvod."
+          ],
+          [
+            "Personál",
+            "Účet pre recepciu",
+            "Recepcia overí permanentku bez možnosti meniť ceny."
+          ],
+          [
+            "Prenos údajov",
+            "Vzorový zoznam s rovnakým členom dvakrát",
+            "Systém označí duplicitu a umožní vyexportovať zostatky vstupov."
+          ]
+        ],
+        "conclusion": "Skontrolujte aj dátum platnosti. Ak oba systémy ukazujú tri vstupy, ale jeden pri prenose zmenil dátum, pred spustením si nechajte ukázať opravu."
+      },
+      "comparison": {
+        "label": "Stiahnuť tabuľku na porovnanie dodávateľov (CSV)",
+        "columns": [
+          "Dodávateľ A",
+          "Dodávateľ B"
+        ]
+      },
+      "takeaways": [
+        "Na skúšku vyberte jeden vchod a niekoľko typov permanentiek.",
+        "Dohodnite, kto vracia platby, prenáša údaje a rieši poruchy mimo hodín recepcie.",
+        "Ponuky porovnajte za rovnaké obdobie a pri rovnakom počte platieb."
+      ],
+      "publishedAt": "2026-07-28",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "Ako preniesť členov bez straty vstupov?",
+          "paragraphs": [
+            "Na vzorke overte číslo člena, typ permanentky, dátum skončenia, pozastavené členstvá a zostávajúce vstupy. Určte, kto doplní nákupy a návštevy medzi posledným exportom a spustením. Pôvodný systém odstavte až po kontrole zostatkov."
+          ]
+        },
+        {
+          "heading": "Čo preveriť pri platbách a ochrane údajov?",
+          "paragraphs": [
+            "Pri skúšobnom nákupe skontrolujte meno predajcu, cenu obnovy a spôsob zrušenia členstva. Nechajte si ukázať vrátenie platby aj podklady pre účtovníctvo.",
+            "Pýtajte sa, kto má prístup k údajom členov, ako dlho ich uchováva a čo si po ukončení zmluvy môžete vyexportovať. Overte aj postup pri oprave či vymazaní záznamu."
+          ]
+        },
+        {
+          "heading": "Ako vyskúšať vstup pred otvorením?",
+          "paragraphs": [
+            "Na jednom vchode overte platnú aj neplatnú permanentku. Dohodnite, kto zabezpečí montáž a údržbu zámku, kto zdvihne telefón večer a ako personál overí členstvo počas výpadku. Odmerajte čas od nahlásenia problému po jeho vyriešenie."
+          ]
+        },
+        {
+          "heading": "Koľko stojí prvý rok prevádzky?",
+          "paragraphs": [
+            "Pri modelovom poplatku 300 € za spustenie a 50 € mesačne vyjde prvý rok na 900 €. Pripočítajte montáž, poplatky za platby, podporu a obdobie, keď bežia oba systémy súčasne. Ide o ilustračný výpočet. Cenu pre svoje fitko si vyžiadajte v ponuke."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Pozrieť Fitliner pre prevádzkovateľov fitiek",
+        "href": "/sk/gyms"
+      }
+    }
+  },
+  "de": {
+    "phone-gym-access": {
+      "slug": "phone-gym-access",
+      "eyebrow": "Ratgeber für Mitglieder",
+      "title": "Mit dem Handy ins Fitnessstudio – die Tür öffnet sich nicht",
+      "description": "Der digitale Schlüssel fehlt oder die Tür bleibt zu? Prüfe den Standort, die Gültigkeit deines Vertrags und die Bluetooth-Berechtigung am Handy.",
+      "intro": "Melde dich in Fitliner mit dem Konto an, das zu deiner Mitgliedschaft gehört. Wähle dein Studio und prüfe, ob dein Tarif an diesem Eingang und zu dieser Uhrzeit gilt. Folge vor Ort den Hinweisen des Studios.",
+      "readingTime": "2 Min. Lesezeit",
+      "takeaways": [
+        "Fehlt der Schlüssel, prüfe zuerst Konto und Vertragsbeginn.",
+        "Ist der Schlüssel sichtbar, kontrolliere Eingang und Berechtigungen.",
+        "Nenne dem Studio bei einer Störung die Uhrzeit, die Tür und den genauen Fehlertext."
+      ],
+      "publishedAt": "2026-12-31",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "Ich habe bezahlt. Warum fehlt der Schlüssel?",
+          "paragraphs": [
+            "Eine am Freitag gekaufte Mitgliedschaft kann erst am Montag beginnen. Prüfe Startdatum, Laufzeit, verbleibende Eintritte und Standort. Bitte die Rezeption, die Zuordnung zum Konto zu prüfen, bevor du erneut bezahlst."
+          ]
+        },
+        {
+          "heading": "Warum fragt die App nach Bluetooth?",
+          "paragraphs": [
+            "Manche Türsteuerungen kommunizieren per Bluetooth mit dem Handy. Wenn das Studio diese Technik nutzt, aktiviere Bluetooth und prüfe in den App-Einstellungen den Zugriff auf Geräte in der Nähe. Bleibt die Tür zu, gib deinen Anmeldelink nicht an andere weiter."
+          ]
+        },
+        {
+          "heading": "Komme ich ohne Netz oder mit leerem Akku hinein?",
+          "paragraphs": [
+            "Der Offline-Zutritt hängt vom System vor Ort ab. Kläre vor dem ersten Besuch außerhalb der Servicezeiten, wen du erreichen kannst. Nutze bei einer Störung die Nummer am Eingang. Das Team kann deine Mitgliedschaft prüfen und den vorgesehenen Ersatzweg erklären. Öffne die Tür nie mit Gewalt."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Zutrittsfunktionen von Fitliner ansehen",
+        "href": "/de/features#feature-gyms"
+      }
+    },
+    "gym-management-software-checklist": {
+      "slug": "gym-management-software-checklist",
+      "eyebrow": "Für Studiobetreiber",
+      "title": "Fitnessstudio-Software auswählen und einrichten",
+      "description": "Was brauchen Sie für den Start mit einer Studioverwaltung? Vergleichen Sie zwei Anbieter anhand von Mitgliedschaften, Zahlungen, Zutritt und Datenübernahme.",
+      "intro": "Für den Start brauchen Sie Tarife, Vertragslaufzeiten, Öffnungszeiten und Zugriffsrechte für Ihr Team. Bei einem Wechsel kommen die Restguthaben und Enddaten der Mitgliedschaften hinzu. Klären Sie für Onlineverkäufe die Zahlungsabwicklung und für automatischen Zutritt die Kompatibilität der Türsteuerung.",
+      "readingTime": "3 Min. Lesezeit",
+      "example": {
+        "heading": "Was brauchen Sie für den Start mit einer Studioverwaltung?",
+        "intro": "Lassen Sie beide Anbieter dieselben Aufgaben mit einem fiktiven Mitglied lösen. Tragen Sie die Ergebnisse im Download in die beiden freien Spalten ein.",
+        "caption": "Fünf Prüfpunkte für die Softwarevorführung",
+        "columns": [
+          "Bereich",
+          "Vorbereiten",
+          "Erwartetes Ergebnis"
+        ],
+        "rows": [
+          [
+            "Mitgliedschaft",
+            "Zehnerkarte mit vier offenen Eintritten",
+            "Nach einem Besuch bleiben drei Eintritte. Das Ablaufdatum bleibt gleich."
+          ],
+          [
+            "Zahlung",
+            "Fehlgeschlagene Abbuchung bei Verlängerung",
+            "Das Team sieht den Fehler und kann den Zutrittsstatus erklären."
+          ],
+          [
+            "Zutritt",
+            "Eingang mit festen Öffnungszeiten",
+            "Eine abgelaufene Karte wird abgewiesen. Der Grund ist nachvollziehbar."
+          ],
+          [
+            "Personal",
+            "Konto für den Empfang",
+            "Der Empfang kann Karten prüfen, aber keine Preise ändern."
+          ],
+          [
+            "Datenübernahme",
+            "Testdatei mit doppeltem Eintrag",
+            "Die Dublette wird erkannt. Restguthaben lassen sich exportieren."
+          ]
+        ],
+        "conclusion": "Vergleichen Sie auch das Ablaufdatum der Zehnerkarte. Weicht es nach dem Import ab, lassen Sie sich die Korrektur vor der Umstellung zeigen."
+      },
+      "comparison": {
+        "label": "Vergleichstabelle herunterladen (CSV)",
+        "columns": [
+          "Anbieter A",
+          "Anbieter B"
+        ]
+      },
+      "takeaways": [
+        "Testen Sie zuerst einen Eingang und wenige Tarife.",
+        "Klären Sie die Zuständigkeit für Erstattungen und Störungen außerhalb der Servicezeiten.",
+        "Rechnen Sie für beide Angebote mit demselben Zahlungsvolumen."
+      ],
+      "publishedAt": "2026-12-31",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "Wie gelingt der Wechsel mit laufenden Verträgen?",
+          "paragraphs": [
+            "Überprüfen Sie Mitgliedsnummern, Ruhezeiten, Restguthaben und Laufzeiten anhand einer Stichprobe. Legen Sie fest, wer Besuche und Käufe zwischen dem letzten Export und der Umstellung nachträgt. Fordern Sie einen Probeexport für das Vertragsende an."
+          ]
+        },
+        {
+          "heading": "Was sollte beim Probebetrieb passieren?",
+          "paragraphs": [
+            "Spielen Sie einen Kauf, eine Erstattung und einen abgewiesenen Zutritt durch. Prüfen Sie, wer auf der Rechnung steht, wer Mitgliedsdaten einsehen darf und wie der Empfang bei einem Ausfall die Berechtigung prüft. Vereinbaren Sie eine Ansprechperson für die Türtechnik."
+          ]
+        },
+        {
+          "heading": "Wie viel kostet das erste Jahr?",
+          "paragraphs": [
+            "Ein Rechenbeispiel mit 300 € Einrichtung und 50 € pro Monat ergibt 900 € im ersten Jahr. Addieren Sie Montage, Transaktionsgebühren, Support und die Kosten für den Parallelbetrieb. Verwenden Sie für die Entscheidung die Zahlen aus den Angeboten."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Fitliner für Ihr Fitnessstudio ansehen",
+        "href": "/de/gyms"
+      }
+    }
+  },
+  "es": {
+    "phone-gym-access": {
+      "slug": "phone-gym-access",
+      "eyebrow": "Guía para socios",
+      "title": "Acceso al gimnasio con el móvil y problemas con la llave digital",
+      "description": "Comprueba tu abono, la sede y los permisos de Bluetooth. Descubre qué hacer si no aparece la llave digital o te quedas sin batería al llegar al gimnasio.",
+      "intro": "Inicia sesión en Fitliner con la cuenta vinculada a tu abono. Selecciona tu gimnasio y comprueba que puedes usar esa puerta a esa hora. Una vez allí, sigue las indicaciones del centro para abrirla.",
+      "readingTime": "2 min de lectura",
+      "takeaways": [
+        "Si falta la llave, revisa la cuenta y la fecha de inicio del abono.",
+        "Si ves la llave, comprueba la puerta elegida y los permisos del móvil.",
+        "Comunica al gimnasio la hora, la entrada y el mensaje de error exacto."
+      ],
+      "publishedAt": "2026-12-31",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "Ya he pagado. ¿Por qué no veo la llave?",
+          "paragraphs": [
+            "Un abono comprado el viernes puede empezar el lunes. Comprueba las fechas, el horario de tu tarifa, las visitas disponibles y la sede. Antes de volver a pagar, pide en recepción que verifiquen a qué cuenta está asociado el abono."
+          ]
+        },
+        {
+          "heading": "¿Por qué me pide acceso a dispositivos cercanos?",
+          "paragraphs": [
+            "Algunas puertas se comunican con el móvil por Bluetooth. Si tu gimnasio utiliza este sistema, activa Bluetooth y revisa los permisos de Fitliner en los ajustes del teléfono. Guarda para ti el enlace de inicio de sesión."
+          ]
+        },
+        {
+          "heading": "¿Puedo entrar sin conexión o sin batería?",
+          "paragraphs": [
+            "El acceso sin conexión depende del equipo y de la configuración del centro. Si vas fuera del horario de recepción, consulta antes el procedimiento alternativo. En caso de fallo, utiliza el contacto indicado en la entrada para que el personal compruebe tu abono. Evita forzar la puerta."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Ver las opciones de acceso de Fitliner",
+        "href": "/es/features#feature-gyms"
+      }
+    },
+    "gym-management-software-checklist": {
+      "slug": "gym-management-software-checklist",
+      "eyebrow": "Guía para responsables de gimnasios",
+      "title": "Cómo elegir y poner en marcha un software para gimnasios",
+      "description": "Prepara las tarifas, los abonos, los cobros y el control de acceso. Descarga una tabla para comparar dos proveedores antes de cambiar de sistema.",
+      "intro": "Para empezar a usar un software de gestión de gimnasios necesitas las tarifas, las condiciones de cada abono, los horarios y los permisos del equipo. Si cambias de sistema, prepara las fechas de vencimiento y el saldo de visitas. Para vender en línea, confirma quién gestiona los cobros. Si automatizas la entrada, consulta la compatibilidad del controlador de la puerta.",
+      "readingTime": "3 min de lectura",
+      "example": {
+        "heading": "¿Qué necesitas para configurar el software de tu gimnasio?",
+        "intro": "Pide a dos proveedores que hagan las mismas pruebas con un socio ficticio. Anota los resultados en las dos columnas libres de la hoja descargable.",
+        "caption": "Cinco pruebas para la demostración del sistema",
+        "columns": [
+          "Área",
+          "Prepara",
+          "Qué debe mostrar el proveedor"
+        ],
+        "rows": [
+          [
+            "Abonos",
+            "Un bono de diez visitas con cuatro disponibles",
+            "Tras una visita quedan tres y se conserva la fecha de caducidad."
+          ],
+          [
+            "Cobros",
+            "Una renovación con el pago rechazado",
+            "El personal puede ver el fallo y explicar si el socio tiene acceso."
+          ],
+          [
+            "Entrada",
+            "Una puerta y su horario",
+            "El sistema rechaza un abono caducado y registra el motivo."
+          ],
+          [
+            "Personal",
+            "Una cuenta de recepción",
+            "Recepción puede consultar el abono sin modificar los precios."
+          ],
+          [
+            "Migración",
+            "Una lista de prueba con un duplicado",
+            "El sistema detecta el duplicado y permite exportar las visitas pendientes."
+          ]
+        ],
+        "conclusion": "Comprueba la fecha de caducidad además del saldo. Si tras la migración quedan tres visitas pero la fecha cambia, pide una demostración de cómo corregirla."
+      },
+      "comparison": {
+        "label": "Descargar la tabla comparativa (CSV)",
+        "columns": [
+          "Proveedor A",
+          "Proveedor B"
+        ]
+      },
+      "takeaways": [
+        "Empieza con una puerta y varios tipos de abono.",
+        "Acuerda quién tramita las devoluciones y quién atiende las incidencias fuera de horario.",
+        "Compara los precios con el mismo volumen de cobros."
+      ],
+      "publishedAt": "2026-12-31",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "¿Cómo se conservan los abonos al cambiar de sistema?",
+          "paragraphs": [
+            "Verifica una muestra con el número de socio, las pausas, la fecha de vencimiento y el saldo. Decide quién registrará las compras y visitas realizadas entre la última exportación y el cambio. Solicita un archivo de muestra con los datos que podrás recuperar al finalizar el contrato."
+          ]
+        },
+        {
+          "heading": "¿Qué conviene probar antes de abrir?",
+          "paragraphs": [
+            "Simula una compra, una devolución y una entrada denegada. Comprueba quién figura como vendedor, qué datos puede ver recepción y cómo verificará un abono si se cae la conexión. Identifica al responsable de mantenimiento de la puerta."
+          ]
+        },
+        {
+          "heading": "¿Cuánto cuesta el primer año?",
+          "paragraphs": [
+            "En un ejemplo con 300 € de alta y una cuota mensual de 50 €, el primer año suma 900 €. Añade la instalación, las comisiones de cobro, la asistencia y los meses en que se solapen los dos sistemas. Sustituye las cifras del ejemplo por las de cada oferta."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Conocer Fitliner para gimnasios",
+        "href": "/es/gyms"
+      }
+    }
+  },
+  "fr": {
+    "phone-gym-access": {
+      "slug": "phone-gym-access",
+      "eyebrow": "Guide de l’adhérent",
+      "title": "Accès à la salle par téléphone – que faire si la porte reste fermée ?",
+      "description": "La clé numérique a disparu ou la porte reste fermée ? Vérifiez votre abonnement, les autorisations Bluetooth et la marche à suivre en cas de panne.",
+      "intro": "Connectez-vous à Fitliner avec le compte associé à votre abonnement. Sélectionnez votre salle et vérifiez que votre formule donne accès à cette entrée à l’heure prévue. Devant la porte, suivez les indications de la salle.",
+      "readingTime": "2 min de lecture",
+      "takeaways": [
+        "Si la clé manque, vérifiez le compte et la date de début de l’abonnement.",
+        "Si la clé est visible, vérifiez la porte choisie et les autorisations du téléphone.",
+        "En cas de panne, indiquez à la salle l’heure, la porte et le message exact."
+      ],
+      "publishedAt": "2026-12-31",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "J’ai payé, pourquoi la clé ne s’affiche-t-elle pas ?",
+          "paragraphs": [
+            "Un abonnement acheté le vendredi peut commencer le lundi. Vérifiez la période de validité, les créneaux, la salle et le nombre d’entrées restantes. Avant de payer à nouveau, demandez à l’accueil quel compte est associé à votre achat."
+          ]
+        },
+        {
+          "heading": "À quoi sert l’autorisation Bluetooth ?",
+          "paragraphs": [
+            "Certaines portes communiquent avec le téléphone par Bluetooth. Si votre salle utilise ce système, activez le Bluetooth et vérifiez dans les réglages de Fitliner l’autorisation de détecter les appareils à proximité. Gardez votre lien de connexion privé."
+          ]
+        },
+        {
+          "heading": "Que faire sans réseau ou si la batterie est vide ?",
+          "paragraphs": [
+            "L’accès hors ligne dépend de l’équipement et des réglages de la salle. Avant une visite en dehors des heures d’accueil, renseignez-vous sur la solution de secours. En cas de panne, utilisez le numéro affiché à l’entrée. Le personnel pourra vérifier votre abonnement et vous guider. Ne forcez pas la porte."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Découvrir les options d’accès de Fitliner",
+        "href": "/fr/features#feature-gyms"
+      }
+    },
+    "gym-management-software-checklist": {
+      "slug": "gym-management-software-checklist",
+      "eyebrow": "Guide du responsable de salle",
+      "title": "Choisir et installer un logiciel de gestion de salle de sport",
+      "description": "Préparez vos tarifs, abonnements, paiements et accès. Téléchargez la grille de comparaison pour tester deux logiciels de gestion de salle de sport.",
+      "intro": "Pour démarrer, réunissez les tarifs, les règles de chaque abonnement, les horaires et les droits du personnel. Si vous changez de logiciel, relevez les dates de fin et les entrées restantes. Pour les ventes en ligne, précisez qui encaisse les paiements. Pour un accès automatisé, faites vérifier la compatibilité du contrôleur de porte.",
+      "readingTime": "3 min de lecture",
+      "example": {
+        "heading": "Que préparer pour mettre en service le logiciel de la salle ?",
+        "intro": "Demandez aux deux prestataires de réaliser les mêmes essais avec un adhérent fictif. Notez les résultats dans les deux colonnes libres de la grille à télécharger.",
+        "caption": "Cinq essais à demander lors de la démonstration",
+        "columns": [
+          "Domaine",
+          "À préparer",
+          "Résultat attendu"
+        ],
+        "rows": [
+          [
+            "Abonnements",
+            "Une carte de dix entrées dont il reste quatre",
+            "Après un passage, il reste trois entrées et la date de fin est conservée."
+          ],
+          [
+            "Paiements",
+            "Un échec de paiement au renouvellement",
+            "L’équipe retrouve l’échec et peut expliquer les droits d’accès de l’adhérent."
+          ],
+          [
+            "Accès",
+            "Une porte et ses horaires",
+            "Une carte expirée est refusée et le motif est enregistré."
+          ],
+          [
+            "Personnel",
+            "Un compte pour l’accueil",
+            "L’accueil peut vérifier une carte sans pouvoir modifier les tarifs."
+          ],
+          [
+            "Migration",
+            "Un fichier test contenant un doublon",
+            "Le doublon est signalé et le solde des entrées peut être exporté."
+          ]
+        ],
+        "conclusion": "Comparez aussi les dates de fin. Si les deux logiciels affichent trois entrées mais que l’un décale la date, faites-vous montrer la correction avant la migration."
+      },
+      "comparison": {
+        "label": "Télécharger la grille de comparaison (CSV)",
+        "columns": [
+          "Prestataire A",
+          "Prestataire B"
+        ]
+      },
+      "takeaways": [
+        "Commencez par une porte et quelques formules d’abonnement.",
+        "Précisez qui gère les remboursements et les incidents en dehors des heures d’accueil.",
+        "Comparez les devis pour un même volume de paiements."
+      ],
+      "publishedAt": "2026-12-31",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "Comment reprendre les abonnements en cours ?",
+          "paragraphs": [
+            "Vérifiez sur un échantillon les numéros d’adhérent, les suspensions, les dates de fin et le solde des entrées. Désignez la personne qui reportera les ventes et les visites entre le dernier export et la mise en service. Demandez un exemple des données récupérables en fin de contrat."
+          ]
+        },
+        {
+          "heading": "Que tester avant l’ouverture ?",
+          "paragraphs": [
+            "Simulez un achat, un remboursement et un refus d’accès. Vérifiez qui figure sur la facture, quelles données sont visibles à l’accueil et comment l’équipe contrôle un abonnement en cas de panne. Identifiez la personne chargée de la maintenance de la porte."
+          ]
+        },
+        {
+          "heading": "Quel budget prévoir la première année ?",
+          "paragraphs": [
+            "Avec, par exemple, 300 € de mise en service et 50 € par mois, le total atteint 900 € sur douze mois. Ajoutez la pose du matériel, les frais de paiement, l’assistance et la période de chevauchement des deux systèmes. Refaites le calcul avec chaque devis."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Découvrir Fitliner pour les salles de sport",
+        "href": "/fr/gyms"
+      }
+    }
+  },
+  "zh-Hans": {
+    "phone-gym-access": {
+      "slug": "phone-gym-access",
+      "eyebrow": "会员入场指南",
+      "title": "如何用手机进入健身房？找不到电子钥匙或门打不开怎么办？",
+      "description": "了解如何核对健身卡的有效期、适用门店和手机蓝牙权限，以及在手机没电、断网或门禁无响应时如何联系健身房。",
+      "intro": "用绑定健身卡的账号登录 Fitliner，选择对应的健身房。确认这张卡在当前时段可以使用该入口，再按门口的提示操作。部分门禁需要手机开启蓝牙并允许应用访问附近的设备。",
+      "readingTime": "阅读约 2 分钟",
+      "takeaways": [
+        "找不到电子钥匙时，请先确认登录账号和健身卡生效日期。",
+        "能看到钥匙但门打不开时，请核对入口和手机权限。",
+        "联系健身房时，请说明具体时间、入口和屏幕上的错误提示。"
+      ],
+      "publishedAt": "2026-12-31",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "已经付款了，为什么没有电子钥匙？",
+          "paragraphs": [
+            "周五购买的健身卡可能要到下周一才生效。请查看生效日期、到期日、剩余次数、可用时段和适用门店。如果信息都正确，请让前台核对健身卡绑定的账号，避免重复购买。"
+          ]
+        },
+        {
+          "heading": "为什么需要访问附近的设备？",
+          "paragraphs": [
+            "部分门禁通过蓝牙与手机通信。如果健身房采用这种方式，请打开蓝牙，在手机设置中检查 Fitliner 是否有权访问附近的设备。请妥善保管自己的登录链接，勿转发给他人。"
+          ]
+        },
+        {
+          "heading": "手机没电或没有网络时还能入场吗？",
+          "paragraphs": [
+            "能否离线开门取决于门禁设备和门店设置。计划在无人值班时段到店，请提前了解备用入场办法。遇到故障时，请按入口处公布的方式联系工作人员，由其核实会员资格并说明下一步操作。请勿强行开门。"
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "查看 Fitliner 的入场功能",
+        "href": "/zh-Hans/features#feature-gyms"
+      }
+    },
+    "gym-management-software-checklist": {
+      "slug": "gym-management-software-checklist",
+      "eyebrow": "健身房经营者指南",
+      "title": "如何选择并启用健身房管理软件？附供应商对比表",
+      "description": "从会员卡、收款、员工权限到门禁和数据迁移，了解上线前要准备的资料。下载对比表，用同一套测试比较两家供应商。",
+      "intro": "启用健身房管理软件前，先整理价目表、会员卡规则、营业时间和员工权限。更换系统时，还要准备每张卡的到期日和剩余次数。计划在线售卡的门店需要明确收款方，计划自动开门的门店则要请安装人员确认门禁控制器是否兼容。",
+      "readingTime": "阅读约 3 分钟",
+      "example": {
+        "heading": "健身房管理系统上线前要准备什么？",
+        "intro": "请两家供应商用同一位虚拟会员完成以下操作。在下载的表格中，用最后两列分别记录两家供应商的演示结果。",
+        "caption": "软件演示时要核对的五项操作",
+        "columns": [
+          "项目",
+          "准备材料",
+          "预期结果"
+        ],
+        "rows": [
+          [
+            "会员卡",
+            "一张还剩四次的十次卡",
+            "入场一次后剩余三次，到期日保持不变。"
+          ],
+          [
+            "收款",
+            "一笔续费失败的记录",
+            "员工可以查到失败记录，并能说明会员当前能否入场。"
+          ],
+          [
+            "门禁",
+            "一个入口及其开放时间",
+            "系统拒绝已过期的卡并记录原因。"
+          ],
+          [
+            "员工权限",
+            "一个前台账号",
+            "前台可以查询会员卡，但无法修改价格。"
+          ],
+          [
+            "数据迁移",
+            "一份包含重复记录的测试文件",
+            "系统标出重复记录，并能导出剩余次数。"
+          ]
+        ],
+        "conclusion": "核对剩余次数时也要查看到期日。如果两套系统都显示剩余三次，但有一套改变了到期日，请供应商在上线前演示如何修正。"
+      },
+      "comparison": {
+        "label": "下载供应商对比表（CSV）",
+        "columns": [
+          "供应商甲",
+          "供应商乙"
+        ]
+      },
+      "takeaways": [
+        "先选一个入口和几种会员卡进行试运行。",
+        "明确由谁处理退款和非值班时段的门禁故障。",
+        "按相同的交易量和使用期限比较两份报价。"
+      ],
+      "publishedAt": "2026-12-31",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "如何迁移仍在有效期内的会员卡？",
+          "paragraphs": [
+            "抽查会员编号、暂停使用的时段、到期日和剩余次数。指定专人补录最后一次导出至正式切换之间的购卡和入场记录。签约前，请对方提供合同结束时可导出的数据样本。"
+          ]
+        },
+        {
+          "heading": "试运行时应注意什么？",
+          "paragraphs": [
+            "模拟购卡、退款和拒绝入场，确认收款方、前台可查看的会员资料以及断网时核实会员资格的办法。提前确认门禁维修负责人和夜间联系方式。"
+          ]
+        },
+        {
+          "heading": "第一年的费用怎么算？",
+          "paragraphs": [
+            "假设初始设置费为 2,000 元，月费为 300 元，第一年的基础费用就是 5,600 元。还要加上设备安装费、支付手续费、技术支持费和两套系统同时运行期间的额外费用。以上数字仅用于演示，请代入实际报价计算。"
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "了解适用于健身房的 Fitliner 功能",
+        "href": "/zh-Hans/gyms"
+      }
+    }
+  },
+  "pl": {
+    "phone-gym-access": {
+      "slug": "phone-gym-access",
+      "eyebrow": "Poradnik dla klubowiczów",
+      "title": "Jak wejść na siłownię z telefonem, gdy drzwi się nie otwierają?",
+      "description": "Sprawdź, dlaczego w aplikacji brakuje klucza, jak zweryfikować ważność karnetu i co zrobić, gdy przed wejściem na siłownię rozładuje się telefon.",
+      "intro": "Zaloguj się do Fitliner na konto powiązane z karnetem. Wybierz siłownię i sprawdź, czy o tej godzinie możesz skorzystać z danego wejścia. Przy drzwiach postępuj zgodnie z instrukcją klubu.",
+      "readingTime": "2 min czytania",
+      "takeaways": [
+        "Jeśli brakuje klucza, sprawdź konto i datę rozpoczęcia karnetu.",
+        "Jeśli widzisz klucz, sprawdź wybrane wejście i uprawnienia aplikacji.",
+        "Zgłaszając problem, podaj godzinę, wejście i dokładną treść komunikatu."
+      ],
+      "publishedAt": "2026-12-31",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "Dlaczego po zakupie nie widzę klucza?",
+          "paragraphs": [
+            "Karnet kupiony w piątek może obowiązywać dopiero od poniedziałku. Sprawdź daty, godziny, pozostałe wejścia i wybrany klub. Przed ponowną płatnością poproś recepcję o sprawdzenie, do którego konta przypisano karnet."
+          ]
+        },
+        {
+          "heading": "Po co aplikacji dostęp do urządzeń w pobliżu?",
+          "paragraphs": [
+            "Niektóre zamki komunikują się z telefonem przez Bluetooth. Jeśli klub korzysta z takiego rozwiązania, włącz Bluetooth i sprawdź uprawnienia Fitliner w ustawieniach telefonu. Zachowaj link do logowania dla siebie."
+          ]
+        },
+        {
+          "heading": "Co zrobić bez internetu lub z rozładowanym telefonem?",
+          "paragraphs": [
+            "Wejście bez internetu zależy od sprzętu i konfiguracji klubu. Przed pierwszą wizytą poza godzinami pracy recepcji zapytaj o procedurę awaryjną. W razie problemu skorzystaj z numeru przy wejściu. Obsługa sprawdzi karnet i wyjaśni, jak wejść. Nie otwieraj drzwi na siłę."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Zobacz, jak działa wejście z Fitliner",
+        "href": "/pl/features#feature-gyms"
+      }
+    },
+    "gym-management-software-checklist": {
+      "slug": "gym-management-software-checklist",
+      "eyebrow": "Poradnik dla właścicieli siłowni",
+      "title": "Jak wybrać i wdrożyć program do obsługi siłowni?",
+      "description": "Przygotuj cennik, karnety, płatności i kontrolę dostępu. Pobierz arkusz porównawczy i sprawdź dwóch dostawców oprogramowania dla klubu fitness.",
+      "intro": "Do uruchomienia programu dla siłowni potrzebujesz cennika, zasad korzystania z karnetów, godzin otwarcia i uprawnień personelu. Przy zmianie systemu przygotuj też daty ważności i liczbę pozostałych wejść. Ustal, kto obsłuży płatności online. Jeśli planujesz automatyczne wejście, sprawdź z instalatorem zgodność sterownika drzwi.",
+      "readingTime": "3 min czytania",
+      "example": {
+        "heading": "Co przygotować przed wdrożeniem programu dla siłowni?",
+        "intro": "Poproś obu dostawców o wykonanie tych samych czynności na koncie fikcyjnego klubowicza. Wyniki wpisz do dwóch wolnych kolumn w pobranym arkuszu.",
+        "caption": "Pięć testów podczas prezentacji oprogramowania",
+        "columns": [
+          "Obszar",
+          "Co przygotować",
+          "Oczekiwany wynik"
+        ],
+        "rows": [
+          [
+            "Karnety",
+            "Karnet na dziesięć wejść z czterema do wykorzystania",
+            "Po wizycie zostają trzy wejścia. Data ważności pozostaje bez zmian."
+          ],
+          [
+            "Płatności",
+            "Nieudaną płatność przy odnowieniu karnetu",
+            "Obsługa widzi nieudaną płatność i potrafi wyjaśnić, czy klubowicz może wejść."
+          ],
+          [
+            "Dostęp",
+            "Jedno wejście i godziny otwarcia",
+            "System odrzuca nieważny karnet i zapisuje przyczynę."
+          ],
+          [
+            "Personel",
+            "Konto recepcji",
+            "Recepcja może sprawdzić karnet bez uprawnień do zmiany cen."
+          ],
+          [
+            "Migracja",
+            "Plik testowy z powtórzonym wpisem",
+            "System wykrywa duplikat i umożliwia eksport liczby pozostałych wejść."
+          ]
+        ],
+        "conclusion": "Porównaj także daty ważności. Jeśli w obu systemach zostały trzy wejścia, ale jeden zmienił datę, poproś o pokazanie sposobu korekty przed wdrożeniem."
+      },
+      "comparison": {
+        "label": "Pobierz arkusz porównania dostawców (CSV)",
+        "columns": [
+          "Dostawca A",
+          "Dostawca B"
+        ]
+      },
+      "takeaways": [
+        "Zacznij od jednego wejścia i kilku rodzajów karnetów.",
+        "Ustal, kto zajmie się zwrotami i awariami po zamknięciu recepcji.",
+        "Porównaj oferty dla tej samej liczby i wartości transakcji."
+      ],
+      "publishedAt": "2026-12-31",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "Jak przenieść aktywne karnety?",
+          "paragraphs": [
+            "Na próbce danych sprawdź numery klubowiczów, zawieszenia, daty ważności i pozostałe wejścia. Wyznacz osobę, która dopisze zakupy i wizyty między ostatnim eksportem a zmianą systemu. Poproś o przykładowy plik z danymi dostępnymi po zakończeniu umowy."
+          ]
+        },
+        {
+          "heading": "Co sprawdzić podczas próbnego uruchomienia?",
+          "paragraphs": [
+            "Przećwicz zakup, zwrot pieniędzy i odmowę wejścia. Sprawdź, kto widnieje na fakturze jako sprzedawca, jakie dane widzi recepcja i jak potwierdzi ważność karnetu w razie awarii. Ustal, kto odpowiada za serwis drzwi."
+          ]
+        },
+        {
+          "heading": "Ile kosztuje pierwszy rok?",
+          "paragraphs": [
+            "Przykładowo przy opłacie wdrożeniowej 1 200 zł i abonamencie 200 zł miesięcznie koszt za pierwszy rok wynosi 3 600 zł. Dolicz montaż, prowizje od płatności, wsparcie i okres równoległego działania dwóch systemów. Wstaw kwoty z każdej oferty."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "Poznaj Fitliner dla siłowni",
+        "href": "/pl/gyms"
+      }
+    }
+  },
+  "hu": {
+    "phone-gym-access": {
+      "slug": "phone-gym-access",
+      "eyebrow": "Útmutató vendégeknek",
+      "title": "Edzőtermi belépés telefonnal – miért nem nyílik az ajtó?",
+      "description": "Ellenőrizd a bérleted érvényességét és a Bluetooth engedélyeit. Mutatjuk, mi a teendő, ha hiányzik a digitális kulcs vagy lemerül a telefonod.",
+      "intro": "A bérletedhez tartozó fiókkal jelentkezz be a Fitlinerbe. Válaszd ki az edzőtermet, és ellenőrizd, hogy az adott időpontban használhatod-e ezt a bejáratot. Az ajtónál kövesd a terem útmutatását.",
+      "readingTime": "2 perc olvasás",
+      "takeaways": [
+        "Ha nincs kulcs, ellenőrizd a fiókot és a bérlet kezdőnapját.",
+        "Ha látod a kulcsot, ellenőrizd a bejáratot és az alkalmazás engedélyeit.",
+        "Hibajelzéskor add meg a pontos időpontot, a bejáratot és a hibaüzenetet."
+      ],
+      "publishedAt": "2026-12-31",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "Kifizettem a bérletet. Miért nem látom a kulcsot?",
+          "paragraphs": [
+            "A pénteken vásárolt bérlet akár hétfőtől is érvényes lehet. Ellenőrizd az érvényességi időt, a megmaradt alkalmakat, az idősávot és a helyszínt. Mielőtt újra fizetnél, kérdezd meg a recepción, melyik fiókhoz tartozik a bérlet."
+          ]
+        },
+        {
+          "heading": "Miért kér hozzáférést az alkalmazás a közeli eszközökhöz?",
+          "paragraphs": [
+            "Egyes zárak Bluetooth-kapcsolaton keresztül kommunikálnak a telefonnal. Ha a teremben ilyen rendszer működik, kapcsold be a Bluetooth-t, majd ellenőrizd a Fitliner engedélyeit a telefon beállításaiban. A bejelentkezési hivatkozásodat tartsd meg magadnak."
+          ]
+        },
+        {
+          "heading": "Hogyan jutok be internet nélkül vagy lemerült telefonnal?",
+          "paragraphs": [
+            "Az internet nélküli belépés a helyi eszközöktől és beállításoktól függ. Ha a recepció nyitvatartási idején kívül érkezel, előre érdeklődj a tartalék megoldásról. Hiba esetén hívd a bejáratnál megadott számot. A személyzet ellenőrizheti a bérletedet és segíthet a belépésben. Ne erőltesd az ajtót."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "A Fitliner beléptetési funkciói",
+        "href": "/hu/features#feature-gyms"
+      }
+    },
+    "gym-management-software-checklist": {
+      "slug": "gym-management-software-checklist",
+      "eyebrow": "Útmutató edzőtermek üzemeltetőinek",
+      "title": "Edzőtermi szoftver kiválasztása és bevezetése",
+      "description": "Készítse elő a bérleteket, a fizetést és a beléptetést. Töltse le az összehasonlító táblázatot, és teszteljen két edzőtermi szoftvert azonos feltételekkel.",
+      "intro": "Az induláshoz készítse elő az árlistát, a bérletek feltételeit, a nyitvatartást és a munkatársak jogosultságait. Rendszerváltáskor a lejárati dátumokra és a fennmaradó alkalmakra is szükség lesz. Online értékesítéshez tisztázza, ki kezeli a fizetéseket. Automatikus beléptetéshez egyeztessen a szerelővel az ajtóvezérlő kompatibilitásáról.",
+      "readingTime": "3 perc olvasás",
+      "example": {
+        "heading": "Mi kell az edzőtermi szoftver bevezetéséhez?",
+        "intro": "Mindkét szolgáltatótól kérje ugyanazokat a próbákat egy képzeletbeli vendég adataival. Az eredményeket írja a letölthető táblázat két üres oszlopába.",
+        "caption": "Öt próba a szoftverbemutatón",
+        "columns": [
+          "Terület",
+          "Előkészület",
+          "Elvárt eredmény"
+        ],
+        "rows": [
+          [
+            "Bérletek",
+            "Tízalkalmas bérlet négy fennmaradó alkalommal",
+            "Egy látogatás után három alkalom marad. A lejárat nem változik."
+          ],
+          [
+            "Fizetés",
+            "Sikertelen fizetés a bérlet megújításakor",
+            "A személyzet látja a hibát, és meg tudja mondani, beléphet-e a vendég."
+          ],
+          [
+            "Beléptetés",
+            "Egy bejárat és a nyitvatartás",
+            "A rendszer megtagadja a belépést lejárt bérlettel, és rögzíti az okot."
+          ],
+          [
+            "Munkatársak",
+            "Recepciós fiók",
+            "A recepciós ellenőrizheti a bérletet, de árat nem módosíthat."
+          ],
+          [
+            "Adatátvitel",
+            "Egy kétszer szereplő rekordot tartalmazó tesztfájl",
+            "A rendszer jelzi a duplikációt, a fennmaradó alkalmak pedig exportálhatók."
+          ]
+        ],
+        "conclusion": "A lejárati dátumot is vesse össze. Ha mindkét rendszer három alkalmat mutat, de az egyik módosította a lejáratot, még az átállás előtt kérje a javítás bemutatását."
+      },
+      "comparison": {
+        "label": "Összehasonlító táblázat letöltése (CSV)",
+        "columns": [
+          "A szolgáltató",
+          "B szolgáltató"
+        ]
+      },
+      "takeaways": [
+        "Kezdje a próbát egy bejárattal és néhány bérlettípussal.",
+        "Tisztázza, ki kezeli a visszatérítéseket és a nyitvatartási időn kívüli hibákat.",
+        "Az ajánlatokhoz azonos számú és értékű tranzakcióval számoljon."
+      ],
+      "publishedAt": "2026-12-31",
+      "modifiedAt": "2026-12-31",
+      "sections": [
+        {
+          "heading": "Hogyan vihetők át az érvényes bérletek?",
+          "paragraphs": [
+            "Mintavétellel ellenőrizze a vendégazonosítókat, a szüneteltetéseket, a lejáratokat és a fennmaradó alkalmakat. Jelölje ki, ki rögzíti az utolsó export és az átállás közötti vásárlásokat és látogatásokat. Kérjen mintát a szerződés végén exportálható adatokból."
+          ]
+        },
+        {
+          "heading": "Mit próbáljanak ki nyitás előtt?",
+          "paragraphs": [
+            "Teszteljenek egy vásárlást, egy visszatérítést és egy elutasított belépést. Ellenőrizzék, ki szerepel eladóként a számlán, milyen adatokat lát a recepció, és hogyan ellenőrizhetik a bérletet üzemzavar esetén. Egyeztessék, ki felel az ajtó karbantartásáért."
+          ]
+        },
+        {
+          "heading": "Mennyibe kerül az első év?",
+          "paragraphs": [
+            "Például 120 000 Ft bevezetési díj és havi 20 000 Ft mellett az első év alapdíja 360 000 Ft. Ehhez jön a szerelés, a fizetési jutalék, a támogatás és a két rendszer párhuzamos működésének költsége. A számítást ismételje meg a tényleges ajánlatokkal."
+          ]
+        }
+      ],
+      "relatedProduct": {
+        "label": "A Fitliner funkciói edzőterem-tulajdonosoknak",
+        "href": "/hu/features#feature-owners"
+      }
+    }
+  }
+}
