@@ -79,7 +79,7 @@ const operatorResources = {
   },
   pl: {
     heading: 'Jak wejście telefonem działa w praktyce?',
-    gym: 'ŠK FITKO w Spišskiej Belej',
+    gym: 'ŠK FITKO w Spišskiej Belej (po słowacku)',
     example: 'Strona siłowni pokazuje instrukcję wejścia, bieżące obłożenie i zasady dla klubowiczów.',
     access: 'Jak działa wejście telefonem i co zrobić podczas awarii',
     checklist: 'Co sprawdzić przed wyborem systemu dla siłowni',
@@ -246,7 +246,7 @@ export default async function GymsPage({params}: PageProps) {
           <div className="gym-install-note">
             <h3>{resources.heading}</h3>
             <p>
-              <a className="underline underline-offset-4" href={`${gymOrigin('skfitko')}/${locale}`}>{resources.gym}</a>
+              <a className="underline underline-offset-4" href={`${gymOrigin('skfitko')}/${locale === 'pl' ? 'sk' : locale}`}>{resources.gym}</a>
               {' · '}{resources.example}
             </p>
             <ul>

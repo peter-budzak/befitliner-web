@@ -218,7 +218,7 @@ export default async function GuidePage({ params }: PageProps) {
               <h2 id="example-heading" className="text-2xl font-bold">{guide.example.heading}</h2>
               <p className="mt-3 leading-7 text-white/80">{guide.example.intro}</p>
               <div className="mt-4 overflow-x-auto">
-                <table className="w-full text-left text-sm">
+                <table className={`w-full text-left text-sm${guide.comparison ? " hyphens-auto [overflow-wrap:anywhere]" : ""}`}>
                   <caption className="pb-3 text-left text-white/70">{guide.example.caption}</caption>
                   <thead>
                     <tr>{guide.example.columns.map(column => (
@@ -237,6 +237,15 @@ export default async function GuidePage({ params }: PageProps) {
               </div>
               <p className="mt-4 leading-7 text-white/80">{guide.example.conclusion}</p>
             </section>
+          )}
+          {guide.comparison && (
+            <a
+              href={`/${locale}/guides/${slug}/comparison.csv`}
+              download
+              className="mt-5 inline-block rounded-lg border border-[#B9A1FF] px-4 py-2 font-semibold text-[#D4C6FF] hover:text-white"
+            >
+              {guide.comparison.label}
+            </a>
           )}
           {guide.portionCalculator && <PortionCalculator copy={guide.portionCalculator} locale={locale} />}
           <aside

@@ -7,6 +7,9 @@ const slugs = ["workout-diary", "food-diary", "shared-training-diary"];
 const copy = JSON.parse(
   fs.readFileSync("messages/guides/articles.json", "utf8"),
 );
+const gymGuides = JSON.parse(
+  fs.readFileSync("messages/guides/gym-operations.json", "utf8"),
+);
 const get = async (path) => {
   const response = await fetch(base + path);
   return { response, body: await response.text() };
@@ -132,16 +135,48 @@ for (const locale of ["en", "sk", "de", "es", "fr", "zh-Hans"]) {
     );
   }
 }
-for (const locale of ["en", "sk"]) {
-  const page = pages.find(
-    (p) => p.path === `/${locale}/guides/phone-gym-access`,
-  );
-  assert.equal(
-    alternates(page.body),
-    3,
-    "legacy guides only advertise actual translations",
-  );
+for (const locale of locales) {
+  const gym = pages.find((page) => page.path === `/${locale}/gyms`);
+  const features = pages.find((page) => page.path === `/${locale}/features`);
+  const hub = pages.find((page) => page.path === `/${locale}/guides`);
+  if (locale !== "hu") {
+    const gymLanguage = locale === "pl" ? "sk" : locale;
+    assert.ok(gym.body.includes(`href="https://skfitko.befitliner.com/${gymLanguage}"`), locale + " gym profile");
+  }
+  for (const slug of ["phone-gym-access", "gym-management-software-checklist"]) {
+    const path = `/${locale}/guides/${slug}`;
+    const guide = gymGuides[locale][slug];
+    const page = pages.find((p) => p.path === path);
+    assert.ok(page, path + " in sitemap");
+    const html = page.body.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "");
+    assert.equal(title(html), guide.title, path);
+    assert.ok(hub.body.includes(`href="${path}"`), path + " directory link");
+    if (gym) assert.ok(gym.body.includes(`href="${path}"`), path + " gym link");
+    const destination = guide.example ? path + "#worked-example" : path;
+    assert.ok(features.body.includes(`href="${destination}"`), path + " feature link");
+    assert.ok(html.includes(`href="${guide.relatedProduct.href}"`), path + " product link");
+    assert.equal(alternates(html), 9, path + " language count");
+    for (const lang of [...locales, "x-default"]) {
+      const target = lang === "x-default" ? "en" : lang;
+      assert.ok(html.includes(`hrefLang="${lang}" href="${origin}/${target}/guides/${slug}"`), path + " alternate " + lang);
+    }
+    if (!guide.comparison) continue;
+    assert.ok(html.includes('id="worked-example"') && html.includes("<table"), path + " rendered example");
+    assert.ok(html.includes(`href="${path}/comparison.csv"`), path + " comparison download");
+    const { response, body } = await get(path + "/comparison.csv");
+    assert.equal(response.status, 200);
+    assert.match(response.headers.get("content-type"), /^text\/csv/);
+    assert.equal(response.headers.get("x-robots-tag"), "noindex");
+    const rows = body.split("\r\n");
+    assert.equal(rows.length, guide.example.rows.length + 1);
+    for (const label of guide.comparison.columns) assert.ok(rows[0].includes(label));
+    for (const [i, row] of guide.example.rows.entries()) {
+      assert.ok(rows[i + 1].endsWith(';"";""'), path + " empty columns for two offers");
+      for (const cell of row) assert.ok(rows[i + 1].includes(cell.replaceAll('"', '""')), path + " CSV cell");
+    }
+  }
 }
+assert.equal((await get("/sk/guides/phone-gym-access/comparison.csv")).response.status, 404);
 const unavailable = await get("/pl/guides/health-report-timeline");
 assert.equal(
   unavailable.response.status,
@@ -153,6 +188,7 @@ console.log(
     {
       canonicalPages: pages.length,
       newArticles: locales.length * slugs.length,
+      gymGuides: locales.length * 2,
       guideHubs: locales.length,
       trainerSsrPages: 6,
       memberAliasRedirects: 6,
