@@ -86,7 +86,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     alternates: {languages: featureAlternates()},
     images: [socialImage("features", locale)],
   }));
-  const trackers: MetadataRoute.Sitemap = (['sk','en'] as const).map(locale=>({url:absoluteUrl('/'+locale+'/machine-tracker'),changeFrequency:'monthly',priority:0.8,alternates:{languages:{sk:absoluteUrl('/sk/machine-tracker'),en:absoluteUrl('/en/machine-tracker'),'x-default':absoluteUrl('/en/machine-tracker')}},images:[absoluteUrl('/images/machine-tracker/hero.jpg')]}));
+  const trackers: MetadataRoute.Sitemap = (['sk','en','pl'] as const).map(locale=>({url:absoluteUrl('/'+locale+'/machine-tracker'),changeFrequency:'monthly',priority:0.8,alternates:{languages:{sk:absoluteUrl('/sk/machine-tracker'),en:absoluteUrl('/en/machine-tracker'),pl:absoluteUrl('/pl/machine-tracker'),'x-default':absoluteUrl('/en/machine-tracker')}},images:[absoluteUrl('/images/machine-tracker/hero.jpg')]}));
   return [...trackers, ...features, ...PARTNER_LOCALES.map(locale=>({url:absoluteUrl(`/${locale}/partners`),lastModified:new Date('2026-11-01T00:00:00Z'),changeFrequency:'monthly' as const,priority:0.8,alternates:{languages:partnerAlternates()},images:[socialImage("partners",locale)]})), ...productPages, {
     url: absoluteUrl('/pl/gyms'),
     lastModified: GYM_GUIDE_LINKS_UPDATED,
