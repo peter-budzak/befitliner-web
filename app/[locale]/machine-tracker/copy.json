@@ -1,0 +1,250 @@
+{
+  "sk": {
+    "nav": "Pre fitnesscentrá",
+    "status": "Pripravujeme prvú sériu",
+    "product": "FITLINER MACHINE TRACKER",
+    "hero1": "Ktoré stroje vo vašom fitku",
+    "hero2": "naozaj pracujú?",
+    "lead": "Prestaňte investovať podľa pocitu. Malé bezdrôtové snímače Fitliner vám majú ukázať, ktoré stroje členovia využívajú najviac a ktoré len zaberajú cenné miesto.",
+    "cta": "Mám záujem o predobjednávku",
+    "sub": "Nezáväzne · Bez platby · Prednostné informácie o dostupnosti",
+    "visual": "Vizualizácia pripravovaného produktu",
+    "benefits": [
+      "Bez káblov pri strojoch",
+      "Anonymné štatistiky",
+      "V aplikácii Fitliner"
+    ],
+    "why": "Drahý stroj. Málo využitia. Zbytočná investícia.",
+    "whyBody": "Keď viete, čo sa vo vašom gyme skutočne používa, môžete robiť lepšie rozhodnutia o nákupe, výmene a rozmiestnení strojov.",
+    "cards": [
+      [
+        "Nakupujte podľa dát",
+        "Zistite, kde je najväčší dopyt, skôr než investujete tisíce eur."
+      ],
+      [
+        "Využite každý m²",
+        "Odhaľte málo používané stroje a uvoľnite priestor pre obľúbené vybavenie."
+      ],
+      [
+        "Plánujte servis",
+        "Sledujte počet odcvičených sérií a opakovaní ako podklad pre údržbu."
+      ]
+    ],
+    "dashTitle": "Vaše stroje. Všetky čísla na jednom mieste.",
+    "dashBody": "Navrhovaný prehľad v aplikácii Fitliner porovná vyťaženie strojov a ukáže, čo sa deje vo vašom gyme – aj keď tam nie ste.",
+    "demo": "Ukážkové údaje · návrh rozhrania",
+    "dashboard": "Vyťaženosť strojov",
+    "stats": [
+      "Opakovaní",
+      "Sérií",
+      "Aktívny čas"
+    ],
+    "periods": [
+      "Dnes",
+      "7 dní",
+      "30 dní"
+    ],
+    "machineNames": [
+      "Leg Press",
+      "Horná kladka",
+      "Chest Press",
+      "Pec Deck",
+      "Predkopávanie",
+      "Rotary Torso"
+    ],
+    "reps": "op.",
+    "sets": "sérií",
+    "least": "Najmenej využívaný",
+    "how": "Malý snímač. Veľká zmena.",
+    "howBody": "Navrhujeme jednoduchú inštaláciu na existujúce stroje s pohyblivým závažím, bez zásahu do ich elektroniky.",
+    "steps": [
+      [
+        "Upevnite snímač",
+        "Bezpečne ho pripevníte k pohyblivej vrchnej tehličke kompatibilného stroja."
+      ],
+      [
+        "Pridajte ho vo Fitlineri",
+        "Priradíte jedinečné ID senzora k názvu stroja, napríklad Pec Deck."
+      ],
+      [
+        "Sledujte vyťaženosť",
+        "Snímač počíta pohyby. Centrálna BLE/Wi-Fi brána prenáša súhrny do cloudu."
+      ]
+    ],
+    "tech": [
+      "Snímač pohybu",
+      "Bluetooth LE",
+      "Centrálna brána",
+      "Wi-Fi / Ethernet",
+      "Fitliner cloud",
+      "Vaša aplikácia"
+    ],
+    "offerTitle": "Buďte medzi prvými gymami.",
+    "offerBody": "Zaregistrujte záujem o prvú sériu Fitliner Machine Tracker. Keď potvrdíme výsledky testovania, cenu a dostupnosť, ozveme sa vám s konkrétnou ponukou.",
+    "offerNote": "Žiadna platba ani záväzná objednávka. Finálne parametre, kompatibilita, cena a termín dodania sa ešte testujú.",
+    "formTitle": "Predbežná rezervácia",
+    "gym": "Názov fitnesscentra",
+    "email": "Pracovný e-mail",
+    "country": "Krajina",
+    "count": "Koľko strojov chcete monitorovať?",
+    "privacy": "Súhlasím so spracovaním údajov na vybavenie môjho záujmu a kontaktovanie ohľadom tohto produktu.",
+    "privacyLink": "Ochrana súkromia",
+    "submit": "Rezervovať prednostný záujem",
+    "sending": "Odosielam…",
+    "success": "Ďakujeme! Váš záujem sme zaznamenali.",
+    "successBody": "Keď budeme mať potvrdenú dostupnosť a cenu, ozveme sa vám.",
+    "error": "Rezerváciu sa nepodarilo uložiť. Skúste to znova.",
+    "rate": "Príliš veľa pokusov. Skúste to neskôr.",
+    "faqTitle": "Časté otázky",
+    "faq": [
+      [
+        "Je produkt už dostupný?",
+        "Zatiaľ pripravujeme a overujeme prvú sériu. Registrácia je nezáväzná, bez platby a negarantuje dodanie."
+      ],
+      [
+        "Bude fungovať na mojich strojoch?",
+        "Zameriavame sa na stroje s pohyblivými závažiami. Vhodnosť uchytenia a presnosť budeme overovať na rôznych modeloch."
+      ],
+      [
+        "Musí si člen fitka niečo stiahnuť?",
+        "Nie. Cieľom je anonymné meranie bez prihlasovania alebo identifikácie cvičiaceho."
+      ],
+      [
+        "Potrebujem internet pri každom stroji?",
+        "Nie. Plánované snímače používajú Bluetooth; len centrálna brána potrebuje napájanie a internet. Počet brán závisí od pokrytia."
+      ],
+      [
+        "Koľko to bude stáť?",
+        "Finálnu cenu stanovíme po testovaní hardvéru a potvrdení výrobnej ponuky. Po registrácii dostanete konkrétnu ponuku."
+      ]
+    ],
+    "footer": "Späť na Fitliner",
+    "terms": "Podmienky používania",
+    "seoTitle": "Fitliner Machine Tracker – meranie vyťaženosti fitness strojov",
+    "seoDesc": "Zistite, ktoré stroje vo vašom fitku členovia využívajú najviac. Predbežne rezervujte pripravované bezdrôtové snímače Fitliner Machine Tracker."
+  },
+  "en": {
+    "nav": "For gym owners",
+    "status": "First production run in development",
+    "product": "FITLINER MACHINE TRACKER",
+    "hero1": "Which machines in your gym",
+    "hero2": "really work for you?",
+    "lead": "Stop investing on instinct. Fitliner wireless sensors are designed to reveal which machines your members use most and which are just taking up valuable floor space.",
+    "cta": "Register for early access",
+    "sub": "No obligation · No payment · Priority availability updates",
+    "visual": "Concept rendering of the upcoming product",
+    "benefits": [
+      "No cables at machines",
+      "Anonymous usage data",
+      "In your Fitliner app"
+    ],
+    "why": "Expensive equipment. Low usage. Wasted investment.",
+    "whyBody": "When you know what gets used in your gym, you can make smarter decisions about buying, replacing and arranging your equipment.",
+    "cards": [
+      [
+        "Invest with confidence",
+        "Find out where demand is highest before spending thousands on new equipment."
+      ],
+      [
+        "Make every m² count",
+        "Identify underused machines and make room for equipment your members love."
+      ],
+      [
+        "Plan maintenance",
+        "Track exercise sets and repetitions as a useful input for maintenance planning."
+      ]
+    ],
+    "dashTitle": "Your equipment. Every number in one place.",
+    "dashBody": "The planned Fitliner dashboard compares equipment usage so you can see what's happening in your gym, even when you're away.",
+    "demo": "Illustrative data · interface concept",
+    "dashboard": "Machine utilization",
+    "stats": [
+      "Repetitions",
+      "Sets",
+      "Active time"
+    ],
+    "periods": [
+      "Today",
+      "7 days",
+      "30 days"
+    ],
+    "machineNames": [
+      "Leg Press",
+      "Lat Pulldown",
+      "Chest Press",
+      "Pec Deck",
+      "Leg Extension",
+      "Rotary Torso"
+    ],
+    "reps": "reps",
+    "sets": "sets",
+    "least": "Least used",
+    "how": "Small sensor. Big impact.",
+    "howBody": "Designed for a simple retrofit on existing selectorized equipment, without modifying its electronics.",
+    "steps": [
+      [
+        "Attach the sensor",
+        "Securely mount it on the moving top plate of a compatible weight stack."
+      ],
+      [
+        "Add it in Fitliner",
+        "Assign the sensor's unique ID to a machine name, such as Pec Deck."
+      ],
+      [
+        "See your utilization",
+        "The sensor counts movements. A central BLE/Wi-Fi gateway sends summaries to the cloud."
+      ]
+    ],
+    "tech": [
+      "Motion sensor",
+      "Bluetooth LE",
+      "Central gateway",
+      "Wi-Fi / Ethernet",
+      "Fitliner cloud",
+      "Your app"
+    ],
+    "offerTitle": "Be among the first gyms.",
+    "offerBody": "Register your interest in the first Fitliner Machine Tracker production run. Once testing, pricing and availability are confirmed, we'll contact you with a specific offer.",
+    "offerNote": "No payment or binding order. Final specifications, compatibility, price and delivery date are still being validated.",
+    "formTitle": "Early access reservation",
+    "gym": "Gym name",
+    "email": "Business email",
+    "country": "Country",
+    "count": "How many machines would you monitor?",
+    "privacy": "I agree to the processing of my information to handle my enquiry and contact me about this product.",
+    "privacyLink": "Privacy policy",
+    "submit": "Register my interest",
+    "sending": "Submitting…",
+    "success": "Thank you! Your interest has been recorded.",
+    "successBody": "We'll reach out once pricing and availability are confirmed.",
+    "error": "We couldn't save your reservation. Please try again.",
+    "rate": "Too many attempts. Please try again later.",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      [
+        "Is the product available now?",
+        "We are preparing and validating the first production run. Registration is non-binding, free and does not guarantee delivery."
+      ],
+      [
+        "Will it work on my machines?",
+        "Our focus is selectorized machines with moving weight stacks. Mounting fit and counting accuracy need to be validated across different models."
+      ],
+      [
+        "Do members need to download anything?",
+        "No. The goal is anonymous usage monitoring without member logins or identification."
+      ],
+      [
+        "Does each machine need internet?",
+        "No. The planned sensors use Bluetooth; only the central gateway needs power and internet. The number of gateways depends on coverage."
+      ],
+      [
+        "How much will it cost?",
+        "Final pricing will be confirmed after hardware testing and supplier quotations. Registered gyms will receive a specific offer."
+      ]
+    ],
+    "footer": "Back to Fitliner",
+    "terms": "Terms of use",
+    "seoTitle": "Fitliner Machine Tracker – Gym Equipment Utilization Monitoring",
+    "seoDesc": "Discover which machines members use most. Register early interest in the upcoming Fitliner Machine Tracker wireless gym equipment sensors."
+  }
+}
