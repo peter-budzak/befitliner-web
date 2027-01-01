@@ -25,5 +25,13 @@ export async function POST(req:NextRequest){
  const ipHash=createHmac('sha256',key).update(ip).digest('hex');
  const {error}=await db.rpc('submit_machine_tracker_interest',{p_email:email,p_gym:gym,p_country:country,p_count:count,p_locale:locale,p_ip_hash:ipHash});
  if(error)return reply(error.message.includes('rate_limited')?429:503,'unavailable');
+ // The lead is persisted first. A failed email must not lose the enquiry.
+ const {data:lead,error:lookupError}=await db.from('machine_tracker_interest').select('id').eq('email',email).maybeSingle();
+ if(!lookupError&&lead){
+  try{
+   const sent=await fetch(`${url}/functions/v1/machine-tracker-confirmation`,{method:'POST',headers:{Authorization:`Bearer ${key}`,apikey:key,'Content-Type':'application/json'},body:JSON.stringify({id:lead.id}),signal:AbortSignal.timeout(12000)});
+   if(!sent.ok)console.error('Machine Tracker confirmation not accepted',sent.status);
+  }catch{console.error('Machine Tracker confirmation request failed');}
+ }else console.error('Machine Tracker confirmation lookup failed');
  return reply(201);
 }
