@@ -214,5 +214,113 @@
     "terms": "Terms of use",
     "seoTitle": "Fitliner Machine Tracker™ | Gym Equipment Utilization",
     "seoDesc": "Discover which machines are used most in your gym. Fitliner Machine Tracker™ brings anonymous equipment usage data into the Fitliner app. Request a non-binding quote."
+  },
+  "pl": {
+    "nav": "Dla właścicieli siłowni",
+    "status": "Zarządzaj siłownią efektywnie",
+    "product": "FITLINER MACHINE TRACKER™",
+    "hero1": "Które maszyny w Twojej siłowni",
+    "hero2": "naprawdę na siebie pracują?",
+    "lead": "Przestań inwestować na wyczucie. Małe bezprzewodowe czujniki Fitliner pokażą Ci, które maszyny klubowicze wykorzystują najczęściej, a które tylko zajmują cenne miejsce.",
+    "cta": "Jestem zainteresowany",
+    "sub": "Bez zobowiązań · Bez płatności",
+    "visual": "FITLINER MACHINE TRACKER™",
+    "benefits": [
+      "Bez kabli przy maszynach",
+      "Anonimowe statystyki",
+      "W aplikacji Fitliner"
+    ],
+    "why": "Droga maszyna. Mało używana. Zmarnowana inwestycja.",
+    "whyBody": "Gdy wiesz, z których maszyn naprawdę korzystają klubowicze, możesz lepiej planować zakup, wymianę i rozmieszczenie sprzętu.",
+    "cards": [
+      [
+        "Kupuj na podstawie danych",
+        "Dowiedz się, na co jest największe zapotrzebowanie, zanim zainwestujesz tysiące złotych."
+      ],
+      [
+        "Wykorzystaj każdy m²",
+        "Zidentyfikuj rzadko używane maszyny i zrób miejsce na sprzęt, który klubowicze uwielbiają."
+      ],
+      [
+        "Planuj serwis",
+        "Monitoruj liczbę wykonanych serii i powtórzeń, aby lepiej planować konserwację sprzętu."
+      ]
+    ],
+    "dashTitle": "Twoje maszyny. Wszystkie dane w jednym miejscu.",
+    "dashBody": "Panel w aplikacji Fitliner porówna wykorzystanie maszyn i pokaże Ci, co dzieje się w Twojej siłowni – nawet gdy Cię tam nie ma.",
+    "demo": "Tak zobaczysz swoją siłownię w aplikacji Fitliner",
+    "dashboard": "Wykorzystanie maszyn",
+    "stats": [
+      "Powtórzenia",
+      "Serie",
+      "Czas aktywności"
+    ],
+    "periods": [
+      "Dzisiaj",
+      "7 dni",
+      "30 dni"
+    ],
+    "machineNames": [
+      "Suwnica",
+      "Wyciąg górny",
+      "Chest Press",
+      "Pec Deck",
+      "Prostowanie nóg",
+      "Rotary Torso"
+    ],
+    "reps": "powt.",
+    "sets": "serii",
+    "least": "Najrzadziej używana",
+    "how": "Mały czujnik. Wielka zmiana.",
+    "howBody": "Projektujemy prosty montaż na istniejących maszynach ze stosem obciążeń, bez ingerencji w ich elektronikę.",
+    "steps": [
+      [
+        "Zamontuj czujnik",
+        "Bezpiecznie przymocuj go do górnej ruchomej płyty stosu obciążeń kompatybilnej maszyny."
+      ],
+      [
+        "Dodaj go w Fitlinerze",
+        "Przypisz unikalny identyfikator czujnika do nazwy maszyny, np. Pec Deck."
+      ],
+      [
+        "Monitoruj wykorzystanie",
+        "Czujnik zlicza ruchy."
+      ]
+    ],
+    "offerTitle": "Chcę Fitliner Machine Tracker™ w mojej siłowni",
+    "offerBody": "Prześlemy Ci e-mailem ofertę cenową oraz informacje o dostawie i montażu.",
+    "offerNote": "",
+    "formTitle": "Niezobowiązująca oferta",
+    "gym": "Nazwa siłowni",
+    "email": "Firmowy adres e-mail",
+    "country": "Kraj",
+    "count": "Ile maszyn chcesz monitorować?",
+    "privacy": "Wyrażam zgodę na przetwarzanie moich danych w celu obsługi zgłoszenia i kontaktu w sprawie tego produktu.",
+    "privacyLink": "Polityka prywatności (EN)",
+    "submit": "Wyślij",
+    "sending": "Wysyłanie…",
+    "success": "Dziękujemy! Zapisaliśmy Twoje zgłoszenie.",
+    "successBody": "Skontaktujemy się z Tobą, gdy potwierdzimy cenę i dostępność.",
+    "error": "Nie udało się zapisać zgłoszenia. Spróbuj ponownie.",
+    "rate": "Zbyt wiele prób. Spróbuj ponownie później.",
+    "faqTitle": "Najczęściej zadawane pytania",
+    "faq": [
+      [
+        "Czy czujnik będzie działać na moich maszynach?",
+        "Koncentrujemy się na maszynach ze stosem ruchomych obciążeń. Sposób montażu i dokładność pomiaru będziemy weryfikować na różnych modelach."
+      ],
+      [
+        "Czy klubowicze muszą coś pobierać?",
+        "Nie. Celem jest anonimowy pomiar bez logowania lub identyfikacji ćwiczących."
+      ],
+      [
+        "Czy każda maszyna potrzebuje internetu?",
+        "Nie. Planowane czujniki korzystają z Bluetooth; tylko centralna bramka wymaga zasilania i internetu. Liczba bramek zależy od zasięgu."
+      ]
+    ],
+    "footer": "Powrót do Fitliner",
+    "terms": "Warunki użytkowania (EN)",
+    "seoTitle": "Fitliner Machine Tracker™ | Monitorowanie wykorzystania maszyn w siłowni",
+    "seoDesc": "Sprawdź, które maszyny w Twojej siłowni są najczęściej używane. Fitliner Machine Tracker™ to bezprzewodowe czujniki i anonimowe statystyki w aplikacji. Poproś o niezobowiązującą ofertę."
   }
 }

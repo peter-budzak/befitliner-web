@@ -17,7 +17,7 @@ export async function POST(req:NextRequest){
  const f=(k:string)=>typeof input[k]==='string'?String(input[k]).trim():'';
  const email=f('email').toLowerCase(),gym=f('gym_name'),country=f('country'),locale=f('locale'),count=Number(input.machine_count);
  const started=Number(input.started_at);
- if(email.length>254||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||gym.length<2||gym.length>160||country.length<2||country.length>80||!Number.isInteger(count)||count<1||count>2000||!['sk','en'].includes(locale)||input.privacy_consent!=='yes'||input.website||!Number.isFinite(started)||Date.now()-started<1200||Date.now()-started>86400000)return reply(400,'invalid');
+ if(email.length>254||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||gym.length<2||gym.length>160||country.length<2||country.length>80||!Number.isInteger(count)||count<1||count>2000||!['sk','en','pl'].includes(locale)||input.privacy_consent!=='yes'||input.website||!Number.isFinite(started)||Date.now()-started<1200||Date.now()-started>86400000)return reply(400,'invalid');
  const url=process.env.NEXT_PUBLIC_SUPABASE_URL,key=process.env.SUPABASE_SERVICE_ROLE_KEY;
  if(!url||!key)return reply(503,'unavailable');
  const db=createClient(url,key,{auth:{persistSession:false,autoRefreshToken:false}});

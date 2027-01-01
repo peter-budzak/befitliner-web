@@ -1,0 +1,1 @@
+alter table public.machine_tracker_interest drop constraint machine_tracker_interest_locale_check, add constraint machine_tracker_interest_locale_check check (locale in ('sk','en','pl'));
