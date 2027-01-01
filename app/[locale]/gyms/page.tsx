@@ -518,6 +518,7 @@ export default async function GymsPage({params}: PageProps) {
           {t.call} ↗
         </GymLink>
       </section>
+      {(locale === 'sk' || locale === 'en') && <section className="gym-section gym-container"><div className="gym-offer"><div><p className="gym-eyebrow">FITLINER MACHINE TRACKER</p><h2>{locale==='sk'?'Ktoré stroje vo vašom fitku sú najviac vyťažené?':'Which machines in your gym are used most?'}</h2><p className="gym-body">{locale==='sk'?'Spoznajte pripravované bezdrôtové snímače na meranie využitia strojov.':'Meet our upcoming wireless machine utilization sensors.'}</p></div><Link className="gym-button" href={`/${locale}/machine-tracker`}>{locale==='sk'?'Zistiť viac':'Learn more'}</Link></div></section>}
       <footer className="gym-container gym-footer">
         <Link className="gym-wordmark" href={`/${generalLocale}`}>
           FITLINER

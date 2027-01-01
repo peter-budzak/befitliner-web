@@ -100,6 +100,7 @@ export default function AcquisitionFooter({
             <Link className={linkStyle} href={`/${locale}/gyms`}>
               {labels.for_gyms}
             </Link>
+            {(locale === "sk" || locale === "en") && <Link className={linkStyle} href={`/${locale}/machine-tracker`}>Machine Tracker</Link>}
             {isGuideLocale(locale) && <Link className={linkStyle} href={wiringGuidePath(locale)}>
               {wiringCopy[locale].footer}
             </Link>}
